@@ -1,0 +1,4 @@
+[
+ {"date":"2026-12-27","type":"check","what":"Every featured vote was checked against the official roll-call record (Voteview, compiled from the House Clerk and Senate).","fix":"All 30 House and Senate votes matched member by member, with no differences. Featured votes now take their member lists directly from the official record."},
+ {"date":"2026-12-27","type":"check","what":"Added a full record of every roll call since January 2025 to each member's profile.","fix":"Party-loyalty and attendance figures now use every roll call instead of only featured votes, which had overstated how often some members broke with their party."}
+]

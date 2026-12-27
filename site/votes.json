@@ -1,0 +1,1629 @@
+{
+ "reviewed": "2026-12-26",
+ "partyAtVote": {
+  "Kiley|CA": "R"
+ },
+ "bills": [
+  {
+   "k": "LR",
+   "name": "Laken Riley Act",
+   "num": "S. 5",
+   "topic": "Immigration",
+   "date": "Jan 2025",
+   "result": "Senate 64–35 (Jan 20) · House 263–156 (Jan 22) · signed Jan 29, 2025",
+   "plain": "Requires federal immigration officials to detain people in the U.S. illegally who are arrested for or charged with theft, burglary, shoplifting, assaulting police, or crimes that kill or seriously injure someone. Lets state attorneys general sue the federal government over immigration enforcement.",
+   "pro": "Supporters said it stops the release of people charged with crimes and would have prevented cases like the 2024 murder of nursing student Laken Riley.",
+   "con": "Opponents said it jails people who are only charged, not convicted, could cost tens of billions, and lets states override federal policy in court.",
+   "q": "Should federal law require detaining undocumented immigrants who are charged with (not yet convicted of) crimes like theft or burglary?",
+   "src": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/senate-approves-laken-riley-act"
+    ],
+    [
+     "UPI: the 12 Democrats",
+     "https://www.yahoo.com/news/senate-passes-laken-riley-act-023436263.html"
+    ],
+    [
+     "House roll call 23",
+     "https://clerk.house.gov/evs/2025/roll023"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-01-20",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Shaheen|NH": "Y",
+      "Warner|VA": "Y",
+      "Peters|MI": "Y",
+      "Gallego|AZ": "Y",
+      "Hassan|NH": "Y",
+      "Cortez Masto|NV": "Y",
+      "Rosen|NV": "Y",
+      "Slotkin|MI": "Y",
+      "Kelly|AZ": "Y",
+      "Ossoff|GA": "Y",
+      "Warnock|GA": "Y",
+      "Fetterman|PA": "Y"
+     },
+     "rc": 7,
+     "verified": "voteview"
+    },
+    "rep": {
+     "date": "2025-01-22",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Bishop|GA": "Y",
+      "Costa|CA": "Y",
+      "Courtney|CT": "Y",
+      "Cuellar|TX": "Y",
+      "Garamendi|CA": "X",
+      "Kaptur|OH": "Y",
+      "Lynch|MA": "Y",
+      "Pelosi|CA": "X",
+      "Sewell|AL": "Y",
+      "Waters|CA": "X",
+      "Titus|NV": "Y",
+      "Williams|TX": "X",
+      "Dingell|MI": "X",
+      "Boyle|PA": "Y",
+      "Schneider|IL": "X",
+      "Correa|CA": "X",
+      "Gottheimer|NJ": "Y",
+      "Gonzalez|TX": "Y",
+      "Jayapal|WA": "X",
+      "Morelle|NY": "Y",
+      "Horsford|NV": "Y",
+      "Stanton|AZ": "Y",
+      "Harder|CA": "Y",
+      "Levin|CA": "Y",
+      "Hayes|CT": "Y",
+      "McBath|GA": "Y",
+      "Davids|KS": "Y",
+      "Craig|MN": "Y",
+      "Pappas|NH": "Y",
+      "Lee|NV": "Y",
+      "Schrier|WA": "Y",
+      "Golden|ME": "Y",
+      "Mrvan|IN": "X",
+      "Torres|NY": "Y",
+      "Pettersen|CO": "X",
+      "Moskowitz|FL": "Y",
+      "Budzinski|IL": "Y",
+      "Sorensen|IL": "Y",
+      "Scholten|MI": "Y",
+      "Thanedar|MI": "X",
+      "Davis|NC": "Y",
+      "Landsman|OH": "Y",
+      "Sykes|OH": "Y",
+      "Gluesenkamp Perez|WA": "Y",
+      "Suozzi|NY": "Y",
+      "Figures|AL": "Y",
+      "Gray|CA": "Y",
+      "Whitesides|CA": "X",
+      "Tran|CA": "Y",
+      "Min|CA": "Y",
+      "McClain Delaney|MD": "Y",
+      "McDonald Rivet|MI": "Y",
+      "Goodlander|NH": "Y",
+      "Gillen|NY": "Y",
+      "Riley|NY": "X",
+      "Mannion|NY": "Y",
+      "Bynum|OR": "Y",
+      "Vindman|VA": "Y",
+      "Subramanyam|VA": "Y"
+     },
+     "rc": 22,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "OB",
+   "name": "One Big Beautiful Bill Act",
+   "num": "H.R. 1",
+   "topic": "Spending & taxes",
+   "date": "Jul 2025",
+   "result": "Senate 51–50, VP tie-break (Jul 1) · House 218–214 (Jul 3) · signed Jul 4, 2025",
+   "plain": "Made the 2017 tax cuts permanent and added new breaks for tips and overtime. Cut future Medicaid and food-aid (SNAP) spending, partly through new work requirements. Raised spending on border enforcement and the military, and raised the debt limit by $5 trillion. The Congressional Budget Office estimated it adds about $3.4 trillion to the debt over ten years.",
+   "pro": "Supporters said it prevented a large tax increase when the 2017 cuts expired, cut waste in benefit programs, and funded border security.",
+   "con": "Opponents said millions would lose health coverage or food aid, and that it adds trillions to the national debt.",
+   "q": "Would you have voted for the 2025 law that made the 2017 tax cuts permanent, cut future Medicaid and SNAP spending, and added an estimated $3.4 trillion to the debt?",
+   "src": [
+    [
+     "NPR: Senate vote",
+     "https://www.npr.org/2025/07/01/nx-s1-5450367/senate-republicans-trump-tax-bill-medicaid"
+    ],
+    [
+     "Senate floor log",
+     "https://www.dailypress.senate.gov/?p=148788"
+    ],
+    [
+     "CBS News: House vote",
+     "https://www.cbsnews.com/news/house-vote-big-beautiful-bill-rules-committee"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-07-01",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Collins|ME": "N",
+      "Paul|KY": "N",
+      "Tillis|NC": "N"
+     },
+     "rc": 372,
+     "verified": "voteview"
+    },
+    "rep": {
+     "date": "2025-07-03",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Massie|KY": "N",
+      "Fitzpatrick|PA": "N"
+     },
+     "rc": 189,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "RS",
+   "name": "Rescissions Act of 2025",
+   "num": "H.R. 4",
+   "topic": "Spending & taxes",
+   "date": "Jul 2025",
+   "result": "Senate 51–48 (Jul 17, 2025) · signed Jul 24, 2025",
+   "plain": "Canceled about $9 billion Congress had already approved: about $7.9 billion in foreign aid and $1.1 billion for public broadcasting, which funded local public radio and TV stations.",
+   "pro": "Supporters said it cut wasteful spending and ended taxpayer funding for NPR and PBS, which they called biased.",
+   "con": "Opponents said it hurt rural stations that carry emergency alerts, cut humanitarian aid, and broke bipartisan budget deals.",
+   "q": "Should Congress cancel $9 billion it had already approved for foreign aid and public broadcasting?",
+   "src": [
+    [
+     "Senate floor log",
+     "https://www.dailypress.senate.gov/page/208/"
+    ],
+    [
+     "Voteview: roll call 411",
+     "https://voteview.com/rollcall/RS1190411"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-07-17",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Collins|ME": "N",
+      "Murkowski|AK": "N",
+      "Smith|MN": "X"
+     },
+     "rc": 411,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "GN",
+   "name": "GENIUS Act (stablecoins)",
+   "num": "S. 1582",
+   "topic": "Economy & tech",
+   "date": "Jun 2025",
+   "result": "Senate 68–30 (Jun 17) · House 308–122 (Jul 17) · became law Jul 2025",
+   "plain": "Created the first federal rules for stablecoins, cryptocurrencies tied to the U.S. dollar. Issuers must be licensed and hold reserves backing every coin. Bars members of Congress and their families from profiting from stablecoins; the ban does not cover the president.",
+   "pro": "Supporters said it brings crypto under regulation, protects consumers, and enables faster, cheaper payments.",
+   "con": "Opponents said its guardrails are too weak and it doesn't address the president's family crypto businesses.",
+   "q": "Should the U.S. create a federal licensing system that lets companies issue dollar-backed cryptocurrencies (stablecoins)?",
+   "src": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/senate-passes-landmark-crypto-regulation-bill-bipartisan-vote-sending-rcna213437"
+    ],
+    [
+     "Vote breakdown",
+     "https://www.mollywhite.net/micro/entry/202506171748"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-06-17",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Warner|VA": "Y",
+      "Gillibrand|NY": "Y",
+      "Heinrich|NM": "Y",
+      "Lujan|NM": "Y",
+      "Paul|KY": "N",
+      "Schiff|CA": "Y",
+      "Cotton|AR": "X",
+      "Booker|NJ": "Y",
+      "Gallego|AZ": "Y",
+      "Hassan|NH": "Y",
+      "Cortez Masto|NV": "Y",
+      "Rosen|NV": "Y",
+      "Slotkin|MI": "Y",
+      "Kim|NJ": "Y",
+      "Hawley|MO": "N",
+      "Kelly|AZ": "X",
+      "Hickenlooper|CO": "Y",
+      "Padilla|CA": "Y",
+      "Ossoff|GA": "Y",
+      "Warnock|GA": "Y",
+      "Fetterman|PA": "Y",
+      "Alsobrooks|MD": "Y"
+     },
+     "rc": 318,
+     "verified": "voteview"
+    },
+    "rep": {
+     "date": "2025-07-17",
+     "rc": 199,
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Costa|CA": "Y",
+      "Cuellar|TX": "Y",
+      "Griffith|VA": "N",
+      "Harris|MD": "N",
+      "Himes|CT": "Y",
+      "Larsen|WA": "Y",
+      "Lofgren|CA": "Y",
+      "Matsui|CA": "Y",
+      "Meeks|NY": "Y",
+      "Pelosi|CA": "Y",
+      "Quigley|IL": "Y",
+      "Scott|GA": "N",
+      "Sewell|AL": "Y",
+      "Thompson|CA": "Y",
+      "Wasserman Schultz|FL": "Y",
+      "DelBene|WA": "Y",
+      "Massie|KY": "X",
+      "Titus|NV": "Y",
+      "Bera|CA": "Y",
+      "Brownley|CA": "Y",
+      "Ruiz|CA": "Y",
+      "Peters|CA": "Y",
+      "Frankel|FL": "Y",
+      "Meng|NY": "Y",
+      "Jeffries|NY": "Y",
+      "Perry|PA": "N",
+      "Veasey|TX": "Y",
+      "Kelly|IL": "Y",
+      "Clark|MA": "Y",
+      "Aguilar|CA": "Y",
+      "Lieu|CA": "Y",
+      "Moulton|MA": "Y",
+      "Boyle|PA": "Y",
+      "Davidson|OH": "N",
+      "Schneider|IL": "Y",
+      "Biggs|AZ": "N",
+      "Khanna|CA": "Y",
+      "Panetta|CA": "Y",
+      "Carbajal|CA": "Y",
+      "Correa|CA": "Y",
+      "Soto|FL": "Y",
+      "Krishnamoorthi|IL": "Y",
+      "Gottheimer|NJ": "Y",
+      "Espaillat|NY": "Y",
+      "Gonzalez|TX": "Y",
+      "Cloud|TX": "N",
+      "Horsford|NV": "Y",
+      "Stanton|AZ": "Y",
+      "Harder|CA": "Y",
+      "Levin|CA": "Y",
+      "McBath|GA": "Y",
+      "Fulcher|ID": "N",
+      "Trahan|MA": "Y",
+      "Stevens|MI": "Y",
+      "Craig|MN": "Y",
+      "Pappas|NH": "Y",
+      "Lee|NV": "Y",
+      "Houlahan|PA": "Y",
+      "Roy|TX": "N",
+      "Schrier|WA": "Y",
+      "Golden|ME": "Y",
+      "Torres|NY": "Y",
+      "Strickland|WA": "Y",
+      "Ryan|NY": "Y",
+      "Crane|AZ": "N",
+      "Kamlager-Dove|CA": "Y",
+      "Garcia|CA": "Y",
+      "Pettersen|CO": "Y",
+      "Moskowitz|FL": "Y",
+      "Jackson|IL": "Y",
+      "Budzinski|IL": "Y",
+      "Sorensen|IL": "Y",
+      "McGarvey|KY": "Y",
+      "Scholten|MI": "Y",
+      "Thanedar|MI": "Y",
+      "Burlison|MO": "N",
+      "Davis|NC": "Y",
+      "Menendez|NJ": "Y",
+      "Vasquez|NM": "Y",
+      "Goldman|NY": "Y",
+      "Landsman|OH": "Y",
+      "Sykes|OH": "Y",
+      "Magaziner|RI": "Y",
+      "Crockett|TX": "Y",
+      "Gluesenkamp Perez|WA": "Y",
+      "Amo|RI": "Y",
+      "Suozzi|NY": "Y",
+      "Kennedy|NY": "Y",
+      "Fields|LA": "Y",
+      "Figures|AL": "Y",
+      "Gray|CA": "Y",
+      "Liccardo|CA": "Y",
+      "Whitesides|CA": "Y",
+      "Tran|CA": "Y",
+      "Min|CA": "Y",
+      "Olszewski|MD": "Y",
+      "McClain Delaney|MD": "Y",
+      "McDonald Rivet|MI": "Y",
+      "Bell|MO": "Y",
+      "Goodlander|NH": "Y",
+      "Conaway|NJ": "Y",
+      "Pou|NJ": "Y",
+      "Gillen|NY": "Y",
+      "Latimer|NY": "Y",
+      "Riley|NY": "Y",
+      "Mannion|NY": "Y",
+      "Bynum|OR": "Y",
+      "Johnson|TX": "Y",
+      "Vindman|VA": "Y",
+      "Subramanyam|VA": "Y"
+     },
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "WP",
+   "name": "Iran war powers resolution",
+   "num": "S.J.Res. 59",
+   "topic": "War & foreign policy",
+   "date": "Jun 2025",
+   "result": "Senate rejected 47–53 (Jun 27, 2025)",
+   "plain": "Would have required the president to get approval from Congress before further U.S. military attacks on Iran, after the June 21, 2025 strikes on Iranian nuclear sites. A yes vote supported the limit.",
+   "pro": "Supporters said the Constitution gives Congress, not one person, the power to take the country to war.",
+   "con": "Opponents said it would tie the president's hands and that the strikes made America and its allies safer.",
+   "q": "Should the president need Congress's approval before further military strikes on Iran?",
+   "src": [
+    [
+     "ABC/AP",
+     "https://abc7.com/post/senate-votes-down-resolution-block-trumps-ability-use-more-military-force-iran-without-authorization-congress/16866053/"
+    ],
+    [
+     "Roll Call",
+     "https://rollcall.com/2025/06/27/senate-blocks-war-powers-resolution-in-near-party-line-vote/"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-06-27",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Paul|KY": "Y",
+      "Fetterman|PA": "N"
+     },
+     "rc": 328,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "CR",
+   "name": "Bill ending the 2025 shutdown",
+   "num": "H.R. 5371",
+   "topic": "Spending & taxes",
+   "date": "Nov 2025",
+   "result": "Senate 60–40 (Nov 10) · House 222–209 (Nov 12) · signed Nov 12, 2025",
+   "plain": "Ended the longest government shutdown in U.S. history (43 days). Funded most of the government through Jan 30, 2026 and some agencies for the full year. Did not extend the expiring Affordable Care Act premium tax credits, which Democrats had demanded.",
+   "pro": "Supporters said it reopened the government, restored paychecks and food aid, and ended air-travel disruptions.",
+   "con": "Opponents said it gave up on preventing health-insurance premium increases for millions of people.",
+   "q": "Would you have voted to reopen the government without an extension of the ACA health-insurance subsidies?",
+   "src": [
+    [
+     "Senate floor log",
+     "https://www.dailypress.senate.gov/?p=154902"
+    ],
+    [
+     "House roll call 285",
+     "https://clerk.house.gov/evs/2025/roll285"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2025/11/12/g-s1-97607/house-vote-shutdown-end"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-11-10",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Durbin|IL": "Y",
+      "Shaheen|NH": "Y",
+      "Paul|KY": "N",
+      "King|ME": "Y",
+      "Kaine|VA": "Y",
+      "Hassan|NH": "Y",
+      "Cortez Masto|NV": "Y",
+      "Rosen|NV": "Y",
+      "Fetterman|PA": "Y"
+     },
+     "rc": 618,
+     "verified": "voteview"
+    },
+    "rep": {
+     "date": "2025-11-12",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Cuellar|TX": "Y",
+      "McCaul|TX": "X",
+      "Massie|KY": "N",
+      "Watson Coleman|NJ": "X",
+      "Steube|FL": "N",
+      "Golden|ME": "Y",
+      "Davis|NC": "Y",
+      "Gluesenkamp Perez|WA": "Y",
+      "Suozzi|NY": "Y",
+      "Gray|CA": "Y"
+     },
+     "rc": 284,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "EF",
+   "name": "Epstein Files Transparency Act",
+   "num": "H.R. 4405",
+   "topic": "Government transparency",
+   "date": "Nov 2025",
+   "result": "House 427–1 (Nov 18, 2025) · Senate by unanimous consent · signed Nov 2025",
+   "plain": "Requires the Justice Department to release its unclassified files on Jeffrey Epstein and Ghislaine Maxwell. The Senate passed it without a recorded vote.",
+   "pro": "Supporters said survivors and the public deserve the full record.",
+   "con": "The lone opponent said it could expose innocent people named in the files, such as witnesses.",
+   "q": "Should the Justice Department be required to release its unclassified Epstein investigation files?",
+   "src": [
+    [
+     "House roll call 289",
+     "https://clerk.house.gov/evs/2025/roll289"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2025/11/18/nx-s1-5611438/epstein-files-bill-house-vote"
+    ]
+   ],
+   "votes": {
+    "rep": {
+     "date": "2025-11-18",
+     "d": {
+      "R": "Y",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Womack|AR": "X",
+      "Beyer|VA": "X",
+      "Higgins|LA": "N",
+      "Casar|TX": "X",
+      "Rulli|OH": "X"
+     },
+     "rc": 288,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "AC",
+   "name": "3-year ACA subsidy extension",
+   "num": "S. 3385",
+   "topic": "Health care",
+   "date": "Dec 2025",
+   "result": "Senate 51–48, short of the 60 needed (Dec 11, 2025)",
+   "plain": "Would have extended the enhanced Affordable Care Act premium tax credits for three years. They expired at the end of 2025, and KFF estimated average premium payments for subsidized enrollees would more than double. A yes vote supported the extension.",
+   "pro": "Supporters said it would prevent premium spikes for over 20 million people.",
+   "con": "Opponents said it cost about $83 billion, came with no anti-fraud reforms, and extended a temporary pandemic-era program.",
+   "q": "Should Congress have extended the enhanced ACA health-insurance subsidies for three more years?",
+   "src": [
+    [
+     "NPR",
+     "https://npr.org/2025/12/11/g-s1-101655/senate-aca-premium-vote"
+    ],
+    [
+     "Congressional Record (vote 644)",
+     "https://www.govinfo.gov/link/crec/171/s/8654"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-12-11",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Collins|ME": "Y",
+      "Murkowski|AK": "Y",
+      "Daines|MT": "X",
+      "Sullivan|AK": "Y",
+      "Hawley|MO": "Y"
+     },
+     "rc": 644,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "HG",
+   "name": "Hegseth confirmation (Defense Secretary)",
+   "num": "Nomination",
+   "topic": "Nominations",
+   "date": "Jan 2025",
+   "result": "Confirmed 51–50, VP Vance broke a 50–50 tie (Jan 24, 2025)",
+   "plain": "Confirmed Pete Hegseth, a former Fox News host and Army veteran, as Secretary of Defense. Only the second time a vice president has broken a tie on a Cabinet nominee. A yes vote supported confirmation.",
+   "pro": "Supporters said he would shake up the Pentagon, focus it on combat readiness, and bring an outsider's view.",
+   "con": "Opponents cited his limited management experience, past comments on women in combat, and allegations about his personal conduct, which he denied.",
+   "q": "Would you have voted to confirm Pete Hegseth as Secretary of Defense?",
+   "src": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/senate-vote-confirm-pete-hegseth-defense-secretary-rcna189058"
+    ],
+    [
+     "Roll Call",
+     "https://rollcall.com/2025/01/24/senate-confirms-hegseth-as-next-defense-secretary/"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-01-24",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Collins|ME": "N",
+      "McConnell|KY": "N",
+      "Murkowski|AK": "N"
+     },
+     "rc": 15,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "SV",
+   "name": "SAVE Act (proof of citizenship to register)",
+   "num": "H.R. 22",
+   "topic": "Elections & voting",
+   "date": "Apr 2025",
+   "result": "House 220–208 (Apr 10, 2025) · not taken up by the Senate",
+   "plain": "Would require people registering to vote in federal elections to show documents proving U.S. citizenship, such as a passport or birth certificate, in person at an election office. Noncitizen voting in federal elections is already illegal.",
+   "pro": "Supporters said it gives the existing ban on noncitizen voting a way to be enforced and builds trust in elections.",
+   "con": "Opponents said millions of eligible citizens lack ready documents, including many married women whose names no longer match their birth certificates.",
+   "q": "Should registering to vote in federal elections require documents that prove U.S. citizenship?",
+   "src": [
+    [
+     "House roll call 102",
+     "https://clerk.house.gov/evs/2025/roll102"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/house-passes-save-act-proof-of-citizenship-voter-registration-federal-elections"
+    ]
+   ],
+   "votes": {
+    "rep": {
+     "date": "2025-04-10",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Cuellar|TX": "Y",
+      "Norcross|NJ": "X",
+      "Case|HI": "Y",
+      "Golden|ME": "Y",
+      "Valadao|CA": "X",
+      "De La Cruz|TX": "X",
+      "Gluesenkamp Perez|WA": "Y",
+      "Onder|MO": "X"
+     },
+     "rc": 101,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "VZ",
+   "name": "Caribbean boat-strike war powers",
+   "num": "S.J.Res. 83",
+   "topic": "War & foreign policy",
+   "date": "Oct 2025",
+   "result": "Senate rejected 48–51 (Oct 8, 2025)",
+   "plain": "Would have barred U.S. military strikes on boats the administration says carry drugs off Venezuela's coast unless Congress authorizes them. A yes vote supported the limit.",
+   "pro": "Supporters said the strikes were never authorized by Congress and that the War Powers Resolution requires a vote.",
+   "con": "Opponents said the drug cartels are a direct threat to Americans and the president has authority to act against them.",
+   "q": "Should the military need Congress's approval before striking suspected drug boats in the Caribbean?",
+   "src": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/senate-war-powers-trump-venezuela-boat-strikes"
+    ],
+    [
+     "Axios",
+     "https://www.axios.com/2025/10/09/war-powers-act-vote-senate-venezuela"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-10-08",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Murkowski|AK": "Y",
+      "Paul|KY": "Y",
+      "Cruz|TX": "X",
+      "Fetterman|PA": "N"
+     },
+     "rc": 555,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "BR",
+   "name": "Ending the Brazil tariffs",
+   "num": "S.J.Res. 81",
+   "topic": "Trade & tariffs",
+   "date": "Oct 2025",
+   "result": "Senate 52–48 (Oct 28, 2025) · not taken up by the House",
+   "plain": "Would end the national emergency the president used to put 50% tariffs on most goods from Brazil, including coffee, oil and orange juice. A yes vote supported ending the tariffs.",
+   "pro": "Supporters said the tariffs raise prices for Americans, the U.S. runs a trade surplus with Brazil, and emergency powers shouldn't be used for trade policy.",
+   "con": "Opponents said the tariffs give the president leverage in trade talks and over Brazil's prosecution of former President Bolsonaro.",
+   "q": "Should Congress end the 50% tariffs on goods from Brazil?",
+   "src": [
+    [
+     "Senate roll call 594",
+     "https://www.senate.gov/legislative/LIS/roll%5Fcall%5Fvotes/vote1191/vote%5F119%5F1%5F00594.htm"
+    ],
+    [
+     "NPR",
+     "https://www.npr.org/2025/10/28/nx-s1-5589180/trump-tariffs-senate-vote"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-10-28",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Collins|ME": "Y",
+      "McConnell|KY": "Y",
+      "Murkowski|AK": "Y",
+      "Paul|KY": "Y",
+      "Tillis|NC": "Y"
+     },
+     "rc": 594,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "RK",
+   "name": "RFK Jr. confirmation (Health Secretary)",
+   "num": "Nomination",
+   "topic": "Nominations",
+   "date": "Feb 2025",
+   "result": "Confirmed 52–48 (Feb 13, 2025)",
+   "plain": "Confirmed Robert F. Kennedy Jr., a longtime critic of vaccine policy, as Secretary of Health and Human Services, which runs the CDC, FDA, NIH, Medicare and Medicaid. A yes vote supported confirmation.",
+   "pro": "Supporters said he would tackle chronic disease, food additives and drug-industry influence.",
+   "con": "Opponents said his record of casting doubt on vaccines made him unfit to lead the nation's health agencies.",
+   "q": "Would you have voted to confirm Robert F. Kennedy Jr. as Secretary of Health and Human Services?",
+   "src": [
+    [
+     "Roll Call",
+     "https://rollcall.com/2025/02/13/senate-confirms-rfk-jr-for-hhs-secretary/"
+    ],
+    [
+     "CBS News",
+     "https://cbsnews.com/detroit/news/senate-to-vote-on-rfk-jr-s-confirmation-for-health-human-services-secretary"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-02-13",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "McConnell|KY": "N"
+     },
+     "rc": 52,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "GB",
+   "name": "Gabbard confirmation (Intelligence Director)",
+   "num": "Nomination",
+   "topic": "Nominations",
+   "date": "Feb 2025",
+   "result": "Confirmed 52–48 (Feb 12, 2025)",
+   "plain": "Confirmed former Rep. Tulsi Gabbard as Director of National Intelligence, who oversees the 18 U.S. intelligence agencies. A yes vote supported confirmation.",
+   "pro": "Supporters said she would shrink and depoliticize the intelligence bureaucracy.",
+   "con": "Opponents cited her lack of intelligence experience and past comments about foreign autocrats and Edward Snowden.",
+   "q": "Would you have voted to confirm Tulsi Gabbard as Director of National Intelligence?",
+   "src": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/tulsi-gabbard-confirmation-vote-senate-director-of-national-intelligence"
+    ],
+    [
+     "Ballotpedia",
+     "https://news.ballotpedia.org/2025/02/12/tulsi-gabbard-confirmed-as-director-of-national-intelligence/"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-02-12",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "McConnell|KY": "N"
+     },
+     "rc": 50,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "KP",
+   "name": "Patel confirmation (FBI Director)",
+   "num": "Nomination",
+   "topic": "Nominations",
+   "date": "Feb 2025",
+   "result": "Confirmed 51–49 (Feb 20, 2025)",
+   "plain": "Confirmed Kash Patel, a former federal prosecutor and close Trump ally, to a 10-year term as FBI Director. A yes vote supported confirmation.",
+   "pro": "Supporters said he would refocus the FBI on crime and end what they called its politicization.",
+   "con": "Opponents said his political statements and promises to pursue Trump critics made him unsuited to an apolitical job.",
+   "q": "Would you have voted to confirm Kash Patel as FBI Director?",
+   "src": [
+    [
+     "NPR",
+     "https://www.npr.org/2025/02/20/g-s1-49696/trump-cabinet-picks-kash-patel"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/kash-patel-fbi-director-senate-confirmation-vote"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-02-20",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Collins|ME": "N",
+      "Murkowski|AK": "N"
+     },
+     "rc": 61,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "CA",
+   "name": "Ending the Canada tariffs",
+   "num": "S.J.Res. 37",
+   "topic": "Trade & tariffs",
+   "date": "Apr 2025",
+   "result": "Senate 51–48 (Apr 2, 2025) · not taken up by the House",
+   "plain": "Would end the national emergency on fentanyl trafficking that the president used to put 25% tariffs on goods from Canada. A yes vote supported ending the tariffs.",
+   "pro": "Supporters said the tariffs raise prices and hurt border states whose economies depend on trade with Canada.",
+   "con": "Opponents said the tariffs pressure Canada to do more against fentanyl trafficking and unfair trade.",
+   "q": "Should Congress end the emergency tariffs on goods from Canada?",
+   "src": [
+    [
+     "UPI",
+     "https://www.yahoo.com/news/senate-passes-resolution-against-trumps-011759260.html"
+    ],
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/trump-tariffs-canada-senate-democrats"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-04-02",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Collins|ME": "Y",
+      "McConnell|KY": "Y",
+      "Murkowski|AK": "Y",
+      "Paul|KY": "Y",
+      "Marshall|KS": "X"
+     },
+     "rc": 160,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "GT",
+   "name": "Ending the global tariffs",
+   "num": "S.J.Res. 88",
+   "topic": "Trade & tariffs",
+   "date": "Oct 2025",
+   "result": "Senate 51–47 (Oct 30, 2025) · not taken up by the House",
+   "plain": "Would end the national emergency behind the 'reciprocal' tariffs of 10% to 50% the president placed on imports from most countries in April 2025. A yes vote supported ending them.",
+   "pro": "Supporters said the tariffs act as a tax on consumers and businesses and that trade policy belongs to Congress.",
+   "con": "Opponents said the tariffs give the U.S. leverage for better trade deals and protect American industry.",
+   "q": "Should Congress end the 'reciprocal' tariffs on imports from most countries?",
+   "src": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/senate-vote-trump-global-tariffs-emergency"
+    ],
+    [
+     "Congressional Record (vote 600)",
+     "https://www.govinfo.gov/link/crec/171/s/7843"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-10-30",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Wicker|MS": "X",
+      "Collins|ME": "Y",
+      "McConnell|KY": "Y",
+      "Murkowski|AK": "Y",
+      "Paul|KY": "Y",
+      "Schmitt|MO": "X"
+     },
+     "rc": 600,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "VN",
+   "name": "Venezuela war powers",
+   "num": "S.J.Res. 90",
+   "topic": "War & foreign policy",
+   "date": "Nov 2025",
+   "result": "Senate rejected 49–51 (Nov 6, 2025)",
+   "plain": "Would have barred U.S. military action against Venezuela itself without approval from Congress, as the military built up forces near the country. A yes vote supported the limit.",
+   "pro": "Supporters said no one had declared war on Venezuela and Congress must approve any attack.",
+   "con": "Opponents said there was no war to limit and the president needs flexibility against drug cartels.",
+   "q": "Should the president need Congress's approval before military action against Venezuela?",
+   "src": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/senate-rejects-resolution-block-trump-military-action-venezuela-rcna242485"
+    ],
+    [
+     "NOTUS",
+     "https://www.notus.org/foreign-policy/senate-republicans-war-powers-military-action-venezuela-strikes"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-11-06",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Murkowski|AK": "Y",
+      "Paul|KY": "Y"
+     },
+     "rc": 608,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "IW",
+   "name": "Iran war powers: first vote of the war",
+   "num": "S.J.Res. 104",
+   "topic": "War & foreign policy",
+   "date": "Mar 2026",
+   "result": "Senate rejected 47–53 (Mar 4, 2026)",
+   "plain": "Days after U.S. and Israeli strikes on Iran began on Feb 28, 2026, this would have directed the removal of U.S. forces from hostilities with Iran not authorized by Congress. A yes vote supported the limit.",
+   "pro": "Supporters said only Congress can take the country to war and it never voted on this one.",
+   "con": "Opponents said it would undercut U.S. troops mid-operation against a state sponsor of terrorism.",
+   "q": "In March 2026, should U.S. forces have been pulled out of the Iran conflict unless Congress authorized it?",
+   "src": [
+    [
+     "NBC News",
+     "https://www.nbcnews.com/politics/congress/senate-blocks-restrictions-trump-using-military-iran-war-rcna261680"
+    ],
+    [
+     "USA Today",
+     "https://www.yahoo.com/news/articles/senate-vote-fails-block-us-222850281.html"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2026-03-04",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Paul|KY": "Y",
+      "Fetterman|PA": "N"
+     },
+     "rc": 705,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "IM",
+   "name": "Iran war powers: the breakthrough",
+   "num": "S.J.Res. 185",
+   "topic": "War & foreign policy",
+   "date": "May 2026",
+   "result": "Senate advanced it 50–47 (May 19, 2026), the first Iran war powers win after seven failures",
+   "plain": "Moved an Iran war powers resolution out of committee to the full Senate. It came nearly three months into the war, after Sen. Cassidy switched sides. A yes vote supported advancing the limit.",
+   "pro": "Supporters said the war had passed the 60-day limit in the War Powers Resolution without Congress's approval.",
+   "con": "Opponents said it would weaken U.S. leverage while the administration negotiated an end to the conflict.",
+   "q": "By May 2026, should Congress have moved forward with a vote to end the Iran war?",
+   "src": [
+    [
+     "CBS News",
+     "https://www.cbsnews.com/news/senate-iran-war-powers-eighth-vote-trump/"
+    ],
+    [
+     "Philadelphia Inquirer",
+     "https://www.inquirer.com/politics/trump-iron-war-senate-advance-war-powers-act-bill-cassidy-flip-primary-loss-20260519.html"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2026-05-19",
+     "d": {
+      "R": "N",
+      "D": "Y",
+      "I": "Y"
+     },
+     "over": {
+      "Collins|ME": "Y",
+      "Cornyn|TX": "X",
+      "Cassidy|LA": "Y",
+      "Murkowski|AK": "Y",
+      "Paul|KY": "Y",
+      "Tillis|NC": "X",
+      "Tuberville|AL": "X",
+      "Fetterman|PA": "N"
+     },
+     "rc": 788,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "NM",
+   "name": "Noem confirmation (Homeland Security)",
+   "num": "Nomination",
+   "topic": "Nominations",
+   "date": "Jan 2025",
+   "result": "Confirmed 59–34 (Jan 25, 2025)",
+   "plain": "Confirmed South Dakota Gov. Kristi Noem as Secretary of Homeland Security, which runs immigration enforcement, border security, disaster relief (FEMA) and cybersecurity. A yes vote supported confirmation.",
+   "pro": "Supporters said she had executive experience and a commitment to securing the border.",
+   "con": "Opponents said she had little national-security experience and would carry out mass deportation plans.",
+   "q": "Would you have voted to confirm Kristi Noem as Secretary of Homeland Security?",
+   "src": [
+    [
+     "Senate roll call 17",
+     "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00017.htm"
+    ],
+    [
+     "Roll Call",
+     "https://rollcall.com/2025/01/25/holdholdsenate-confirms-kristi-noem-as-homeland-security-secretary/"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-01-25",
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Merkley|OR": "X",
+      "Shaheen|NH": "Y",
+      "Moran|KS": "X",
+      "Peters|MI": "Y",
+      "Wyden|OR": "X",
+      "Schatz|HI": "X",
+      "King|ME": "X",
+      "Kaine|VA": "Y",
+      "Hassan|NH": "Y",
+      "Smith|MN": "X",
+      "Slotkin|MI": "Y",
+      "Kim|NJ": "Y",
+      "Warnock|GA": "X",
+      "Fetterman|PA": "Y"
+     },
+     "rc": 17,
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "CL",
+   "name": "CLARITY Act (crypto market rules)",
+   "num": "H.R. 3633",
+   "topic": "Economy & tech",
+   "date": "Jul 2025",
+   "result": "House 294–134 (Jul 17, 2025)",
+   "plain": "Would set the first full federal rulebook for cryptocurrency markets, deciding when a digital asset is overseen by the Commodity Futures Trading Commission instead of the Securities and Exchange Commission, and setting registration and disclosure rules for crypto exchanges and brokers.",
+   "pro": "Supporters said clear rules protect investors and keep crypto businesses and jobs in the U.S.",
+   "con": "Opponents said it weakens investor protections by moving much of crypto out of SEC oversight.",
+   "q": "Should Congress set up a new federal rulebook for cryptocurrency markets that shifts much oversight away from the SEC?",
+   "src": [
+    [
+     "House roll call 199",
+     "https://clerk.house.gov/evs/2025/roll199"
+    ],
+    [
+     "Rep. Steil: GENIUS and CLARITY votes",
+     "https://steil.house.gov/media/press-releases/genius-act-passes-the-house-heads-to-president-s-desk"
+    ]
+   ],
+   "votes": {
+    "rep": {
+     "date": "2025-07-17",
+     "rc": 198,
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Costa|CA": "Y",
+      "Cuellar|TX": "Y",
+      "Lofgren|CA": "Y",
+      "Pelosi|CA": "Y",
+      "Sewell|AL": "Y",
+      "Thompson|CA": "Y",
+      "DelBene|WA": "Y",
+      "Massie|KY": "X",
+      "Bera|CA": "Y",
+      "Ruiz|CA": "Y",
+      "Frankel|FL": "Y",
+      "Perry|PA": "X",
+      "Veasey|TX": "Y",
+      "Aguilar|CA": "Y",
+      "Lieu|CA": "Y",
+      "Moulton|MA": "Y",
+      "Boyle|PA": "Y",
+      "Schneider|IL": "Y",
+      "Khanna|CA": "Y",
+      "Panetta|CA": "Y",
+      "Carbajal|CA": "Y",
+      "Correa|CA": "Y",
+      "Soto|FL": "Y",
+      "Krishnamoorthi|IL": "Y",
+      "Gottheimer|NJ": "Y",
+      "Gonzalez|TX": "Y",
+      "Horsford|NV": "Y",
+      "Stanton|AZ": "Y",
+      "Harder|CA": "Y",
+      "Levin|CA": "Y",
+      "McBath|GA": "Y",
+      "Stevens|MI": "Y",
+      "Craig|MN": "Y",
+      "Pappas|NH": "Y",
+      "Lee|NV": "Y",
+      "Houlahan|PA": "Y",
+      "Schrier|WA": "Y",
+      "Golden|ME": "Y",
+      "Auchincloss|MA": "Y",
+      "Torres|NY": "Y",
+      "Strickland|WA": "Y",
+      "Ryan|NY": "Y",
+      "Mullin|CA": "Y",
+      "Moskowitz|FL": "Y",
+      "Jackson|IL": "Y",
+      "Budzinski|IL": "Y",
+      "Sorensen|IL": "Y",
+      "Scholten|MI": "Y",
+      "Thanedar|MI": "Y",
+      "Davis|NC": "Y",
+      "Menendez|NJ": "Y",
+      "Vasquez|NM": "Y",
+      "Goldman|NY": "Y",
+      "Lawler|NY": "X",
+      "Landsman|OH": "Y",
+      "Gluesenkamp Perez|WA": "Y",
+      "Suozzi|NY": "Y",
+      "Fields|LA": "Y",
+      "Figures|AL": "Y",
+      "Ansari|AZ": "Y",
+      "Simon|CA": "Y",
+      "Gray|CA": "Y",
+      "Whitesides|CA": "Y",
+      "Tran|CA": "Y",
+      "Min|CA": "Y",
+      "McBride|DE": "Y",
+      "McClain Delaney|MD": "Y",
+      "McDonald Rivet|MI": "Y",
+      "Goodlander|NH": "Y",
+      "Conaway|NJ": "Y",
+      "Pou|NJ": "Y",
+      "Gillen|NY": "Y",
+      "Latimer|NY": "Y",
+      "Riley|NY": "Y",
+      "Mannion|NY": "Y",
+      "Bynum|OR": "Y",
+      "Johnson|TX": "Y",
+      "Vindman|VA": "Y",
+      "Subramanyam|VA": "Y"
+     },
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "HF",
+   "name": "HALT Fentanyl Act",
+   "num": "S. 331",
+   "topic": "Crime & public safety",
+   "date": "Jun 2025",
+   "result": "Senate 84–16 (Mar 14) · House 321–104 (Jun 12) · signed Jul 16, 2025",
+   "plain": "Permanently classified fentanyl-related substances, the chemically altered copycat versions of fentanyl, as Schedule I drugs, which brings the same mandatory minimum prison sentences that apply to fentanyl trafficking. It also eased some rules for research on Schedule I drugs.",
+   "pro": "Supporters said it closes a loophole traffickers used by slightly changing fentanyl's chemistry, and makes temporary controls permanent.",
+   "con": "Opponents said mandatory minimum sentences fill prisons without reducing overdoses, and that treatment works better.",
+   "q": "Should copycat versions of fentanyl be permanently treated like fentanyl under drug laws, including mandatory minimum sentences?",
+   "src": [
+    [
+     "Congressional Research Service",
+     "https://www.everycrsreport.com/files/2025-07-29_LSB11343_86937a9a39c6bd906297ffa1d5dfdf19ea070f0f.html"
+    ],
+    [
+     "NACo",
+     "https://www.naco.org/news/halt-fentanyl-act-signed-law"
+    ]
+   ],
+   "votes": {
+    "sen": {
+     "date": "2025-03-14",
+     "rc": 127,
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Cantwell|WA": "Y",
+      "Klobuchar|MN": "Y",
+      "Whitehouse|RI": "Y",
+      "Durbin|IL": "Y",
+      "Reed|RI": "Y",
+      "Shaheen|NH": "Y",
+      "Warner|VA": "Y",
+      "Gillibrand|NY": "Y",
+      "Coons|DE": "Y",
+      "Baldwin|WI": "Y",
+      "Bennet|CO": "Y",
+      "Blumenthal|CT": "Y",
+      "Heinrich|NM": "Y",
+      "Lujan|NM": "Y",
+      "Murray|WA": "Y",
+      "Peters|MI": "Y",
+      "Schumer|NY": "Y",
+      "Schatz|HI": "Y",
+      "King|ME": "Y",
+      "Kaine|VA": "Y",
+      "Gallego|AZ": "Y",
+      "Hassan|NH": "Y",
+      "Cortez Masto|NV": "Y",
+      "Rosen|NV": "Y",
+      "Smith|MN": "Y",
+      "Slotkin|MI": "Y",
+      "Kim|NJ": "Y",
+      "Kelly|AZ": "Y",
+      "Hickenlooper|CO": "Y",
+      "Ossoff|GA": "Y",
+      "Fetterman|PA": "Y"
+     },
+     "verified": "voteview"
+    },
+    "rep": {
+     "date": "2025-06-12",
+     "rc": 165,
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Bishop|GA": "Y",
+      "Cohen|TN": "Y",
+      "Costa|CA": "Y",
+      "Courtney|CT": "Y",
+      "Cuellar|TX": "Y",
+      "DeLauro|CT": "Y",
+      "Garamendi|CA": "Y",
+      "Himes|CT": "Y",
+      "Hoyer|MD": "Y",
+      "Kaptur|OH": "Y",
+      "Keating|MA": "Y",
+      "Larsen|WA": "Y",
+      "Larson|CT": "Y",
+      "Lynch|MA": "Y",
+      "Neal|MA": "Y",
+      "Pelosi|CA": "Y",
+      "Quigley|IL": "Y",
+      "Sewell|AL": "Y",
+      "Thompson|CA": "Y",
+      "Wasserman Schultz|FL": "Y",
+      "Wilson|FL": "Y",
+      "DelBene|WA": "Y",
+      "Massie|KY": "N",
+      "Foster|IL": "Y",
+      "Titus|NV": "Y",
+      "Ruiz|CA": "Y",
+      "Takano|CA": "Y",
+      "Peters|CA": "Y",
+      "Meng|NY": "X",
+      "Beatty|OH": "X",
+      "Veasey|TX": "Y",
+      "Norcross|NJ": "X",
+      "Adams|NC": "Y",
+      "Torres|CA": "Y",
+      "Boyle|PA": "Y",
+      "Schneider|IL": "Y",
+      "Panetta|CA": "Y",
+      "Carbajal|CA": "Y",
+      "Correa|CA": "X",
+      "Gottheimer|NJ": "Y",
+      "Gonzalez|TX": "Y",
+      "Morelle|NY": "Y",
+      "Case|HI": "Y",
+      "Horsford|NV": "Y",
+      "Stanton|AZ": "Y",
+      "Harder|CA": "Y",
+      "Levin|CA": "Y",
+      "Davids|KS": "Y",
+      "Stevens|MI": "Y",
+      "Craig|MN": "Y",
+      "Pappas|NH": "Y",
+      "Lee|NV": "Y",
+      "Houlahan|PA": "Y",
+      "Schrier|WA": "Y",
+      "Golden|ME": "Y",
+      "Mfume|MD": "Y",
+      "Mrvan|IN": "Y",
+      "Auchincloss|MA": "Y",
+      "Ross|NC": "Y",
+      "Torres|NY": "Y",
+      "Strickland|WA": "Y",
+      "Carter|LA": "Y",
+      "Finstad|MN": "X",
+      "Ryan|NY": "Y",
+      "Lee|FL": "X",
+      "Moskowitz|FL": "Y",
+      "Jackson|IL": "Y",
+      "Sorensen|IL": "Y",
+      "Ivey|MD": "Y",
+      "Scholten|MI": "Y",
+      "Davis|NC": "Y",
+      "Foushee|NC": "Y",
+      "Vasquez|NM": "Y",
+      "Landsman|OH": "Y",
+      "Sykes|OH": "Y",
+      "Hoyle|OR": "Y",
+      "Salinas|OR": "Y",
+      "Deluzio|PA": "Y",
+      "Magaziner|RI": "Y",
+      "Gluesenkamp Perez|WA": "Y",
+      "Amo|RI": "Y",
+      "Suozzi|NY": "Y",
+      "Kennedy|NY": "Y",
+      "Fields|LA": "Y",
+      "Figures|AL": "Y",
+      "Gray|CA": "Y",
+      "Whitesides|CA": "Y",
+      "Friedman|CA": "Y",
+      "Tran|CA": "Y",
+      "Min|CA": "Y",
+      "McBride|DE": "Y",
+      "Olszewski|MD": "Y",
+      "Elfreth|MD": "Y",
+      "McClain Delaney|MD": "Y",
+      "McDonald Rivet|MI": "Y",
+      "Morrison|MN": "Y",
+      "Goodlander|NH": "Y",
+      "Conaway|NJ": "Y",
+      "Pou|NJ": "Y",
+      "Gillen|NY": "Y",
+      "Latimer|NY": "Y",
+      "Riley|NY": "Y",
+      "Mannion|NY": "Y",
+      "Bynum|OR": "Y",
+      "Johnson|TX": "Y",
+      "Vindman|VA": "Y",
+      "Subramanyam|VA": "Y",
+      "Randall|WA": "X"
+     },
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "PV",
+   "name": "Deporting immigrants who commit sex offenses or domestic violence",
+   "num": "H.R. 30",
+   "topic": "Immigration",
+   "date": "Jan 2025",
+   "result": "House 274–145 (Jan 16, 2025) · not taken up by the Senate",
+   "plain": "Would make immigrants who have been convicted of, or admit to, sex offenses or domestic violence inadmissible to the U.S. and deportable.",
+   "pro": "Supporters said people who commit these crimes shouldn't be allowed to stay, and it protects women and children.",
+   "con": "Opponents said current law already covers most of these crimes and the bill could harm immigrant survivors of abuse who get caught up in charges.",
+   "q": "Should immigrants who commit sex offenses or domestic violence be made deportable even without a conviction in some cases?",
+   "src": [
+    [
+     "House roll call 17",
+     "https://clerk.house.gov/evs/2025/roll017"
+    ],
+    [
+     "WJLA/Sinclair",
+     "https://wjla.com/news/nation-world/house-passes-rep-maces-bill-targeting-sex-crimes-by-migrants-with-bipartisan-support-nancy-mace-democrat-republican-wciv-abc-news-4-01-16-2025"
+    ]
+   ],
+   "votes": {
+    "rep": {
+     "date": "2025-01-16",
+     "rc": 16,
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Clyburn|SC": "Y",
+      "Courtney|CT": "Y",
+      "Cuellar|TX": "Y",
+      "Diaz-Balart|FL": "X",
+      "Himes|CT": "Y",
+      "Kaptur|OH": "Y",
+      "Lynch|MA": "Y",
+      "Pelosi|CA": "X",
+      "Quigley|IL": "X",
+      "Sewell|AL": "Y",
+      "Sherman|CA": "X",
+      "Turner|OH": "X",
+      "Wilson|FL": "X",
+      "Titus|NV": "Y",
+      "Beatty|OH": "X",
+      "Moulton|MA": "X",
+      "Boyle|PA": "Y",
+      "Davidson|OH": "X",
+      "Khanna|CA": "Y",
+      "Panetta|CA": "Y",
+      "Soto|FL": "Y",
+      "Gottheimer|NJ": "Y",
+      "Gonzalez|TX": "Y",
+      "Horsford|NV": "Y",
+      "Stanton|AZ": "Y",
+      "Harder|CA": "Y",
+      "Levin|CA": "Y",
+      "Hayes|CT": "Y",
+      "Davids|KS": "Y",
+      "Trahan|MA": "Y",
+      "Craig|MN": "Y",
+      "Pappas|NH": "Y",
+      "Lee|NV": "Y",
+      "Houlahan|PA": "Y",
+      "Schrier|WA": "Y",
+      "Golden|ME": "Y",
+      "Mrvan|IN": "X",
+      "McClain|MI": "X",
+      "Torres|NY": "Y",
+      "Ryan|NY": "Y",
+      "Pettersen|CO": "X",
+      "Moskowitz|FL": "Y",
+      "Budzinski|IL": "Y",
+      "Sorensen|IL": "Y",
+      "Scholten|MI": "Y",
+      "Davis|NC": "Y",
+      "Vasquez|NM": "Y",
+      "Landsman|OH": "Y",
+      "Sykes|OH": "Y",
+      "Salinas|OR": "Y",
+      "Magaziner|RI": "Y",
+      "Hunt|TX": "X",
+      "Gluesenkamp Perez|WA": "Y",
+      "Suozzi|NY": "Y",
+      "Kennedy|NY": "Y",
+      "Figures|AL": "Y",
+      "Gray|CA": "Y",
+      "Whitesides|CA": "Y",
+      "Tran|CA": "Y",
+      "McBride|DE": "Y",
+      "McClain Delaney|MD": "Y",
+      "McDonald Rivet|MI": "Y",
+      "Morrison|MN": "Y",
+      "Goodlander|NH": "Y",
+      "Conaway|NJ": "Y",
+      "Gillen|NY": "Y",
+      "Riley|NY": "Y",
+      "Mannion|NY": "Y",
+      "Bynum|OR": "Y",
+      "Johnson|TX": "Y",
+      "Vindman|VA": "Y",
+      "Subramanyam|VA": "Y"
+     },
+     "verified": "voteview"
+    }
+   }
+  },
+  {
+   "k": "ST",
+   "name": "Stop Insider Trading Act",
+   "num": "H.R. 7008",
+   "topic": "Government transparency",
+   "date": "Jul 2026",
+   "result": "House 232–198 (Jul 22, 2026) · not passed by the Senate",
+   "plain": "Would bar members of Congress, their spouses and dependent children from buying new individual stocks; they could keep and sell stocks they already own after public notice. It doesn't cover the president or vice president, and it also included a requirement to show photo ID to vote in federal elections.",
+   "pro": "Supporters said it's the first congressional stock-trading limit ever to pass the House and stops lawmakers profiting from inside information.",
+   "con": "Opponents said it lets members keep trading stocks they already hold, exempts the president, and added an unrelated voter ID requirement.",
+   "q": "Would you have voted for a bill that bars members of Congress from buying new stocks but also requires photo ID to vote?",
+   "src": [
+    [
+     "ABC News",
+     "https://abc7.com/post/house-passes-bill-would-ban-members-buying-stock/19562103/"
+    ],
+    [
+     "Gray DC",
+     "https://www.hawaiinewsnow.com/2026/07/25/house-passes-limits-stock-trading-senate-path-remains-uncertain/?outputType=amp"
+    ]
+   ],
+   "votes": {
+    "rep": {
+     "date": "2026-07-22",
+     "rc": 640,
+     "d": {
+      "R": "Y",
+      "D": "N",
+      "I": "N"
+     },
+     "over": {
+      "Castor|FL": "Y",
+      "Cuellar|TX": "Y",
+      "Kaptur|OH": "Y",
+      "Wilson|FL": "X",
+      "Soto|FL": "Y",
+      "Gottheimer|NJ": "Y",
+      "Gonzalez|TX": "Y",
+      "Pappas|NH": "Y",
+      "Lee|NV": "Y",
+      "Golden|ME": "Y",
+      "Moskowitz|FL": "Y",
+      "Davis|NC": "Y",
+      "Gluesenkamp Perez|WA": "Y",
+      "Tran|CA": "Y"
+     },
+     "verified": "voteview"
+    }
+   }
+  }
+ ],
+ "upcoming": [
+  {
+   "id": "P-IRAN",
+   "topic": "War & foreign policy",
+   "q": "Should U.S. forces be pulled out of hostilities with Iran unless Congress votes to authorize them?",
+   "plain": "Since the war with Iran began in February 2026, Democrats have forced more than a dozen war powers votes; the latest failed in the Senate 48–51 on Nov 19, 2026. More are expected once the new Congress meets.",
+   "pro": "Supporters say the Constitution gives Congress the power to decide on war, and the conflict has never been authorized.",
+   "con": "Opponents say the resolutions would undercut U.S. forces and negotiations, and that the president has authority to act."
+  },
+  {
+   "id": "P-ACA",
+   "topic": "Health care",
+   "q": "Should Congress bring back the larger ACA health-insurance subsidies that expired at the end of 2025?",
+   "plain": "The enhanced Affordable Care Act premium tax credits ended Dec 31, 2025 after a Senate vote to extend them fell short. Restoring them is expected to come up again.",
+   "pro": "Supporters say premiums more than doubled for many people and coverage losses hurt families and hospitals.",
+   "con": "Opponents say the subsidies are costly, were meant to be temporary, and need anti-fraud reforms first."
+  },
+  {
+   "id": "P-STOCK",
+   "topic": "Government transparency",
+   "q": "Should members of Congress and their spouses be banned from trading individual stocks?",
+   "plain": "Bills to ban stock trading by members have support in both parties but have not received a final vote.",
+   "pro": "Supporters say lawmakers shouldn't profit from information they get on the job, and a ban rebuilds trust.",
+   "con": "Opponents say current disclosure rules are enough and a ban limits members' and spouses' ordinary investing."
+  },
+  {
+   "id": "P-TARIFF",
+   "topic": "Trade & tariffs",
+   "q": "Should tariffs imposed under emergency powers require approval from Congress?",
+   "plain": "The Senate voted several times in 2025 to end emergency tariffs on Brazil, Canada and other countries; the House did not take them up. A Democratic House could bring them to a vote.",
+   "pro": "Supporters say the Constitution gives Congress power over taxes and trade, and tariffs raise prices.",
+   "con": "Opponents say quick tariff power gives the president leverage in negotiations and protects U.S. industry."
+  },
+  {
+   "id": "P-AI",
+   "topic": "Economy & tech",
+   "q": "Should federal rules on artificial intelligence override state AI laws?",
+   "plain": "Congress has debated whether one national AI standard should replace the growing number of state AI laws.",
+   "pro": "Supporters say one national rulebook avoids a confusing patchwork and keeps the U.S. competitive.",
+   "con": "Opponents say states should be free to protect their residents while Congress has passed few AI rules of its own."
+  }
+ ]
+}

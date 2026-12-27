@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where They Stand</title>
+<meta name="claude:search" content="A free, nonpartisan civic tool for U.S. residents. Enter a ZIP code or tap a state on a map with major cities to see your senators and House member, with district maps, their recorded votes on major bills in plain language, and how to contact them. A tracker follows the January 2027 changeover to the new Congress. Take a short quiz to compare your own views with their votes, explore a stance map of the Senate, and read a plain guide to your constitutional and civil rights with official places to get help.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f171c);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4a545b,#a9b6bd);--rule:light-dark(#d5dde1,#2a3a43);--panel:light-dark(#e3ecf0,#17242b);--slate:light-dark(#2e6f8e,#7cb8d4);--deep:light-dark(#163c4d,#0b2430);--card:light-dark(#ffffff,#141f25);--hi:light-dark(#ffd84a,#e3b62b);--D:#2563eb;--R:#dc2626;--I:#7c3aed;--ok:light-dark(#0b5b4f,#6fd3bf);--okb:light-dark(#d5f0ea,#123a33);--warn:light-dark(#7a4100,#f2c27a);--warnb:light-dark(#fdecc8,#3a2a10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.08;margin:0}
+a{color:var(--slate)}button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}.mute{color:var(--mute)}.small{font-size:13px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);font-weight:600;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--rule)}
+.mark{background:var(--hi);color:#121212;padding:0 .14em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--deep);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 0 var(--hi)}
+.top .wrap{display:flex;align-items:center;gap:10px 16px;min-height:60px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-family:'Source Serif 4',Georgia,serif;font-weight:700;font-size:22px;margin-right:auto;color:#fff;text-decoration:none}
+.brand svg{flex:none}
+nav.views{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+nav.views a{flex:none;display:flex;align-items:center;gap:7px;min-height:44px;padding:0 11px;border-radius:8px;text-decoration:none;color:#d7e6ee;font-weight:600;font-size:15px}
+nav.views a svg{opacity:.8}
+nav.views a:hover{color:#fff;background:#ffffff14}
+nav.views a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 var(--hi)}
+@media(max-width:700px){nav.views a{font-size:14px;padding:0 9px}.brand{font-size:20px}}
+</style>
+<header class="top"><div class="wrap">
+  <a class="brand" translate="no" href="#reps" aria-label="Where They Stand, home"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="2" y="2" width="26" height="26" rx="7" fill="#ffd84a"/><path d="M8 15.5l4.5 4.5L22 10" fill="none" stroke="#163c4d" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Where They Stand</a>
+  <nav class="views" aria-label="Sections">
+    <a href="#reps"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>My reps</a>
+    <a href="#match"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Match my views</a>
+    <a href="#area" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 2 6 5"/></svg>My area</a>
+    <a href="#map"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="8" r="3"/><circle cx="16" cy="15" r="4"/></svg>Stance map</a>
+    <a href="#changes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 10l9-6 9 6M5 10v9h14v-9M9 19v-5h6v5"/></svg>New Congress</a>
+    <a href="#rights"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg>My rights</a>
+    <a href="#method"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>How it works</a>
+  </nav>
+  <label class="langbox" title="Language"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg><span class="vh">Language</span><select id="lang" aria-label="Language"></select></label>
+</div></header>
+<div id="trstat" class="trstat" role="status" hidden></div>
+
+<main>
+<!-- MY REPS -->
+<style>
+.hero{background:var(--deep);color:#fff;padding:26px 0 30px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;align-items:start}
+@media(min-width:1000px){.hero .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.hero h1{font-size:clamp(34px,5vw,54px);color:#fff}
+.hero h1 .mark{color:#121212}
+.hero p.lead{max-width:56ch;margin:12px 0 0;color:#d7e6ee;font-size:17px}
+.banner{margin:0 0 16px;padding:9px 13px;border-radius:10px;background:#ffffff14;border:1px solid #ffffff2a;font-size:14px;color:#e7f0f4}
+.banner a{color:var(--hi)}
+.zipbox{margin-top:22px;background:#fff;color:#121212;border-radius:16px;padding:14px;box-shadow:0 10px 30px #0006}
+.zipbox label{font-weight:700;font-size:14px;display:block;margin-bottom:8px}
+.ziprow{display:flex;gap:8px;flex-wrap:wrap}
+.ziprow input{flex:1 1 150px;min-height:54px;font-size:22px;font-weight:700;letter-spacing:.04em;padding:0 16px;border-radius:12px;border:2px solid #c7d2d8;background:#f6f9fa;color:#121212}
+.ziprow input:focus{border-color:#2e6f8e;outline:none;background:#fff}
+.ziprow button{flex:0 1 auto;min-height:54px;padding:0 20px;border-radius:12px;border:0;background:#163c4d;color:#fff;font-weight:700;font-size:16px;cursor:pointer;display:flex;align-items:center;gap:8px}
+.ziprow button:hover{background:#2e6f8e}
+#zipmsg{margin-top:10px;font-size:14px}
+#zipmsg:empty{display:none}
+#zipmsg .pickd{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#zipmsg .pickd button{min-height:40px;padding:0 12px;border-radius:8px;border:2px solid var(--pc);background:#fff;font-weight:700;cursor:pointer;color:#121212}
+.zipbox .alt{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font-size:14px;color:#4a545b}
+.zipbox .alt a{color:#2e6f8e;font-weight:600}
+.pick{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:end}
+.pick label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:#d7e6ee;flex:1 1 180px}
+.pick select,.pick input{min-height:46px;font-size:16px;padding:0 12px;border-radius:10px;border:1px solid #ffffff40;background:#ffffff12;color:#fff}
+.pick select option{color:#121212}
+.pick input::placeholder{color:#b8ccd6}
+.stats{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:20px}
+.stats div{display:flex;flex-direction:column}
+.stats b{font-family:'Source Serif 4',Georgia,serif;font-size:30px;line-height:1;color:var(--hi)}
+.stats span{font-size:13px;color:#b8ccd6}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:16px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--pc,var(--rule));border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 10px 24px #0002}
+.who{display:flex;gap:12px;align-items:center}
+.av{position:relative;flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,var(--card),var(--panel));box-shadow:0 0 0 3px var(--card),0 0 0 6px var(--pc)}
+.av svg{position:absolute;inset:7px;width:calc(100% - 14px);height:calc(100% - 14px)}.av svg path{fill:var(--pc);opacity:.28}
+.av b{position:relative;font-weight:900;font-size:18px;letter-spacing:.02em;text-shadow:0 1px 0 var(--card)}
+.av i{position:absolute;right:-8px;bottom:-6px;min-width:22px;height:22px;padding:0 5px;border-radius:999px;background:var(--pc);color:#fff;font:800 11px/22px system-ui,sans-serif;text-align:center;box-shadow:0 0 0 2px var(--card)}
+.av.big{width:76px;height:76px}.av.big b{font-size:24px}.av.big i{height:26px;min-width:26px;font-size:12px;line-height:26px}
+.av.dash{box-shadow:none;border:3px dashed var(--pc)}
+.loy{display:flex;flex-direction:column;gap:4px;margin:8px 0 2px;font-size:13px}.loyb{height:8px;border-radius:5px;background:var(--panel);overflow:hidden}.loyb i{display:block;height:100%;background:var(--pc,var(--slate))}
+.rcbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}.rcbar input{flex:1 1 220px;min-height:44px;border-radius:10px;border:1px solid var(--rule);background:var(--card);padding:0 12px;font-size:16px}
+.rcrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--rule)}.rcrow p{margin:2px 0;font-size:14px}
+.elect{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:var(--panel);display:flex;flex-direction:column;gap:2px;font-size:14px}.elect span{color:var(--mute);font-size:13px}
+.lcard .acts a{font-size:14px}
+.bio{display:inline-block;margin-top:3px;font-size:13px;font-weight:600}
+.who h3{font-size:21px}.role{font-size:14px;color:var(--mute)}
+.vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 10px;font-size:14px;align-items:center;border-top:1px solid var(--rule);padding-top:10px}
+.chip{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap;text-align:center}
+.chip.Y{background:var(--ink);color:var(--bg)}.chip.N{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.chip.O,.chip.X,.chip.D{color:var(--mute);box-shadow:inset 0 0 0 1px var(--rule)}
+.chip.S{background:var(--ink);color:var(--bg)}.chip.T{border:1.5px dashed var(--mute);color:var(--ink)}
+.flag{font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--warnb);color:var(--warn)}
+.agree{font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--okb);color:var(--ok)}
+.acts{display:flex;flex-wrap:wrap;gap:8px}
+.acts a,.acts button{min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;border:1px solid var(--rule);background:transparent;text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;cursor:pointer}
+.acts a:hover,.acts button:hover{border-color:var(--slate);color:var(--slate)}
+.sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:28px}
+.sec-h h2{font-size:30px}
+.note{background:var(--panel);border-radius:10px;padding:12px 14px;font-size:14px}
+</style>
+<style>
+.usmap{background:var(--card);color:var(--ink);border-radius:18px;padding:14px;box-shadow:0 10px 30px #0005}
+.usmap h2{font-size:24px}
+.maphd{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap}
+.mapbox{position:relative}
+#us{width:100%;height:auto;display:block;margin-top:8px}
+#us path{stroke:var(--card);stroke-width:1;cursor:pointer;transition:fill .2s}
+#us path:hover,#us path:focus{stroke:var(--ink);stroke-width:2;outline:none}
+#us path.sel{stroke:var(--ink);stroke-width:3}
+#us .lab,#dmap .lab{pointer-events:none}
+#us text,#dmap .town text{font-family:Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-linejoin:round}
+#us text.stc{font-weight:800;fill:light-dark(#00000088,#ffffffaa);stroke:none;letter-spacing:.04em}
+#us circle.city,#dmap circle.city{fill:var(--ink);stroke:var(--card)}
+#us path.star,#dmap path.star{fill:var(--hi);stroke:var(--ink);cursor:default}
+.pin{pointer-events:none}
+.pin .pulse{fill:var(--hi);opacity:.55;animation:pulse 1.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes pulse{from{transform:scale(.4);opacity:.7}to{transform:scale(1.6);opacity:0}}
+.tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;font-weight:600;padding:6px 9px;border-radius:8px;white-space:nowrap;transform:translate(-50%,-130%);opacity:0;transition:opacity .12s;z-index:2}
+.tip.on{opacity:1}
+.usmap .seg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0}
+.usmap .seg button{font-size:13px;padding:0 8px;line-height:1.2}
+#dpanel,#reps-out{scroll-margin-top:130px}
+#dmap{width:100%;height:auto;display:block;max-height:70vh;background:var(--panel);border-radius:10px;touch-action:none;cursor:grab}#dmap.drag{cursor:grabbing}
+.mapbox{position:relative}.zctl{position:absolute;right:10px;top:10px;z-index:3;display:flex;flex-direction:column;gap:6px}.zctl button{width:40px;height:40px;border-radius:10px;border:1px solid var(--rule);background:var(--card);font:800 20px/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 6px #0002}.zctl button:disabled{opacity:.4}
+#dmap path.st{stroke:var(--ink);stroke-width:1.2;cursor:default}
+#dmap path.d{stroke:none;cursor:pointer}
+#dmap path.tb{fill:none;stroke:var(--ink);stroke-opacity:.38;stroke-width:.6;vector-effect:non-scaling-stroke;pointer-events:none}
+#dmap path.dl2{fill:none;stroke:var(--card);stroke-width:4.2;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
+#dmap path.dl{fill:none;stroke:var(--ink);stroke-width:1.7;stroke-linejoin:round;vector-effect:non-scaling-stroke;pointer-events:none}
+#tbkey>span{display:inline-flex;align-items:center;gap:6px;font-weight:600}#tbkey i{display:inline-block;width:22px;height:0;border-top:1px solid color-mix(in oklab,var(--ink) 45%,transparent)}#tbkey i.dk{border-top:3px solid var(--ink)}
+.tbt{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;margin-top:6px;cursor:pointer}.tbt i{display:inline-block;width:22px;height:0;border-top:1px solid color-mix(in oklab,var(--ink) 45%,transparent)}.tbt i.dk{border-top:3px solid var(--ink)}
+#dmap path.d:hover,#dmap path.d:focus{stroke:var(--hi);stroke-width:3;vector-effect:non-scaling-stroke;outline:none}
+#dmap path.d.on{stroke:var(--hi);stroke-width:4;vector-effect:non-scaling-stroke}
+#dmap text.dn{font-family:Inter,system-ui,sans-serif;font-weight:800;fill:var(--ink);paint-order:stroke;stroke:var(--card);pointer-events:none}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:6px}
+.dgrid button{min-height:56px;border-radius:10px;border:0;background:var(--panel);box-shadow:inset 0 0 0 2px var(--pc);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:4px;color:var(--ink)}
+.dgrid button b{font-size:14px}.dgrid button span{font-size:11px;color:var(--mute);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dgrid button[aria-pressed=true]{background:var(--ink);color:var(--bg);box-shadow:inset 0 0 0 2px var(--ink),0 0 0 3px var(--pc)}.dgrid button[aria-pressed=true] span{color:var(--bg)}
+.dgrid button.zip{box-shadow:inset 0 0 0 2px var(--pc),0 0 0 3px var(--hi)}
+.dgrid button.all{box-shadow:inset 0 0 0 1px var(--rule)}
+.smalls{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.smalls button{min-height:44px;min-width:52px;border-radius:8px;border:1px solid var(--rule);font-weight:700;font-size:13px;cursor:pointer;color:var(--ink)}
+.smalls button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:1px}
+.lkey{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:10px}
+.lkey span{display:inline-flex;align-items:center;gap:6px}.lkey i{width:16px;height:12px;border-radius:3px;display:inline-block}
+.dwrap{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:16px;margin-top:22px}
+:root{--l0:light-dark(#b71c1c,#e57373);--l1:light-dark(#ef9a9a,#8a3a3a);--l2:light-dark(#d9d4e0,#4a4752);--l3:light-dark(#90b4f0,#3a5a8f);--l4:light-dark(#1d4ed8,#6f9bf0);--m0:light-dark(#e3ecf0,#1c2b33);--m1:light-dark(#9cc3d5,#2f5a70);--m2:light-dark(#2e6f8e,#7cb8d4);--na:light-dark(#eef1f3,#202a30)}
+</style>
+<section id="v-reps" data-view="reps">
+  <div class="hero"><div class="wrap">
+    <div>
+      <p class="banner" id="banner" role="status"></p>
+      <h1>See what your representatives <span class="mark">actually voted for</span></h1>
+      <p class="lead">Who represents you in Congress, how they voted on the big bills, in plain words, and how to reach their office. Every vote links to the public record.</p>
+      <form class="zipbox" id="zipform" autocomplete="off">
+        <label for="zip">Start with your ZIP code</label>
+        <div class="ziprow"><input id="zip" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" placeholder="e.g. 78701" aria-describedby="zipmsg"><button type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Find my reps</button></div>
+        <div id="zipmsg" role="status" aria-live="polite"></div>
+        <div class="alt"><span>Need it exact to your street?</span><a href="https://www.house.gov/representatives/find-your-representative">Look up your address on house.gov ↗</a></div>
+      </form>
+      <div class="pick">
+        <label for="st">Or choose a state<select id="st"></select></label>
+        <label for="dist" id="dist-l">District<select id="dist"></select></label>
+        <label for="q">Search anyone in Congress<input id="q" type="search" placeholder="Name, e.g. Collins" autocomplete="off"></label>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="usmap" id="usmap">
+      <div class="maphd">
+        <div><h2>Tap your state</h2><p class="small mute" style="margin:4px 0 0">Shaded by the party of the members each state sends to Congress today, not by how residents voted.</p></div>
+        <div class="seg" role="group" aria-label="Color the map by"><button data-lm="all" aria-pressed="true">Everyone</button><button data-lm="sen" aria-pressed="false">Senate</button><button data-lm="rep" aria-pressed="false">House</button><button data-lm="you" aria-pressed="false">Your way</button></div>
+      </div>
+      <div class="mapbox"><svg id="us" viewBox="0 0 975 610" role="group" aria-label="Map of the United States with major cities. Choose a state to see its members of Congress."></svg><div class="tip" id="tip" aria-hidden="true"></div></div>
+      <div class="smalls" id="smalls" aria-label="Small states and territories"></div>
+      <div class="lkey" id="lkey"></div>
+    </div>
+  </div></div>
+  <div class="wrap">
+    <div id="dpanel" class="dwrap" hidden>
+      <h2 id="dtitle" style="font-size:26px"></h2>
+      <p class="small mute" id="dnote" style="margin:6px 0 12px"></p>
+      <div id="dmapw" hidden>
+        <div class="mapbox"><div class="zctl" role="group" aria-label="Zoom"><button id="dz-in" aria-label="Zoom in">+</button><button id="dz-out" aria-label="Zoom out">−</button></div><svg id="dmap" role="group" aria-label="District map. Scroll or pinch to zoom, drag to move."></svg><div class="tip" id="dtip" aria-hidden="true"></div></div>
+        <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;margin:6px 0 12px"><span style="display:flex;flex-direction:column;gap:2px"><span class="small mute" id="dcap"></span><span class="small" id="tbkey" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"></span></span><button class="btn ghost" id="dzoom" hidden style="min-height:40px">Show whole state</button></div>
+      </div>
+      <div id="dsel" class="note" hidden style="margin-bottom:12px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center"></div>
+      <div class="dgrid" id="dgrid" role="group" aria-label="Congressional districts"></div>
+    </div>
+  </div>
+  <div class="wrap" id="reps-out"></div>
+</section>
+
+
+<!-- MATCH -->
+<style>
+.qwrap{max-width:860px;margin:0 auto;padding:28px 18px}
+.qwrap h1{font-size:clamp(30px,4.5vw,44px)}
+.qbar{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;justify-content:space-between;margin:14px 0 6px}
+.qprog{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:10px 0 4px}
+.qprog button{width:30px;height:30px;border-radius:50%;border:2px solid var(--rule);background:var(--card);font:700 12px system-ui,sans-serif;cursor:pointer;color:var(--mute)}
+.qprog button.done{background:var(--deep);border-color:var(--deep);color:#fff}
+.qprog button.cur{border-color:var(--hi);box-shadow:0 0 0 3px color-mix(in oklab,var(--hi) 45%,transparent);color:var(--ink)}
+.qprog span{font-size:13px;color:var(--mute);margin-left:6px}
+.q{border:1px solid var(--rule);border-top:6px solid var(--tc);border-radius:20px;padding:22px 24px;margin-top:14px;background:var(--card);box-shadow:0 6px 24px #0000000d}
+.q .qk{font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--tc)}
+.q h2{font-size:clamp(24px,3.4vw,32px);line-height:1.2;margin:8px 0 12px;max-width:36ch}
+.q.mini h2{font-size:22px}
+.q .lead{font-size:17px;margin:0 0 6px}
+.q .more{font-size:15px;color:var(--mute);margin:0}
+.q details{border:0;padding:0;margin:2px 0 0}.q summary{min-height:34px;font:600 14px system-ui,sans-serif;color:var(--slate)}
+.sides2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.sides2 div{border-radius:14px;padding:12px 14px;font-size:15px;background:var(--panel)}
+.sides2 b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.sides2 .pro{border-left:4px solid #1f8a8a}.sides2 .pro b{color:#1f8a8a}
+.sides2 .con{border-left:4px solid #e08a2e}.sides2 .con b{color:#c06a12}
+.ans{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.ans button{min-height:54px;min-width:110px;flex:1 1 110px;border-radius:14px;border:2px solid var(--rule);background:var(--card);font-weight:800;font-size:17px;cursor:pointer;transition:transform .1s,background .15s}
+.ans button:hover{border-color:var(--ink)}.ans button:active{transform:scale(.97)}
+.ans button[data-a=Y][aria-pressed=true]{background:#1f8a8a;border-color:#1f8a8a;color:#fff}
+.ans button[data-a=N][aria-pressed=true]{background:#d97a1e;border-color:#d97a1e;color:#fff}
+.ans button[data-a=S][aria-pressed=true]{background:var(--mute);border-color:var(--mute);color:var(--bg)}
+.ans button.skip{flex:0 1 110px;font-weight:650;font-size:15px}
+.reveal{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--deep);color:#eef4f7;animation:rv .35s ease}
+.reveal h3{color:#fff;font-size:17px;margin:0 0 4px}.reveal p{margin:4px 0;font-size:14px;color:#d3e1e8}.reveal a{color:#ffe68a}
+.reveal .mt{background:#ffffff1a;color:#fff}.reveal .mt.ok{background:#1f8a8a;color:#fff}.reveal .mt.no{background:#d97a1e;color:#fff}
+@keyframes rv{from{opacity:0;transform:translateY(6px)}}
+.qnav{display:flex;justify-content:space-between;gap:10px;margin-top:14px}
+.qnav button{min-height:46px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:var(--card);font-weight:700;cursor:pointer}
+.qnav .nx{background:var(--hi);border-color:var(--hi);color:#1b1b1b}
+.qnav button:disabled{opacity:.4;cursor:default}
+.qhint{font-size:12px;color:var(--mute);text-align:center;margin-top:8px}
+@media(max-width:600px){.sides2{grid-template-columns:minmax(0,1fr)}.q{padding:18px 16px}.qhint{display:none}}
+.res{margin-top:24px}
+.bar{display:grid;grid-template-columns:minmax(0,16em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px;padding:6px 0;border-bottom:1px solid var(--rule)}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--slate)}
+.bar .track{background:var(--panel);border-radius:6px}
+</style>
+<section id="v-match" data-view="match" hidden>
+  <header class="vhead"><div class="wrap"><span class="eyebrow">Match my views</span><h1>Where do you stand?</h1><p>Each question comes from a vote that really happened. Answer how <em>you</em> would have voted, then see how Congress and your own members voted. Skip anything you like. Your answers stay on this device.</p></div></header>
+  <div class="qwrap">
+    <div id="m-alerts" class="alerts"></div>
+    <div id="qs"></div>
+    <div class="res" id="res"></div>
+    <div class="sec-h"><h2>Before the vote</h2><span class="mute small">Say where you stand on issues likely to come up. When a vote happens, you’ll see here whether your members voted your way. Saved on this device only.</span></div>
+    <div class="polls" id="m-polls"></div>
+  </div>
+</section>
+
+<!-- AREA -->
+<style>
+.awrap{padding:28px 0 40px}
+.awrap h1{font-size:clamp(30px,4.5vw,44px)}
+.ahero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start;margin-top:10px}
+.join{background:var(--deep);color:#eef4f7;border-radius:20px;padding:18px 20px}
+.join h2{color:#fff;font-size:22px;margin:0 0 6px}
+.join p{margin:6px 0;color:#d3e1e8;font-size:15px}
+.join .play{margin-top:8px}
+.join .st{font-size:13px;color:#b7cad3;margin-top:8px}
+.join a{color:#ffe68a}
+.pcount{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.pcount div{background:#ffffff14;border-radius:12px;padding:8px 12px;display:flex;flex-direction:column}
+.pcount b{font:800 26px/1 'Source Serif 4',Georgia,serif;color:var(--hi)}.pcount span{font-size:12px;color:#b7cad3}
+.amap{background:var(--card);border:1px solid var(--rule);border-radius:20px;padding:12px}
+.amap svg{width:100%;height:auto;display:block}
+.amap path{stroke:var(--card);stroke-width:.8}
+.amap path.me{stroke:var(--ink);stroke-width:2}
+.akey{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--mute);flex-wrap:wrap;margin-top:6px}
+.akey i{display:inline-block;width:80px;height:10px;border-radius:5px}
+.asel{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px}
+.asel button{flex:none;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--rule);background:var(--card);font-size:13px;font-weight:650;cursor:pointer}
+.asel button[aria-pressed=true]{background:var(--deep);border-color:var(--deep);color:#fff}
+.alerts{display:grid;gap:10px;margin:16px 0}
+#qs,#res{scroll-margin-top:110px}
+.qlead{font-weight:700;font-size:15px}.qtopic{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600}.qtopic select{min-height:40px;border-radius:10px;border:1px solid var(--rule);background:var(--card);padding:0 8px;font-size:15px}
+.qmore{text-align:center;margin:12px 0 0;font-size:15px}.linkbtn{all:unset;cursor:pointer;color:var(--slate);font-weight:700;text-decoration:underline}
+.pmore{border:0;padding:0;margin-top:10px}.pmore summary{min-height:40px;font:600 15px system-ui,sans-serif;color:var(--slate)}
+.replink{all:unset;cursor:pointer;color:var(--slate);font-size:13px;font-weight:600;text-decoration:underline;margin-top:10px;display:inline-block}.q .replink{display:block;text-align:right}
+.repf{display:grid;gap:12px;margin-top:10px}.repf label{display:grid;gap:6px;font-weight:600;font-size:14px}.repf select,.repf textarea,.repf input{font:inherit;font-weight:400;border-radius:10px;border:1px solid var(--rule);background:var(--card);padding:10px;font-size:16px}
+.corr{list-style:none;padding:0;display:grid;gap:10px}.corr li{border-left:4px solid var(--slate);padding:4px 0 4px 12px}.corr p{margin:2px 0}
+.news{border:1px solid var(--rule);border-left:6px solid var(--hi);border-radius:16px;padding:14px 16px;background:var(--card);box-shadow:0 4px 16px #0000000a}
+.news-h{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}.news-h h2{font-size:22px;margin:2px 0 0}.news .kick{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.news-a{display:flex;gap:8px;flex-wrap:wrap}.sm{min-height:38px!important;padding:0 14px!important;font-size:14px!important}
+.news details{border:0;padding:0;margin-top:6px}.news summary{min-height:38px;font:600 14px system-ui,sans-serif;color:var(--slate)}
+.nlist{list-style:none;margin:4px 0 0;padding:0;display:grid}.nlist li{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 0;border-top:1px solid var(--rule)}
+.nlist li>div{display:flex;flex-direction:column;gap:2px}.nlist b{font-size:15px}.nd{width:10px;height:10px;border-radius:50%;background:var(--tc)}.mts{display:flex;flex-wrap:wrap;gap:4px;margin-top:2px}
+.q .newtag{display:inline-block;margin-left:8px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--hi);color:#1b1b1b;padding:2px 8px;border-radius:999px;vertical-align:middle}
+.qprog button.nw::after{content:"";position:absolute;top:-2px;right:-2px;width:9px;height:9px;border-radius:50%;background:var(--hi);box-shadow:0 0 0 2px var(--card)}.qprog button{position:relative}
+.alert{border-radius:16px;padding:14px 16px;background:var(--hi);color:#1b1b1b}
+.alert h3{font-size:18px;margin:0 0 4px}.alert a{color:#163c4d;font-weight:700}
+.alert .x2{float:right;border:0;background:transparent;font-size:20px;cursor:pointer;color:#1b1b1b}
+.polls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;margin-top:10px}
+.poll{border:1px solid var(--rule);border-top:5px solid var(--tc);border-radius:16px;padding:14px 16px;background:var(--card);display:flex;flex-direction:column;gap:6px}
+.poll .kick{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--tc)}
+.poll h3{font-size:19px;margin:0}
+.poll p{margin:0;font-size:14px}
+.poll details{border:0;padding:0}.poll summary{min-height:32px;font:600 14px system-ui,sans-serif;color:var(--slate)}
+.ctally{font-size:13px;color:var(--mute)}
+.cbar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--panel);margin:4px 0}
+.cbar i{display:block;height:100%}
+.cbar .cy{background:#1f8a8a}.cbar .cn{background:#e08a2e}
+.rtab{width:100%;border-collapse:collapse;margin-top:10px;font-size:14px}
+.rtab th{text-align:left;font-size:12px;color:var(--mute);font-weight:700;padding:6px 8px;border-bottom:1px solid var(--rule)}
+.rtab td{padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.rtab .who2{display:flex;flex-wrap:wrap;gap:4px}
+.mt{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.mt.ok{background:var(--okb);color:var(--ok)}.mt.no{background:var(--warnb);color:var(--warn)}.mt.na{color:var(--mute);box-shadow:inset 0 0 0 1px var(--rule)}
+.rsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin-top:12px}
+.rsum div{background:var(--panel);border-radius:14px;padding:12px 14px}
+.rsum b{display:block;font:800 26px/1.1 'Source Serif 4',Georgia,serif}
+.rsum span{font-size:13px;color:var(--mute)}
+.navdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hi);margin-left:4px;vertical-align:middle}
+@media(max-width:800px){.ahero{grid-template-columns:minmax(0,1fr)}.rtab .hide-s{display:none}}
+</style>
+<section id="v-area" data-view="area" hidden>
+  <header class="vhead"><div class="wrap"><span class="eyebrow">My area</span><h1>My area</h1><p>How people near you answered, side by side with how your representatives actually voted. Add your answers anonymously, weigh in before a vote happens, and see afterward whether your members voted your way.</p></div></header>
+  <div class="wrap awrap">
+    <div id="alerts" class="alerts"></div>
+    <div class="ahero">
+      <div class="join" id="join"></div>
+      <div class="amap"><div class="asel" id="asel" role="group" aria-label="Color the map by"></div><svg id="amap" role="img" aria-label="Community answers by state"></svg><div class="akey" id="akey"></div></div>
+    </div>
+    <div class="sec-h"><h2>Before the vote</h2><span class="mute small">Say where you stand now. When a vote happens, we'll show how your members voted.</span></div>
+    <div class="polls" id="polls"></div>
+    <div class="sec-h"><h2>Does your area feel represented?</h2><div class="seg" role="group" aria-label="Area" id="ascope"></div></div>
+    <div id="rep-area"></div>
+  </div>
+</section>
+
+<!-- MAP -->
+<style>
+.mapwrap{padding:28px 0 36px}
+.mapwrap h1{font-size:clamp(30px,4.5vw,44px);max-width:26ch}
+.mctl{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:16px}
+.seg{display:inline-flex;background:var(--panel);border-radius:12px;padding:4px;gap:4px}
+.seg button{min-height:40px;padding:0 16px;border:0;border-radius:9px;background:transparent;font-weight:650;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--card);box-shadow:0 1px 3px #0003;color:var(--ink)}
+.rail{display:flex;align-items:stretch;gap:8px;margin:18px 0 6px}
+.rail .arr{flex:none;width:40px;border-radius:12px;border:1px solid var(--rule);background:var(--card);font-size:20px;cursor:pointer}
+.rail .arr:hover{border-color:var(--slate);color:var(--slate)}
+.chips{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x proximity;padding:4px 2px 10px;flex:1;scrollbar-width:thin}
+.bchip{flex:none;scroll-snap-align:start;text-align:left;min-width:150px;max-width:210px;border:1px solid var(--rule);border-left:5px solid var(--tc);border-radius:12px;background:var(--card);padding:8px 12px;cursor:pointer;display:flex;flex-direction:column;gap:2px;transition:transform .15s,box-shadow .15s}
+.bchip:hover{transform:translateY(-2px);box-shadow:0 4px 12px #0002}
+.bchip b{font-size:14px;line-height:1.25}
+.bchip span{font-size:12px;color:var(--mute)}
+.bchip[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep);border-left-color:var(--tc)}
+.bchip[aria-pressed=true] span{color:#cfe0e8}
+.bhead{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--tc);border-radius:16px;padding:18px 20px;margin-top:10px}
+.bhead .kick{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--tc)}
+.bhead h2{font-size:clamp(22px,3vw,28px);margin:4px 0 6px}
+.bhead p{margin:6px 0;max-width:80ch}
+.tally{display:flex;height:16px;border-radius:9px;overflow:hidden;margin:14px 0 6px;background:var(--panel)}
+.tally i{display:block;height:100%;transition:width .5s ease}
+.tally .ty{background:var(--ink)}.tally .tn{background:repeating-linear-gradient(135deg,var(--mute) 0 3px,transparent 3px 6px);opacity:.7}.tally .tx{background:var(--rule)}
+.tkey{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--mute)}
+.sides{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.side{border:1px solid var(--rule);border-radius:16px;padding:14px;background:var(--card)}
+.side h3{display:flex;align-items:baseline;gap:10px;font-size:20px;margin:0 0 6px}
+.side h3 b{font-family:'Source Serif 4',Georgia,serif;font-size:34px;line-height:1}
+.side h3 .you{margin-left:auto;font-size:12px;font-weight:800;background:var(--hi);color:#1b1b1b;padding:3px 9px;border-radius:999px}
+.pg{margin-top:10px}
+.pg .pl{display:block;font-size:12px;font-weight:700;color:var(--mute);margin-bottom:6px}
+.dots{display:flex;flex-wrap:wrap;gap:6px}
+.dot{position:relative;width:36px;height:36px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;font-size:11px;font-weight:800;cursor:pointer;background:var(--panel);box-shadow:0 0 0 2px var(--card),0 0 0 4.5px var(--pc);transition:transform .12s,opacity .2s}
+.dot:hover{transform:scale(1.15);z-index:2}
+.dot svg{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px)}
+.dot svg path{fill:var(--pc);opacity:.22}
+.dot em{position:relative;font-style:normal}
+.dot.ex{box-shadow:0 0 0 2px var(--card);border:2.5px dashed var(--pc)}
+.dot.x{box-shadow:0 0 0 2px var(--card),0 0 0 4.5px var(--pc),0 0 0 7.5px var(--hi)}
+.dot.me{background:var(--hi);color:#1b1b1b;box-shadow:0 0 0 2px var(--card),0 0 0 4.5px var(--ink);width:44px;height:44px}
+.dimo .dot:not(.hl):not(.me){opacity:.2}
+.cross{margin-top:14px;padding:12px 14px;border-radius:14px;background:var(--warnb);color:var(--warn);font-size:14px}
+.cross button{all:unset;cursor:pointer;font-weight:700;text-decoration:underline;margin-right:10px;color:var(--ink)}
+.mx{display:grid;grid-template-columns:6.5em repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.mx .hd{font-size:13px;font-weight:800;text-align:center;align-self:end;padding-bottom:2px}
+.mx .rh{font-size:13px;font-weight:800;align-self:center;text-align:right;padding-right:4px}
+.cell{border:1px solid var(--rule);background:var(--card);border-radius:14px;padding:10px;min-height:120px;display:flex;flex-wrap:wrap;gap:7px;align-content:flex-start}
+.cell .n{width:100%;font-size:12px;color:var(--mute);font-weight:700}
+.axis{font-size:12px;color:var(--mute);text-align:center;margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;margin-top:16px;color:var(--mute)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend b{width:14px;height:14px;border-radius:50%;box-shadow:inset 0 0 0 3px var(--c)}
+@media(max-width:700px){.sides{grid-template-columns:minmax(0,1fr)}.mx{grid-template-columns:3.6em repeat(3,minmax(0,1fr));gap:6px}.mx .rh{font-size:11px}.dot{width:30px;height:30px;font-size:10px}.cell{padding:6px;gap:6px}.rail .arr{display:none}}
+</style>
+<section id="v-map" data-view="map" hidden>
+  <header class="vhead"><div class="wrap"><span class="eyebrow">Stance map</span><h1>Where they stand, vote by vote</h1><p>Pick a vote. Everyone lands on the side they actually voted, grouped by party. A gold ring means they broke with most of their party. Tap anyone for their full record.</p></div></header>
+  <div class="wrap mapwrap">
+    <div class="mctl">
+      <div class="seg" role="group" aria-label="Chamber"><button id="ch-sen" aria-pressed="true">Senate</button><button id="ch-rep" aria-pressed="false">House</button></div>
+      <div class="seg" role="group" aria-label="Highlight"><button id="hl-all" aria-pressed="true">Everyone</button><button id="hl-mine" aria-pressed="false">My state</button></div>
+    </div>
+    <div class="rail"><button class="arr" id="mv-prev" aria-label="Previous vote">‹</button><div class="chips" id="mv" role="group" aria-label="Choose a vote"></div><button class="arr" id="mv-next" aria-label="Next vote">›</button></div>
+    <div id="mx"></div>
+    <div class="legend"><span><b style="--c:var(--D)"></b>Democrat</span><span><b style="--c:var(--R)"></b>Republican</span><span><b style="--c:var(--I)"></b>Independent</span><span><b style="--c:var(--hi)"></b>Broke with party</span><span><b style="--c:var(--ink);background:var(--hi)"></b>You (after the quiz)</span><span>Dashed: executive branch</span></div>
+  </div>
+</section>
+
+<!-- CHANGES -->
+<style>
+.cwrap{max-width:1000px;margin:0 auto;padding:28px 18px}
+.cwrap h1{font-size:clamp(30px,4.5vw,44px)}.cwrap h2{font-size:24px;margin:26px 0 8px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:18px}
+.kpis div{background:var(--panel);border-radius:12px;padding:14px;display:flex;flex-direction:column}
+.kpis b{font-family:'Source Serif 4',Georgia,serif;font-size:28px;line-height:1.1}.kpis span{font-size:14px;color:var(--mute)}
+.swap{margin:22px 0 8px;padding:20px;border-radius:20px;background:var(--deep);color:#eef4f7}
+.swap a{color:#ffe68a}.swap .mute{color:#b7cad3!important}
+.swap-h{display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between;align-items:flex-start}
+.swap-h h2{color:#fff;margin:4px 0 6px;font-size:clamp(22px,3vw,30px)}
+.swap-h p{max-width:60ch;margin:0}
+.swap .kick{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--hi);color:#1b1b1b;padding:3px 10px;border-radius:999px}
+.play{min-height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--hi);color:#1b1b1b;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 3px 0 #0005}
+.play:active{transform:translateY(2px);box-shadow:0 1px 0 #0005}
+.hemis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0 8px}
+.hemis figure{margin:0;background:#ffffff10;border-radius:16px;padding:10px 12px 6px}
+.hemis figcaption{display:flex;justify-content:space-between;align-items:baseline;font-size:15px}
+.era{font-size:12px;color:#b7cad3}
+.hemi{width:100%;height:auto;display:block;--D:#5b8def;--R:#ef5a5a;--I:#a78bfa}
+.hemi circle{transform-box:fill-box;transform-origin:center}
+.hemi circle.pop{animation:pop .5s ease both;animation-delay:inherit}
+@keyframes pop{50%{transform:scale(1.6)}}
+.hemi .hc{font:800 22px 'Source Serif 4',Georgia,serif;fill:#fff}
+.hemi .hl2{font:700 7px system-ui,sans-serif;fill:#b7cad3}
+.flips{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:6px 0 10px}
+.fl{display:inline-flex;align-items:center;gap:4px;font-weight:800;font-size:13px;padding:3px 9px 3px 5px;border-radius:999px;background:#5b8def33;box-shadow:inset 0 0 0 1.5px #5b8def}
+.fl svg{width:20px;height:20px}.fl path{fill:#9db9f5}
+@media(max-width:700px){.hemis{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.hemi circle.pop{animation:none}}
+.watch{list-style:none;padding:0;display:grid;gap:10px}.watch li{border-left:5px solid var(--tc,var(--slate));padding:4px 0 4px 12px}.watch b{display:block;color:var(--ink)}
+
+.vhead{background:var(--deep);color:#eef4f7;padding:30px 0 34px;position:relative;overflow:hidden;border-bottom:4px solid var(--hi)}
+.vhead::after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#ffd84a22,transparent 70%)}
+.vhead .eyebrow{display:inline-block;font:800 12px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#1b1b1b;background:var(--hi);padding:5px 10px;border-radius:999px}
+.vhead h1{color:#fff;font-size:clamp(32px,5vw,54px);font-weight:800;letter-spacing:-.01em;margin:12px 0 10px;max-width:22ch}
+.vhead p{color:#cfe0e8;font-size:17px;max-width:64ch;margin:0}
+.vhead a{color:#ffe68a}
+.sec-h h2,.cwrap #chg>h2,.mwrap>h2{display:flex;align-items:center;gap:12px;font-size:clamp(24px,3vw,30px);font-weight:800}
+.sec-h h2::before,.cwrap #chg>h2::before,.mwrap>h2::before{content:"";flex:none;width:6px;height:1.05em;border-radius:3px;background:var(--hi);box-shadow:3px 0 0 var(--deep)}
+.mwrap>h2{margin-top:34px}.cwrap #chg>h2{margin-top:34px}
+.langbox{display:inline-flex;align-items:center;gap:6px;color:#fff;margin-left:10px;flex:none}.langbox select{background:#ffffff1a;color:#fff;border:1px solid #ffffff40;border-radius:8px;min-height:36px;padding:0 6px;font:600 14px system-ui,sans-serif;max-width:9.5em}.langbox option{color:#111}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.trstat{cursor:pointer;position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:50;max-width:min(92vw,560px);background:var(--hi);color:#1b1b1b;text-align:center;font:600 14px system-ui,sans-serif;padding:10px 16px;border-radius:999px;box-shadow:0 6px 20px #0004}
+[dir=rtl] .vhead::after{right:auto;left:-60px}
+.dchg{margin:18px 0 6px;padding:14px 16px;border-radius:14px;background:var(--warnb);color:var(--warn);border-left:6px solid var(--hi)}.dchg b{font-size:17px;color:var(--ink)}.dchg p{margin:6px 0 0;color:var(--ink)}.dchg-i{color:#b45309;font-weight:800}
+.rules{display:grid;gap:8px;padding-left:1.3em}.rules b{color:var(--ink)}.bbar{display:block;height:10px;border-radius:6px;background:var(--panel);overflow:hidden}.bbar i{display:block;height:100%}
+.newb{font-size:12px;font-weight:700;padding:3px 9px;border-radius:6px;background:var(--slate);color:#fff;align-self:flex-start}
+</style>
+<section id="v-changes" data-view="changes" hidden>
+  <header class="vhead"><div class="wrap"><span class="eyebrow">New Congress</span><h1>The new Congress</h1><p>Who's serving, who's new, and who has left, checked against the public roster every week.</p></div></header>
+  <div class="cwrap">
+    <div id="chg"></div>
+  </div>
+</section>
+
+<!-- RIGHTS -->
+<style>
+.rwrap{max-width:860px;margin:0 auto;padding:28px 18px}
+.rwrap h1{font-size:clamp(30px,4.5vw,44px)}
+details{border-top:1px solid var(--rule);padding:4px 0}
+summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-family:'Source Serif 4',Georgia,serif;font-size:21px;font-weight:700}
+.rlist{display:grid;gap:10px;margin:6px 0 16px;padding:0;list-style:none}
+.rlist li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;font-size:15px}
+.rlist b{font-size:13px;color:var(--slate)}
+@media(max-width:600px){.rlist li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="v-rights" data-view="rights" hidden>
+  <header class="vhead"><div class="wrap"><span class="eyebrow">My rights</span><h1>Your rights, in plain words</h1><p>The basics every person in the U.S. should know, and the official places to go if you think your rights were violated. This is general information, not legal advice. For your own situation, contact a lawyer or a free legal aid office.</p></div></header>
+  <div class="rwrap">
+    <details open><summary>Rights in the Constitution</summary><ul class="rlist">
+      <li><b>1st Amendment</b><span>Freedom of speech, religion, the press, peaceful assembly, and to petition the government, including writing to your representatives.</span></li>
+      <li><b>2nd Amendment</b><span>The right to keep and bear arms. States and the federal government regulate how.</span></li>
+      <li><b>4th Amendment</b><span>Protection from unreasonable searches and seizures. Police generally need a warrant, your consent, or a recognized exception to search you, your home, or your phone.</span></li>
+      <li><b>5th Amendment</b><span>You don't have to testify against yourself (the right to remain silent). Due process before the government takes your life, liberty, or property.</span></li>
+      <li><b>6th Amendment</b><span>In a criminal case: a speedy, public trial by jury, and a lawyer. If you can't afford one, the court must appoint one.</span></li>
+      <li><b>8th Amendment</b><span>No excessive bail or fines, and no cruel and unusual punishment.</span></li>
+      <li><b>13th Amendment</b><span>Abolished slavery and involuntary servitude, except as punishment for a crime.</span></li>
+      <li><b>14th Amendment</b><span>Citizenship for people born or naturalized here, plus equal protection of the laws and due process from state governments.</span></li>
+      <li><b>15th, 19th, 26th</b><span>The right to vote can't be denied because of race (15th), sex (19th), or age for anyone 18 or older (26th).</span></li>
+      <li><b>24th Amendment</b><span>No poll taxes in federal elections.</span></li>
+    </ul></details>
+    <details><summary>Protection from discrimination</summary><ul class="rlist">
+      <li><b>Civil Rights Act (1964)</b><span>Bans discrimination by race, color, religion, sex, or national origin in jobs, public places, and federally funded programs.</span></li>
+      <li><b>Voting Rights Act (1965)</b><span>Bans voting rules that discriminate by race or language group.</span></li>
+      <li><b>Fair Housing Act (1968)</b><span>Bans discrimination in renting, buying, or lending for housing by race, color, religion, sex, national origin, disability, or family status.</span></li>
+      <li><b>Title IX (1972)</b><span>Bans sex discrimination in schools and colleges that get federal money.</span></li>
+      <li><b>ADA (1990)</b><span>Protects people with disabilities at work, in public places, transportation, and government services.</span></li>
+    </ul>
+    <p><strong>Where to report:</strong></p>
+    <ul class="rlist">
+      <li><b>Any civil rights issue</b><span>U.S. Department of Justice, Civil Rights Division: <a href="https://civilrights.justice.gov">civilrights.justice.gov</a></span></li>
+      <li><b>At work</b><span>Equal Employment Opportunity Commission: <a href="https://www.eeoc.gov">eeoc.gov</a>. Deadlines to file are short, often 180 days.</span></li>
+      <li><b>Housing</b><span>HUD Fair Housing: <a href="https://www.hud.gov/fairhousing">hud.gov/fairhousing</a></span></li>
+      <li><b>School</b><span>Dept. of Education, Office for Civil Rights: <a href="https://www.ed.gov/about/ed-offices/ocr">ed.gov</a></span></li>
+      <li><b>Health care</b><span>HHS Office for Civil Rights: <a href="https://www.hhs.gov/ocr">hhs.gov/ocr</a></span></li>
+    </ul></details>
+    <details><summary>Voting</summary>
+    <p>Rules, deadlines, and ID requirements differ by state and change often, so check the official source for your state before every election.</p>
+    <ul class="rlist">
+      <li><b>Register or check</b><span><a href="https://vote.gov">vote.gov</a> (official, all states, English and Spanish)</span></li>
+      <li><b>Your state's office</b><span>vote.gov links to your state election office for deadlines, mail ballots, and polling places.</span></li>
+      <li><b>If you're blocked</b><span>If you're in line when polls close, stay in line. If your name is missing, ask for a provisional ballot. Report problems to your state election office or <a href="https://civilrights.justice.gov">civilrights.justice.gov</a>.</span></li>
+    </ul></details>
+    <details><summary>If police stop you</summary><ul class="rlist">
+      <li><b>Stay calm</b><span>Keep your hands visible. Don't run or physically resist, even if you think the stop is unfair.</span></li>
+      <li><b>Silence</b><span>You can say "I want to remain silent" and "I want a lawyer." In some states you must give your name if asked.</span></li>
+      <li><b>Searches</b><span>You can say "I don't consent to a search." Officers may still search if they have a warrant or legal grounds.</span></li>
+      <li><b>Driving</b><span>Drivers must show license, registration, and proof of insurance when asked.</span></li>
+      <li><b>Recording</b><span>In public places you generally may record police, as long as you don't interfere.</span></li>
+      <li><b>Immigration</b><span>Everyone in the U.S., whatever their status, has the rights above. You don't have to open your door unless agents show a warrant signed by a judge.</span></li>
+    </ul></details>
+    <details><summary>Reach your government</summary><ul class="rlist">
+      <li><b>Congress</b><span>U.S. Capitol switchboard: (202) 224-3121. Ask for any senator or representative by name. Direct numbers are on each card under My representatives.</span></li>
+      <li><b>Federal services</b><span><a href="https://www.usa.gov">usa.gov</a>, the official guide to federal and state agencies, benefits, and your elected officials.</span></li>
+      <li><b>Public records</b><span>Ask any federal agency for its records under the Freedom of Information Act: <a href="https://www.foia.gov">foia.gov</a></span></li>
+      <li><b>Bills and votes</b><span>Read any bill and its full record at <a href="https://www.congress.gov">congress.gov</a>.</span></li>
+    </ul></details>
+  </div>
+</section>
+
+<!-- METHOD -->
+<style>
+.mwrap{max-width:860px;margin:0 auto;padding:28px 18px}
+.mwrap h1{font-size:clamp(30px,4.5vw,44px)}.mwrap h2{font-size:24px;margin:26px 0 8px}
+.mwrap ol,.mwrap ul{padding-left:1.2em}.mwrap li{margin:6px 0}
+textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--card);color:var(--ink)}
+</style>
+<section id="v-method" data-view="method" hidden>
+  <header class="vhead"><div class="wrap"><span class="eyebrow">How it works</span><h1>How this works, and what it can't tell you yet</h1><p><strong>Records over rhetoric.</strong> Every position here comes from a recorded vote or a signed bill. Statements are shown next to the votes and are never mixed into the score. The same rules apply to everyone, whatever their party.</p></div></header>
+  <div class="mwrap">
+    <h2>How votes are chosen</h2>
+    <ol class="rules">
+      <li><b>It mattered.</b> A final passage vote, a confirmation, or the deciding procedural vote on a measure that got national news coverage.</li>
+      <li><b>Every member is verified.</b> Each member's vote is checked against the House Clerk's or Senate's roll call or the Congressional Record. If any absence or crossover can't be confirmed, the vote is left out.</li>
+      <li><b>Topics are spread out.</b> No single topic should make up more than about a fifth of the votes.</li>
+      <li><b>Both parties' breaks get counted.</b> We aim for similar numbers of votes where Democrats break with their party and votes where Republicans do. The current numbers are below, calculated from the data itself, including where we fall short.</li>
+      <li><b>Same words for everyone.</b> Summaries avoid loaded terms, and each side's case is written the way its own supporters would put it.</li>
+      <li><b>Nothing is removed for how it makes anyone look.</b> Votes are only removed to fix an error, and corrections are noted.</li>
+    </ol>
+    <h2>Balance check</h2>
+    <div id="balance"></div>
+    <h2>What's counted so far</h2>
+    <div id="bills"></div>
+    <h2>Limits you should know</h2>
+    <ul>
+      <li><strong>Two layers of votes.</strong> <span id="nb"></span> Every profile also lists every roll call of the 119th Congress, and the party-loyalty and attendance numbers on each card are calculated from all of them. Featured votes are double-checked: each member's vote matches the official record from Voteview.</li>
+      <li><strong>A "no" isn't always the same "no."</strong> Senator Paul opposed H.R. 1 over the debt it added; Democrats opposed it over Medicaid and SNAP cuts. Cards that carry a stated reason show it.</li>
+      <li><strong>Who's shown:</strong> everyone serving in Congress on the roster date. Members who joined after a vote show "Not in office." See <a href="#changes">New Congress</a> for the January 2027 changeover.</li>
+      <li><strong>How each vote list was checked:</strong> against the House Clerk's roll calls, the Senate floor log or Congressional Record, or the cross-party names in major news coverage. Everyone else is recorded with their party's position, which matches the reported totals.</li>
+      <li><strong>Governors, state legislators, and local officials</strong> aren't included yet. Mayor Mamdani appears for New York as an example; he has no federal votes, so his placement comes from his public statements and is drawn with a dashed ring.</li>
+    </ul>
+    <h2>On the watch list</h2>
+    <p>Stances worth tracking next, with the kinds of votes that would show where members stand. Each becomes a scored vote only after the full roll call is checked.</p>
+    <ul class="watch">
+      <li style="--tc:#92400e"><b>War powers: Iran</b> Democrats forced more than a dozen Senate votes on the 2026 Iran war. The most recent failed 48–51 on Nov 19, 2026, with Collins, Murkowski and Paul voting yes and Fetterman no. Queued once every member's vote is confirmed.</li>
+      <li style="--tc:#0d9488"><b>Tariffs</b> Votes ending emergency tariffs on Canada and on the global "reciprocal" tariffs, in both chambers.</li>
+      <li style="--tc:#059669"><b>Health-care costs</b> Any new vote on ACA premium subsidies, Medicaid work rules, or drug prices.</li>
+      <li style="--tc:#d97706"><b>Government funding and the debt</b> Spending deadlines, shutdown votes and debt-limit votes in the 120th Congress.</li>
+      <li style="--tc:#be185d"><b>Voting rules</b> Proof-of-citizenship, mail voting and redistricting bills.</li>
+      <li style="--tc:#57534e"><b>Nominations</b> Cabinet and Supreme Court confirmations, where senators' votes are often the clearest signal.</li>
+      <li style="--tc:#64748b"><b>Ethics</b> Bills banning stock trading by members of Congress, and follow-ups on the Epstein files.</li>
+      <li style="--tc:#0891b2"><b>Immigration enforcement</b> Funding for detention and deportations, and limits on how enforcement operates.</li>
+      <li style="--tc:#65a30d"><b>AI and tech</b> Federal rules for AI, kids' online safety, and whether federal law overrides state AI laws.</li>
+    </ul>
+    <h2>Corrections</h2>
+    <p>Found something wrong? Tell us. Confirmed fixes and record checks are listed here, newest first.</p>
+    <p><button class="btn" data-report="other">Report an error</button></p>
+    <div id="corr"></div>
+    <h2>The raw data</h2>
+    <p>Everything this page uses, in one CSV: every member, their party, state, district, and each recorded vote (Y = yes, N = no, X = didn't vote, O = not in office yet, D = non-voting delegate).</p>
+    <button class="btn" id="copy-csv">Copy CSV</button> <span id="copy-msg" class="small mute" role="status"></span>
+    <p><textarea id="csv" readonly aria-label="Raw data as CSV"></textarea></p>
+    <h2>Sources</h2>
+    <ul id="srcs"></ul>
+    <p class="small mute">Roster data: the public-domain congress-legislators project, last updated <span id="ros-date"></span>. Votes last reviewed Dec 26, 2026.</p>
+  </div>
+</section>
+</main>
+
+<!-- PROFILE DIALOG -->
+<style>
+dialog{border:0;padding:0;border-radius:16px;max-width:min(640px,96vw);width:100%;background:var(--bg);color:var(--ink);box-shadow:0 20px 60px #0006}
+dialog::backdrop{background:#0008}
+.dlg{padding:20px;display:flex;flex-direction:column;gap:14px;max-height:88vh;overflow:auto}
+.dlg .x{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:22px;border:0;background:var(--panel);font-size:20px;cursor:pointer}
+.vote{border:1px solid var(--rule);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.vote h3{font-size:18px}.vote p{margin:0;font-size:15px}
+.kv{font-size:12px;font-weight:700;color:var(--mute);text-transform:none}
+.foot{background:var(--panel);margin-top:40px;padding:22px 0;font-size:14px}
+</style>
+<dialog id="dlg" aria-labelledby="dlg-h"><div class="dlg" id="dlg-body"></div></dialog>
+
+<footer class="foot"><div class="wrap">Where They Stand is nonpartisan and not affiliated with any party, campaign, or government office. Votes reviewed Dec 26, 2026. Found an error? Every vote links to its source so you can check it, and you can <button class="replink" data-report="other" style="color:inherit">report it here</button>.</div></footer>
+
+<script>
+{
+const ST={AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming',DC:'District of Columbia',PR:'Puerto Rico',GU:'Guam',VI:'U.S. Virgin Islands',AS:'American Samoa',MP:'Northern Mariana Islands'};
+const TERR=['DC','PR','GU','VI','AS','MP'];
+const PN={D:'Democrat',R:'Republican',I:'Independent'};
+const SWEAR='2027-01-03';
+// Statements shown beside votes. Never used in scoring.
+const NOTES={
+ 'Murkowski|AK':{OB:{said:'"Do I like this bill? No. But I tried to take care of Alaska\'s interests." She won a temporary SNAP carve-out for Alaska.',flag:'Words vs. vote: in June 2025 she said she wouldn\'t vote for a bill that takes health insurance away from Alaskans. She says her changes protected Alaska\'s most vulnerable.',src:'https://www.nbcdfw.com/news/business/money-report/gop-sen-murkowski-cast-crucial-vote-for-trumps-megabill-after-getting-key-carveout/3875967/?amp=1'},
+   RS:{said:'Called it a "mystery box" and tried to keep funding for Alaska\'s rural public radio stations; her amendment failed.',src:'https://www.murkowski.senate.gov/press/release/murkowski-speaks-out-on-rescission-package'},
+   AC:{said:'"We failed... We can\'t just say \'happy holidays, brace for next year.\'"',src:'https://www.boston.com/news/politics/2025/12/11/senate-rejects-extension-of-health-care-subsidies-as-costs-are-set-to-rise-for-millions-of-americans/'}},
+ 'Paul|KY':{OB:{said:'Opposed it over its deficit impact and the $5 trillion debt-limit increase.',flag:'Different reason: his "no" was against added debt, the opposite of most Democrats\' objection.',src:'https://m.washingtontimes.com/news/2025/jul/1/senate-narrowly-passes-trump-agenda-bill-night-negotiating-votes/'},
+   CR:{said:'The only Republican no; said the bill didn\'t cut spending enough.',flag:'Different reason: he opposed it from the opposite side of most Democrats.',src:'https://www.aol.com/articles/senate-approves-bipartisan-deal-end-021737918.html'},
+   WP:{said:'Co-sponsored the resolution; warned the strikes "may end up proving to be a strategic failure."',src:'https://abc7.com/post/senate-votes-down-resolution-block-trumps-ability-use-more-military-force-iran-without-authorization-congress/16866053/'}},
+ 'Collins|ME':{OB:{said:'Opposed it over its impact on Medicaid and rural hospitals.',src:'https://www.washington.edu/federalrelations/2025/07/01/big-beautiful-bill-passes-senate'}},
+ 'Tillis|NC':{OB:{said:'Opposed the Medicaid cuts, warning people would lose coverage. Announced afterward he wouldn\'t seek reelection.',src:'https://www.axios.com/2025/07/01/republican-senators-vote-big-beautiful-bill-trump'}},
+ 'Fetterman|PA':{LR:{said:'Said a "secure border" and support for immigration are "fully compatible."',src:'https://www.pbs.org/newshour/politics/senate-passes-immigrant-detention-bill-that-could-be-the-first-measure-trump-signs-into-law'},
+   CR:{said:'"I voted YES for the 15th time to REOPEN."',src:'https://www.foxnews.com/politics/eight-senate-democrats-break-ranks-party-leadership-end-historic-government-shutdown.amp'}},
+ 'Massie|KY':{OB:{said:'"It wasn\'t beautiful enough for me to vote for it." Opposed it over the deficit.',src:'https://www.yahoo.com/news/house-gop-clears-key-hurdle-075405529.html'}},
+ 'Fitzpatrick|PA':{OB:{said:'Voted for the first House version but opposed the final bill over Senate-added Medicaid cuts.',src:'https://m.washingtontimes.com/news/2025/jul/3/house-passes-big-beautiful-bill-sending-sweeping-tax-spending-cuts/'}},
+ 'Higgins|LA':{EF:{said:'Said the bill would reveal and injure thousands of innocent people, such as witnesses.',src:'https://www.wafb.com/2025/11/18/clay-higgins-stands-alone-house-passes-epstein-files-transparency-act-427-1/?outputType=amp'}}
+};
+const EXEC=[
+ {id:'potus',n:'Donald J. Trump',l:'Trump',p:'R',role:'President of the United States',ex:'S',
+  v:{LR:'S',OB:'S',RS:'S',GN:'S',CR:'S',EF:'S',HF:'S'},
+  note:'Presidents don\'t vote in Congress. Signing a bill into law counts as his position. Bills that failed in Congress never reached him.',ph:'202-456-1111',url:'https://www.whitehouse.gov'},
+ {id:'nyc',n:'Zohran Mamdani',l:'Mamdani',p:'D',role:'Mayor of New York City',ex:'T',s:'NY',
+  v:{LR:'T',OB:'T'},
+  note:'No federal votes. Placed only from public statements, drawn with a dashed ring.',
+  said:{LR:['Says he supports abolishing ICE; signed a Feb 2026 executive order strengthening the city\'s sanctuary rules. No statement on this bill itself.','https://www.goodmorningamerica.com/news/story/mayor-mamdani-supports-abolishing-ice-calls-humanity-dealing-129385475'],
+        OB:['Called it "robbery, plain and simple."','https://www.dailygazette.com/tribune/mamdani-blasts-trump-s-big-beautiful-bill-health-care-funding-cuts-with-swipes-at-cuomo/article_3e97ddc2-b083-5c86-b356-79bf5615b72d.html']},
+  url:'https://www.nyc.gov/mayors-office'}
+];
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ascii=s=>s.normalize('NFKD').replace(/[\u0300-\u036f]/g,'');
+const keyOf=m=>ascii(m.l)+'|'+m.s;
+const ini=n=>n.replace(/[^A-Za-z ]/g,'').split(' ').filter(w=>w.length>1&&!/^(Jr|Sr|II|III)$/.test(w)).map(w=>w[0]).filter((_,i,a)=>i==0||i==a.length-1).join('').toUpperCase();
+const VL={Y:'Yes',N:'No',X:'Didn\'t vote',O:'Not in office',D:'Non-voting',S:'Signed',T:'Opposed (said)','-':'No record'};
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let M=[],B=[],META={},ROS={},S={st:'',dist:'',ans:{},ch:'sen',hl:'all',mv:'ov',lm:'all',zip:'',share:false,polls:{},qi:0,qmode:'focus',seen:null,qall:false,mall:false,ascope:'st',amap:'n'};
+try{Object.assign(S,JSON.parse(localStorage.getItem('wts')||'{}'))}catch(e){}
+let BADGE={};
+const isBio=id=>/^[A-Z]\d{6}$/.test(id||'');
+const bioLink=m=>isBio(m.id)?`<a class="bio" href="https://bioguide.congress.gov/search/bio/${m.id}" target="_blank" rel="noopener">Official photo &amp; bio ↗</a>`:'';
+const avatar=(m,big)=>{const sh=BADGE[m.s];const tag=m.ex?'':m.c=='sen'?'★':(TERR.includes(m.s)?'Del':(m.dist==0?'AL':m.dist));return `<span class="av${m.ex?' dash':''}${big?' big':''}" style="--pc:var(--${m.p})" aria-hidden="true">${sh?`<svg viewBox="0 0 100 100"><path d="${sh}"/></svg>`:''}<b>${esc(ini(m.n))}</b>${tag!==''?`<i>${tag}</i>`:''}</span>`};
+const save=()=>{try{localStorage.setItem('wts',JSON.stringify(S))}catch(e){}if(typeof pushMine=='function'&&S.share&&COMM[CUID]&&(COMM[CUID].st!=S.st||COMM[CUID].dist!=(S.dist===''?'':String(S.dist))))pushMine()};
+const bill=k=>B.find(b=>b.k==k);
+const isNew=m=>m.since&&m.since>=SWEAR;
+
+function voteOf(m,k){
+  if(m.ex)return m.v[k]||'-';
+  const b=bill(k),r=b?.votes[m.c];
+  if(!r)return '-';
+  if(m.c=='rep'&&TERR.includes(m.s))return 'D';
+  if(m.since>r.date)return 'O';
+  const key=keyOf(m);
+  if(r.over[key])return r.over[key];
+  const p=META.partyAtVote?.[key]||m.p;
+  return r.d[p]||r.d.D;
+}
+const billsFor=m=>m.ex?B.filter(b=>m.v[b.k]):B.filter(b=>b.votes[m.c]);
+const partyNow=m=>META.partyAtVote?.[keyOf(m)]||m.p;
+let PM={};
+function partyMaj(){for(const ch of['sen','rep'])for(const b of B)for(const p of['D','R']){const xs=M.filter(m=>m.c==ch&&partyNow(m)==p).map(m=>voteOf(m,b.k)).filter(v=>v=='Y'||v=='N');const y=xs.filter(v=>v=='Y').length;PM[ch+b.k+p]=xs.length?(y*2>xs.length?'Y':y*2<xs.length?'N':null):null}}
+const broke=(m,k)=>{if(m.ex)return false;const v=voteOf(m,k),p=partyNow(m)=='I'?'D':partyNow(m),maj=PM[m.c+k+p];return (v=='Y'||v=='N')&&maj&&v!=maj};
+const norm=v=>v=='S'?'Y':v=='T'?'N':v;
+function matchScore(m){let a=0,t=0;for(const b of B){const u=S.ans[b.k];if(u!=='Y'&&u!=='N')continue;const v=norm(voteOf(m,b.k));if(v!='Y'&&v!='N')continue;t++;if(v==u)a++}return t?{a,t}:null}
+const roleOf=m=>m.ex?m.role:(m.c=='sen'?`U.S. Senator · ${ST[m.s]}`:(TERR.includes(m.s)?`Delegate · ${ST[m.s]}`:`U.S. Representative · ${m.s}-${m.dist==0?'At large':m.dist}`));
+const acts=m=>`${m.ph?`<a href="tel:${esc(m.ph)}">Call ${esc(m.ph)}</a>`:''}${m.url?`<a href="${esc(m.url)}">Website</a>`:''}${m.cf?`<a href="${esc(m.cf)}">Email form</a>`:''}`;
+
+// ---- full roll-call record (Voteview) ----
+const RCD={},RCP={};let RCLOAD=null;
+function loadRC(){if(RCLOAD)return RCLOAD;RCLOAD=fetch('rc/index.json').then(r=>r.json()).then(ix=>Promise.all(['H','S'].map(ch=>Promise.all(ix.congresses.map(cg=>fetch('rc/'+ch+cg+'.json').then(r=>r.json()))).then(ds=>{const out={rc:[],v:{}};let off=0;const ids=new Set(ds.flatMap(d=>Object.keys(d.v)));
+  for(const d of ds){for(const id of ids)out.v[id]=(out.v[id]||'')+(d.v[id]||'.'.repeat(d.rc.length));out.rc.push(...d.rc);off+=d.rc.length}RCD[ch]=out;rcMaj(ch)})))).catch(()=>{});return RCLOAD}
+function rcMaj(ch){const d=RCD[ch],n=d.rc.length,ms=M.filter(m=>m.c==(ch=='H'?'rep':'sen'));const maj={D:new Array(n),R:new Array(n)};
+  for(const p of['D','R']){const ys=new Int16Array(n),ns=new Int16Array(n);for(const m of ms){const pp=partyNow(m)=='I'?'D':partyNow(m);if(pp!=p)continue;const s=d.v[m.id];if(!s)continue;for(let i=0;i<n;i++){const c=s.charCodeAt(i);if(c==89)ys[i]++;else if(c==78)ns[i]++}}for(let i=0;i<n;i++)maj[p][i]=ys[i]>ns[i]?'Y':ns[i]>ys[i]?'N':''}
+  RCP[ch]=maj}
+function rcStats(m){if(m.ex)return null;const ch=m.c=='rep'?'H':'S',d=RCD[ch];if(!d)return null;const s=d.v[m.id];if(!s)return null;const p=partyNow(m)=='I'?'D':partyNow(m),mj=RCP[ch][p];let tot=0,cast=0,w=0,t=0,miss=0;
+  for(let i=0;i<s.length;i++){const c=s[i];if(c=='.')continue;tot++;if(c=='Y'||c=='N'){cast++;if(mj[i]){t++;if(c==mj[i])w++}}else miss++}
+  return tot?{tot,cast,miss,w,t,pct:t?Math.round(100*w/t):0,mp:Math.round(100*miss/tot)}:null}
+const billUrl=b=>{const m=/^(HR|S|HJRES|SJRES|HRES|SRES|HCONRES|SCONRES|PN)(\d+)$/.exec(b||'');if(!m)return '';const t={HR:'house-bill',S:'senate-bill',HJRES:'house-joint-resolution',SJRES:'senate-joint-resolution',HRES:'house-resolution',SRES:'senate-resolution',HCONRES:'house-concurrent-resolution',SCONRES:'senate-concurrent-resolution'}[m[1]];return m[1]=='PN'?`https://www.congress.gov/nomination/119th-congress/${m[2]}`:`https://www.congress.gov/bill/119th-congress/${t}/${m[2]}`};
+const billLab=b=>(b||'').replace(/^HCONRES/,'H.Con.Res. ').replace(/^SCONRES/,'S.Con.Res. ').replace(/^HJRES/,'H.J.Res. ').replace(/^SJRES/,'S.J.Res. ').replace(/^HRES/,'H.Res. ').replace(/^SRES/,'S.Res. ').replace(/^HR/,'H.R. ').replace(/^S(?=\d)/,'S. ').replace(/^PN/,'Nomination PN');
+const RCV={Y:'Yes',N:'No',P:'Present','-':"Didn't vote"};
+let RCF={id:null,q:'',f:'all',n:25};
+function rcList(m){const el=$('rclist');if(!el)return;const ch=m.c=='rep'?'H':'S',d=RCD[ch];if(!d){el.innerHTML='<p class="small mute">Loading the full record…</p>';loadRC().then(()=>{if(RCF.id==m.id)rcList(m)});return}
+  const s=d.v[m.id];if(!s){el.innerHTML='<p class="small mute">No roll calls on record yet.</p>';return}
+  const p=partyNow(m)=='I'?'D':partyNow(m),mj=RCP[ch][p],q=RCF.q.toLowerCase();const rows=[];
+  for(let i=d.rc.length-1;i>=0;i--){const c=s[i];if(c=='.')continue;const r=d.rc[i];const br=(c=='Y'||c=='N')&&mj[i]&&c!=mj[i];
+    if(RCF.f=='broke'&&!br)continue;if(RCF.f=='miss'&&!(c=='-'||c=='P'))continue;
+    if(q&&!(r[2]+' '+r[3]+' '+r[4]).toLowerCase().includes(q))continue;rows.push([r,c,br])}
+  const shown=rows.slice(0,RCF.n);
+  el.innerHTML=`<p class="small mute">${rows.length} matching roll call${rows.length==1?'':'s'}</p>`+shown.map(([r,c,br])=>{const u=billUrl(r[2]);return `<div class="rcrow"><div><span class="kv">${esc(r[1])} · ${u?`<a href="${u}" target="_blank" rel="noopener">${esc(billLab(r[2]))}</a>`:esc(billLab(r[2])||'Procedural')} · ${esc(r[3])}</span><p>${esc(r[4]||'')}</p><span class="small mute">${esc(r[5])} ${r[6]}–${r[7]}${br?' · <strong>voted against most of their party</strong>':''}</span></div><span class="chip ${c=='Y'?'Y':c=='N'?'N':'X'}">${RCV[c]||c}</span></div>`}).join('')+(rows.length>RCF.n?`<button class="btn ghost" id="rc-more" style="margin-top:8px">Show 25 more</button>`:'')+`<p class="small" style="margin-top:8px">Spot a vote that looks wrong? <button class="replink" data-report="vote" data-rm="${esc(m.n)}">Report it</button></p>`;
+  const mb=$('rc-more');if(mb)mb.onclick=()=>{RCF.n+=25;rcList(m)};
+}
+function rcSection(m){if(m.ex)return '';RCF={id:m.id,q:'',f:'all',n:25};
+  return `<h3 style="margin:22px 0 6px">Every recorded vote</h3><p class="small mute">All roll-call votes since January 2025, from <a href="https://voteview.com">Voteview</a> (UCLA), which compiles the official House and Senate records. The votes above are featured ones with plain-language summaries.</p>
+  <div class="rcbar"><input id="rc-q" type="search" placeholder="Search bills, e.g. farm, Iran, H.R. 1" aria-label="Search this member's votes"><div class="seg" role="group" aria-label="Filter"><button data-rcf="all" aria-pressed="true">All</button><button data-rcf="broke" aria-pressed="false">Against party</button><button data-rcf="miss" aria-pressed="false">Missed</button></div></div><div id="rclist"></div>`}
+function rcWire(m){const q=$('rc-q');if(!q)return;let t;q.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{RCF.q=q.value.trim();RCF.n=25;rcList(m)},200)};
+  document.querySelectorAll('[data-rcf]').forEach(b=>b.onclick=()=>{RCF.f=b.dataset.rcf;RCF.n=25;document.querySelectorAll('[data-rcf]').forEach(x=>x.setAttribute('aria-pressed',x==b));rcList(m)});rcList(m)}
+
+function loyalty(m){if(m.ex)return null;let w=0,t=0;const br=[];for(const b of B){if(!b.votes[m.c])continue;const v=voteOf(m,b.k);if(v!='Y'&&v!='N')continue;const p=partyNow(m)=='I'?'D':partyNow(m),maj=PM[m.c+b.k+p];if(!maj)continue;t++;if(v==maj)w++;else br.push(b)}return t?{w,t,br,pct:Math.round(100*w/t)}:null}
+function loyHtml(m,full){const lab=partyNow(m)=='I'?'Democrats (their caucus)':PN[partyNow(m)]+'s';const F=rcStats(m);
+  if(F)return `<div class="loy"><div class="loyb" role="img" aria-label="${F.pct}% with party"><i style="width:${F.pct}%"></i></div><span><strong>Sides with ${esc(lab)} ${F.pct}%</strong> · misses ${F.mp}% of votes</span>${full?`<span class="small mute">Across all ${F.tot.toLocaleString()} roll calls: ${F.t-F.w} votes against most of their party, ${F.miss} missed.</span>`:''}</div>`;
+  const L=loyalty(m);if(!L)return '';
+  return `<div class="loy"><div class="loyb" role="img" aria-label="${L.pct}% with party"><i style="width:${L.pct}%"></i></div><span><strong>Voted with most ${esc(lab)} ${L.w} of ${L.t} times</strong>${L.br.length?` · broke ranks ${L.br.length}×`:' · never broke ranks'}</span>${full&&L.br.length?`<span class="small mute">Broke ranks on: ${L.br.map(b=>esc(b.name)).join(', ')}</span>`:''}</div>`}
+let LOC=null;fetch('local.json').then(r=>r.json()).then(d=>{LOC=d;if(!$('v-reps').hidden&&S.st)renderReps()}).catch(()=>{});
+const mon=d=>{if(!d||!/^\d{4}-\d\d/.test(d))return d||'';const [y,m]=d.split('-');return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y};
+const usaGov=st=>'https://www.usa.gov/states/'+(ST[st]||'').toLowerCase().replace(/[^a-z]+/g,'-');
+function lcard(o,kind,st){const sw=LOC&&today()>=LOC.switch&&o.elect,cur=sw?{n:o.elect.n,p:o.elect.p,since:LOC.switch}:o;
+  const m={n:cur.n,p:cur.p,s:st,ex:'L'};
+  const role=kind=='gov'?`Governor of ${ST[st]}`:`Mayor of ${o.city}`;
+  return `<article class="card lcard" style="--pc:var(--${cur.p})"><div class="who">${avatar(m)}<div><h3>${esc(cur.n)}</h3><div class="role">${esc(PN[cur.p]||'Independent')} · ${esc(role)}${cur.since?` · since ${esc(mon(cur.since))}`:''}</div></div></div>
+  ${o.re&&!sw?'<span class="agree">Re-elected in November 2026</span>':''}${o.prev&&!sw?`<p class="small mute" style="margin:6px 0 0">Succeeded ${esc(o.prev)} after the 2026 election.</p>`:''}
+  ${o.elect&&!sw?`<div class="elect"><b>${kind=='gov'?'Governor':'Mayor'}-elect: ${esc(o.elect.n)} (${esc(o.elect.p)})</b><span>Takes office in ${esc(o.elect.start)}</span></div>`:''}
+  ${kind=='mayor'&&o.rank?`<p class="small mute" style="margin:6px 0 0">${esc(o.city)} is the ${ord(o.rank)} largest U.S. city.</p>`:''}
+  <div class="acts">${kind=='gov'?`<a href="${usaGov(st)}">Contact info on USA.gov ↗</a>`:''}<a href="https://www.google.com/search?q=${encodeURIComponent(role+' official website')}">Official website ↗</a></div></article>`}
+function localHtml(st){if(!LOC)return '';const g=LOC.gov[st],ms=LOC.mayors.filter(m=>m.s==st);if(!g&&!ms.length)return '';
+  let h=`<div class="sec-h" style="margin-top:26px"><h2>State and city leaders</h2><span class="small mute">Updated ${esc(LOC.updated)}</span></div><p class="small mute" style="max-width:70ch">Governors and mayors don't vote in Congress. Their records are state and city laws, budgets and vetoes, which this site doesn't score yet, so their cards show who they are, when they took office and any change coming.</p>`;
+  if(g)h+=`<h3>Your governor</h3><div class="grid">${lcard(g,'gov',st)}</div>`;
+  if(ms.length)h+=`<h3>${ms.length==1?'Mayor of':'Mayors of'} ${ms.length==1?esc(ms[0].city):'the largest cities in '+esc(ST[st])}</h3><div class="grid">${ms.map(m=>m.city=='New York City'?card(EXEC[1]):lcard(m,'mayor',st)).join('')}</div>`;
+  return h}
+function card(m){
+  const pc=`var(--${m.p})`;
+  const bs=billsFor(m);
+  const bsr=bs.slice().sort((x,y)=>lastDate(y).localeCompare(lastDate(x))),more=bsr.length-5;
+  const rows=bsr.slice(0,3).map(b=>{const v=voteOf(m,b.k);const n=NOTES[keyOf(m)]?.[b.k];return `<span>${esc(b.name)} <span class="mute small">${esc(b.num)}</span>${broke(m,b.k)?' <span class="flag">Broke with party</span>':''}${n?.flag?' <span class="flag">Flagged</span>':''}</span><span class="chip ${v=='-'?'O':v}">${esc(VL[v])}</span>`}).join('');
+  const sc=matchScore(m);
+  const nb=isNew(m)?'<span class="newb">New member</span>':'';
+  return `<article class="card" style="--pc:var(--${m.p})"><div class="who">${avatar(m)}<div><h3>${esc(m.n)}</h3><div class="role">${esc(PN[m.p])} · ${esc(roleOf(m))}${m.since?` · since ${esc(m.since.slice(0,4))}`:''}</div>${bioLink(m)}</div></div>
+  ${nb}${sc?`<span class="agree">Votes the way you would on ${sc.a} of ${sc.t}</span>`:''}${loyHtml(m)}
+  <div class="vrow">${isNew(m)?'<span class="mute">Sworn in after the votes below were taken. Tracking starts with their first recorded vote.</span><span></span>':''}${rows}</div>
+  <div class="acts"><button data-open="${esc(m.id)}">Full record</button>${acts(m)}</div></article>`}
+
+function renderReps(){
+  const dl=$('dist'),q=$('q').value.trim().toLowerCase();
+  let h='';
+  if(q.length>=2){
+    const hits=M.filter(m=>ascii(m.n).toLowerCase().includes(ascii(q))).slice(0,24);
+    h+=`<div class="sec-h"><h2>Search results</h2><span class="mute small">${hits.length} found</span></div><div class="grid">${hits.map(card).join('')||'<p>No one in Congress matches that name.</p>'}</div>`;
+  }
+  if(!S.st){$('dist-l').hidden=true;$('reps-out').innerHTML=h+`<div class="sec-h"><h2>Start by choosing your state above</h2></div><p class="mute">Or see the President's record:</p><div class="grid">${card(EXEC[0])}</div>`;return}
+  const reps=M.filter(m=>m.c=='rep'&&m.s==S.st).sort((a,b)=>a.dist-b.dist);
+  dl.innerHTML=`<option value="">All districts (${reps.length})</option>`+reps.map(r=>`<option value="${r.dist}">${r.dist==0?'At large':'District '+r.dist} · ${esc(r.l)}</option>`).join('');
+  dl.value=S.dist;$('dist-l').hidden=reps.length<2;
+  const sens=M.filter(m=>m.c=='sen'&&m.s==S.st);
+  const mine=S.dist!==''?reps.filter(r=>String(r.dist)===String(S.dist)):reps;
+  if(REDRAWN.includes(S.st)){const aft=today()>=SWEAR;h+=`<div class="dchg"><b>⚠ ${aft?`Your district may have changed`:`Your district may change on January 3`}</b><p>${esc(ST[S.st])} ${aft?'started using':'starts using'} new congressional district lines on Jan 3, 2027. Your two senators don't change. Your House district number and member ${aft?'may be different from before':'may be different after that date'}${aft?', and the district map here still shows the old lines until the Census Bureau publishes the new ones':''}.</p><p><a href="https://www.house.gov/representatives/find-your-representative">Check your district by street address on house.gov ↗</a>${aft?' · Until then, all of '+esc(ST[S.st])+"'s House members are listed below.":''}</p></div>`}
+  h+=`<div class="sec-h"><h2>${esc(ST[S.st])}</h2><span class="mute small">Roster as of ${esc(ROS.updated)} · <a href="#changes">changes</a></span></div>`;
+  if(!Object.keys(S.ans).length)h+=`<div class="note">Take the <a href="#match">quiz</a> to see how often each of them voted the way you would.</div>`;
+  h+=sens.length?`<h3 style="margin-top:18px">Your senators</h3><div class="grid">${sens.map(card).join('')}</div>`:`<p class="note">${esc(ST[S.st])} has no U.S. senators.</p>`;
+  h+=`<h3>${mine.length>1?'House members':'Your House member'}</h3><div class="grid">${mine.map(card).join('')}</div>`;
+  h+=`<h3>President</h3><div class="grid">${card(EXEC[0])}</div>`;
+  h+=localHtml(S.st);
+  $('reps-out').innerHTML=h;
+}
+
+function profile(id){
+  const m=M.find(x=>x.id==id)||EXEC.find(x=>x.id==id);if(!m)return;
+  const n=NOTES[keyOf(m)]||{},bs=billsFor(m);
+  const items=bs.map(b=>{const v=voteOf(m,b.k),nn=n[b.k],ms=m.said?.[b.k];
+   const said=nn?`<p><span class="kv">What they said</span><br>${esc(nn.said)} <a href="${esc(nn.src)}">source</a></p>`:ms?`<p><span class="kv">What they said</span><br>${esc(ms[0])} <a href="${esc(ms[1])}">source</a></p>`:'';
+   const fl=nn?.flag?`<p><span class="flag">Flagged</span> ${esc(nn.flag)}</p>`:'';
+   const u=S.ans[b.k],vv=norm(v);const ag=(u=='Y'||u=='N')&&(vv=='Y'||vv=='N')?(u==vv?'<span class="agree">Same as your answer</span>':'<span class="flag">Different from your answer</span>'):'';
+   return `<div class="vote"><div style="display:flex;justify-content:space-between;gap:8px;align-items:flex-start"><div><span class="kv">${esc(b.date)} · ${esc(b.topic)}</span><h3>${esc(b.name)} (${esc(b.num)})</h3></div><span class="chip ${v=='-'?'O':v}">${esc(VL[v])}</span></div>
+   <p>${esc(b.plain)}</p><p class="small mute">${esc(b.result)}${broke(m,b.k)?' · <strong>broke with most of their party</strong>':''}</p>${said}${fl}${ag}
+   <p class="small">${b.src.map(s=>`<a href="${esc(s[1])}">${esc(s[0])}</a>`).join(' · ')} · <button class="replink" data-report="vote" data-rv="${esc(b.name+' ('+b.num+')')}" data-rm="${esc(m.n)}">Report an error</button></p></div>`}).join('');
+  const sc=matchScore(m);
+  $('dlg-body').innerHTML=`<button class="x" aria-label="Close" id="dlg-x">×</button>
+   <div class="who">${avatar(m,1)}<div><h2 id="dlg-h" style="font-size:26px">${esc(m.n)}</h2><div class="role">${esc(PN[m.p])} · ${esc(roleOf(m))}${m.since?` · in this chamber since ${esc(m.since.slice(0,4))}`:''}${m.end?` · term ends ${esc(m.end.slice(0,4))}`:''}</div>${bioLink(m)}</div></div>
+   ${m.note?`<p class="note">${esc(m.note)}</p>`:''}${isNew(m)?'<p class="note">New member of the 120th Congress. No reviewed votes yet.</p>':''}
+   ${sc?`<span class="agree">Votes the way you would on ${sc.a} of ${sc.t}</span>`:''}${loyHtml(m,1)}
+   ${items}
+   <p class="small mute">${bs.length} recorded ${bs.length==1?'vote has':'votes have'} been reviewed for this person so far. The full record is at <a href="https://www.congress.gov">congress.gov</a>.</p>
+   ${rcSection(m)}
+   <div class="acts">${acts(m)}</div>`;
+  const d=$('dlg');try{d.showModal()}catch(e){d.setAttribute('open','')}
+  $('dlg-x').onclick=()=>d.close();rcWire(m);
+}
+
+const lastDate=b=>Object.values(b.votes).map(r=>r.date).sort().pop();
+const recentB=()=>B.slice().sort((a,b)=>lastDate(b).localeCompare(lastDate(a)));
+function qMeta(b){return `${esc(b.topic)} · ${esc(Object.keys(b.votes).map(c=>c=='sen'?'Senate':'House').join(' + '))} vote · ${esc(b.date)}`}
+function qReveal(b){const u=S.ans[b.k];if(!u)return '';const reps=myReps().filter(m=>b.votes[m.c]);
+  const rs=reps.map(m=>{const v=norm(voteOf(m,b.k));const c=yn(u)&&yn(v)?(u==v?'ok':'no'):'';return `<span class="mt ${c}">${esc(m.l)}: ${esc(VL[voteOf(m,b.k)])}${c=='ok'?' ✓':''}</span>`}).join(' ');
+  return `<div class="reveal" role="status"><h3>What actually happened</h3><p>${esc(b.result)}</p>${rs?`<p>Your members: ${rs}</p>`:`<p><a href="#reps">Choose your state</a> to see how your own members voted.</p>`}</div>`}
+function qCard(b,i,n,mini){const lead=b.plain.split(/(?<=\.)\s/),first=lead.shift(),rest=lead.join(' ');
+  return `<article class="q${mini?' mini':''}" style="--tc:${tc(b)}"><span class="qk">${mini?'':`Question ${i+1} of ${n} · `}${qMeta(b)}</span>${isNewB(b)?'<span class="newtag">New</span>':''}<h2>${esc(b.q)}</h2>
+  <p class="lead">${esc(first)}</p>${rest?`<details><summary>More about ${esc(b.num)}</summary><p class="more">${esc(rest)}</p></details>`:''}
+  <div class="sides2"><div class="pro"><b>Supporters say</b>${esc(b.pro)}</div><div class="con"><b>Opponents say</b>${esc(b.con)}</div></div>
+  <div class="ans" role="group" aria-label="Your answer">${[['Y','Yes'],['N','No'],['S','Not sure']].map(([k,l])=>`<button data-q="${b.k}" data-a="${k}" aria-pressed="${S.ans[b.k]==k}"${k=='S'?' class="skip"':''}>${l}</button>`).join('')}</div>${qReveal(b)}<button class="replink" data-report="summary" data-rv="${esc(b.name+' ('+b.num+')')}">Report an error</button></article>`}
+const isNewB=b=>Array.isArray(S.seen)&&!S.seen.includes(b.k);
+function quickOrder(){const all=recentB(),by={};all.forEach(b=>(by[b.topic]=by[b.topic]||[]).push(b));const ts=Object.keys(by).sort((a,b)=>lastDate(by[b][0]).localeCompare(lastDate(by[a][0])));const out=[];for(let r=0;out.length<all.length;r++)for(const t of ts)if(by[t][r])out.push(by[t][r]);return out}
+function qSet(){const all=recentB();if(S.qall=='new'){const n=all.filter(isNewB).slice(0,3);if(n.length)return n;S.qall=false}
+  if(typeof S.qall=='string'&&S.qall.startsWith('t:')){const t=S.qall.slice(2),n=all.filter(b=>b.topic==t);if(n.length)return n;S.qall=false}
+  return quickOrder().slice(0,5+(S.qx||0))}
+function renderQuiz(){
+  const QB=qSet(),n=QB.length;
+  S.qi=Math.min(Math.max(0,S.qi||0),n-1);
+  const done=QB.filter(b=>S.ans[b.k]).length,list=S.qmode=='list';
+  const tps=[...new Set(B.map(b=>b.topic))].sort(),mode=S.qall=='new'?'new':(typeof S.qall=='string'&&S.qall.startsWith('t:'))?S.qall:'quick';
+  let h=`<div class="qbar"><span class="qlead">${mode=='new'?'The newest votes':mode=='quick'?`${n} quick questions`:`${n} question${n==1?'':'s'} on ${esc(S.qall.slice(2).toLowerCase())}`} · about ${Math.max(1,Math.round(n*0.4))} min</span><label class="qtopic">Topic <select id="qtopic"><option value="quick">A quick mix</option>${tps.map(t=>`<option value="t:${esc(t)}" ${S.qall=='t:'+t?'selected':''}>${esc(t)}</option>`).join('')}</select></label></div>`;
+  {const b=QB[S.qi];
+    h+=`<div class="qprog" aria-label="Progress">${QB.map((x,i)=>`<button data-qi="${i}" class="${S.ans[x.k]?'done':''}${i==S.qi?' cur':''}${isNewB(x)?' nw':''}" aria-label="Question ${i+1}${S.ans[x.k]?', answered':''}${isNewB(x)?', new':''}">${i+1}</button>`).join('')}<span>${done} of ${n} answered</span></div>`;
+    h+=qCard(b,S.qi,n)+`<div class="qnav"><button data-qi="${S.qi-1}" ${S.qi==0?'disabled':''}>← Back</button>${S.qi<n-1?`<button class="${S.ans[b.k]?'nx':''}" data-qi="${S.qi+1}">${S.ans[b.k]?'Next question →':'Skip →'}</button>`:`<button class="nx" data-qres="1">See your results ↓</button>`}</div>${S.qi==n-1&&mode=='quick'&&n<B.length?`<p class="qmore">Done here? Your results are below. <button class="linkbtn" data-qx="1">Or try 5 more →</button></p>`:''}<p class="qhint">Keyboard: Y yes · N no · ← → move</p>`}
+  $('qs').innerHTML=h;
+  const qt=$('qtopic');if(qt)qt.onchange=()=>{S.qall=qt.value=='quick'?false:qt.value;S.qi=0;save();renderQuiz()};
+  renderRes();renderAlerts();renderPolls();
+}
+function renderRes(){
+  const n=B.filter(b=>S.ans[b.k]=='Y'||S.ans[b.k]=='N').length;
+  if(!n){$('res').innerHTML='';return}
+  const rows=list=>list.map(m=>{const s=matchScore(m);return s?{m,s,pct:Math.round(100*s.a/s.t)}:null}).filter(Boolean).sort((a,b)=>b.pct-a.pct||b.s.t-a.s.t);
+  const bar=r=>`<div class="bar"><button style="all:unset;cursor:pointer;font-weight:600;text-decoration:underline" data-open="${esc(r.m.id)}">${esc(r.m.n)} <span class="mute small">(${esc(r.m.p)}${r.m.s?'-'+esc(r.m.s):''})</span></button><span class="track"><i style="width:${r.pct}%"></i></span><span>${r.s.a} of ${r.s.t}</span></div>`;
+  const mine=S.st?M.filter(m=>m.s==S.st&&(m.c=='sen'||S.dist===''||String(m.dist)===String(S.dist))).concat(EXEC.filter(e=>e.id=='potus'||e.s==S.st)):[EXEC[0]];
+  $('res').innerHTML=`<div class="sec-h"><h2>Your results</h2><span><button class="play" data-share="1" style="min-height:42px;font-size:15px">Share my results ↗</button> <a href="#map" style="margin-left:10px">See yourself on the map →</a></span></div>
+  ${S.st?`<h3 style="margin:14px 0 6px">Your representatives</h3>`:`<p class="note">Choose your state under <a href="#reps">My representatives</a> to see your own senators and House member here.</p>`}${rows(mine).map(bar).join('')}
+  <details style="margin-top:14px"><summary>Compare with all 100 senators</summary><p class="small mute">Scores count only questions you answered and votes they cast. With few answers, many senators tie.</p>
+  ${rows(M.filter(m=>m.c=='sen')).map(bar).join('')}</details>`;
+}
+
+const TC={'Immigration':'#0891b2','Spending & taxes':'#d97706','Economy & tech':'#65a30d','War & foreign policy':'#92400e','Government transparency':'#64748b','Health care':'#059669','Nominations':'#57534e','Elections & voting':'#be185d','Trade & tariffs':'#0d9488','Crime & public safety':'#4338ca'};
+const tc=b=>TC[b.topic]||'#2e6f8e';
+const Y=v=>{v=norm(v);return v=='Y'?1:v=='N'?0:null};
+function mapAll(){return B.filter(b=>b.votes[S.ch]).sort((x,y)=>y.votes[S.ch].date.localeCompare(x.votes[S.ch].date))}
+function mapList(){let a=mapAll();if(!S.mall){const sel=a.findIndex(b=>b.k==S.mv);a=a.slice(0,Math.max(5,sel+1))}return (S.ch=='sen'?[{k:'ov'}]:[]).concat(a)}
+function stepMap(d){const L=mapList(),i=L.findIndex(b=>b.k==S.mv);S.mv=L[(i+d+L.length)%L.length].k;save();renderMap();const el=document.querySelector('.bchip[aria-pressed=true]');el&&el.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'})}
+function renderMap(){
+  const mine=S.hl=='mine'&&S.st;
+  const dot=m=>`<button class="dot${m.ex?' ex':''}${mine&&m.s==S.st?' hl':''}${S.mv!='ov'&&broke(m,S.mv)?' x':''}" style="--pc:var(--${m.p})" data-open="${esc(m.id)}" aria-label="${esc(m.n+', '+PN[m.p]+(m.s?', '+m.s:''))}" title="${esc(m.n+' ('+m.p+(m.s?'-'+m.s:'')+')')}">${BADGE[m.s]?`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${BADGE[m.s]}"/></svg>`:''}<em>${esc(ini(m.n))}</em></button>`;
+  const youDot='<span class="dot me" role="img" aria-label="You"><em>You</em></span>';
+  const L=mapList();
+  if(!L.find(b=>b.k==S.mv))S.mv=L[0].k;
+  $('mv').innerHTML=L.map(b=>b.k=='ov'?`<button class="bchip" style="--tc:var(--slate)" data-mv="ov" aria-pressed="${S.mv=='ov'}"><b>Overview</b><span>Spending × immigration</span></button>`:`<button class="bchip" style="--tc:${tc(b)}" data-mv="${b.k}" aria-pressed="${S.mv==b.k}"><b>${esc(b.name)}</b><span>${esc(b.topic)} · ${esc(b.date)}</span></button>`).join('')+(mapAll().length>5?`<button class="bchip" style="--tc:var(--rule);justify-content:center" data-mall="1"><b>${S.mall?'Show latest 5':'Show all '+mapAll().length+' votes'}</b><span>${S.mall?'Shorter list':'Older votes too'}</span></button>`:'');
+  const pool=M.filter(m=>m.c==S.ch).concat(S.ch=='sen'?EXEC:[]);
+  const box=$('mx');box.classList.toggle('dimo',!!mine);
+  if(S.mv=='ov'){
+    const pts=pool.map(m=>{const imm=Y(voteOf(m,'LR'));const sp=['OB','RS'].map(k=>Y(voteOf(m,k))).filter(x=>x!==null);return{m,imm,sp:sp.length?sp.reduce((a,b)=>a+b,0)/sp.length:null}});
+    const ua=['OB','RS'].map(k=>S.ans[k]=='Y'?1:S.ans[k]=='N'?0:null).filter(x=>x!==null);
+    const u={imm:S.ans.LR=='Y'?1:S.ans.LR=='N'?0:null,sp:ua.length?ua.reduce((a,b)=>a+b,0)/ua.length:null};
+    const col=s=>s===null?null:s<0.25?0:s>0.75?2:1;
+    let h=`<div class="bhead" style="--tc:var(--slate)"><span class="kick">Overview · Senate</span><h2>Two big questions of 2025, side by side</h2><p>Across: how each senator voted on the two budget-cutting bills, H.R. 1 and the rescissions package. Down: the Laken Riley Act, which requires detaining immigrants charged with certain crimes. Everyone with the same record shares a box.</p></div>
+    <div class="mx"><span></span><span class="hd">Against both cuts</span><span class="hd">Split</span><span class="hd">For both cuts</span>`;
+    for(const [row,lab] of [[1,'Detention: yes'],[0,'Detention: no']]){
+      h+=`<span class="rh">${lab}</span>`;
+      for(const c of [0,1,2]){const here=pts.filter(p=>p.imm===row&&col(p.sp)===c),you=u.imm===row&&col(u.sp)===c;
+        h+=`<div class="cell"><span class="n">${here.length} ${here.length==1?'person':'people'}${you?' · and you':''}</span>${you?youDot:''}${here.sort((a,b)=>a.m.p.localeCompare(b.m.p)||(a.m.s||'').localeCompare(b.m.s||'')).map(p=>dot(p.m)).join('')}</div>`}
+    }
+    h+='</div>';
+    const out=pts.filter(p=>p.imm===null||p.sp===null);
+    if(out.length)h+=`<p class="small mute" style="margin-top:12px">Not placed (not in office for these votes):</p><div class="dots">${out.map(p=>dot(p.m)).join('')}</div>`;
+    if(u.imm===null||u.sp===null)h+=`<p class="note" style="margin-top:12px">Answer the Laken Riley, H.R. 1 and rescissions questions in the <a href="#match">quiz</a> to add your own dot.</p>`;
+    box.innerHTML=h;
+  } else {
+    const b=bill(S.mv),r=b.votes[S.ch];
+    const g=v=>pool.filter(m=>!m.ex&&norm(voteOf(m,b.k))==v);
+    const ys=g('Y'),ns=g('N'),xs=pool.filter(m=>!m.ex&&!['Y','N'].includes(norm(voteOf(m,b.k))));
+    const tot=ys.length+ns.length+xs.length||1,u=S.ans[b.k];
+    const groups=list=>['D','I','R'].map(p=>[p,list.filter(m=>partyNow(m)==p).sort((a,c)=>(a.s||'').localeCompare(c.s||''))]).filter(([,x])=>x.length).map(([p,x])=>`<div class="pg"><span class="pl">${PN[p]}s · ${x.length}</span><div class="dots">${x.map(dot).join('')}</div></div>`).join('');
+    const exe=pool.filter(m=>m.ex&&m.v[b.k]);
+    const side=(v,lab,list)=>`<div class="side"><h3>${lab} <b>${list.length}</b>${u==v?'<span class="you">You too</span>':''}</h3>${groups(list)}${exe.filter(m=>norm(m.v[b.k])==v).length?`<div class="pg"><span class="pl">Executive branch (stated position)</span><div class="dots">${exe.filter(m=>norm(m.v[b.k])==v).map(dot).join('')}</div></div>`:''}</div>`;
+    const cr=pool.filter(m=>broke(m,b.k));
+    box.innerHTML=`<div class="bhead" style="--tc:${tc(b)}"><span class="kick">${esc(b.topic)} · ${S.ch=='sen'?'Senate':'House'} · ${esc(b.date)}</span><h2>${esc(b.name)} <span class="mute" style="font-size:.7em">${esc(b.num)}</span></h2><p>${esc(b.plain)}</p><p class="small"><strong>Result:</strong> ${esc(b.result)}</p>
+      <div class="tally" role="img" aria-label="${ys.length} yes, ${ns.length} no, ${xs.length} other"><i class="ty" style="width:${100*ys.length/tot}%"></i><i class="tx" style="width:${100*xs.length/tot}%"></i><i class="tn" style="width:${100*ns.length/tot}%"></i></div>
+      <div class="tkey"><span><strong style="color:var(--ink)">${ys.length}</strong> yes</span><span><strong style="color:var(--ink)">${ns.length}</strong> no</span>${xs.length?`<span>${xs.length} didn't vote or weren't in office yet</span>`:''}<span>Members serving today</span></div></div>
+      <div class="sides">${side('Y','Yes',ys)}${side('N','No',ns)}</div>
+      ${cr.length?`<div class="cross"><strong>Broke with their party (${cr.length}):</strong> ${cr.map(m=>`<button data-open="${esc(m.id)}">${esc(m.n)} (${esc(m.p)}-${esc(m.s)})</button>`).join('')}</div>`:''}
+      ${xs.length?`<p class="small mute" style="margin-top:12px">${['X','O','D'].map(v=>[v,xs.filter(m=>voteOf(m,b.k)==v)]).filter(([,x])=>x.length).map(([v,x])=>`${VL[v]}: ${x.length}${x.length<=8?' ('+x.map(m=>esc(m.n)).join(', ')+')':''}`).join(' · ')}.</p>`:''}
+      <p class="small mute">Counts cover members serving today, so they can differ from the official tally. ${b.src.map(s=>`<a href="${esc(s[1])}">${esc(s[0])}</a>`).join(' · ')}</p>`;
+  }
+  $('ch-sen').setAttribute('aria-pressed',S.ch=='sen');$('ch-rep').setAttribute('aria-pressed',S.ch=='rep');
+  $('hl-all').setAttribute('aria-pressed',S.hl!='mine');$('hl-mine').setAttribute('aria-pressed',S.hl=='mine');
+}
+
+const SWAP={sen:{name:'Senate',old:{I:2,D:45,R:53},nw:{I:2,D:54,R:44},rows:5,r:3.6},rep:{name:'House',old:{I:0,D:215,R:220},nw:{I:0,D:260,R:175},rows:11,r:1.75}};
+const FLIPS=['AK','IA','KS','ME','MS','NC','OH','SC','TX'];
+function hemiSeats(N,rows){const R0=38,R1=92,rad=[...Array(rows)].map((_,i)=>R0+(R1-R0)*i/(rows-1)),sum=rad.reduce((a,b)=>a+b,0);
+  let per=rad.map(r=>Math.round(N*r/sum));let d=N-per.reduce((a,b)=>a+b,0);per[rows-1]+=d;
+  const s=[];per.forEach((n,i)=>{for(let j=0;j<n;j++){const t=Math.PI-(n==1?Math.PI/2:j*Math.PI/(n-1));s.push({x:100+rad[i]*Math.cos(t),y:98-rad[i]*Math.sin(t),t})}});
+  return s.sort((a,b)=>b.t-a.t||a.y-b.y)}
+const partyAt=(c,i)=>i<c.I?'I':i<c.I+c.D?'D':'R';
+function hemiSvg(k){const o=SWAP[k],N=o.old.I+o.old.D+o.old.R,seats=hemiSeats(N,o.rows);
+  return `<svg viewBox="0 0 200 104" class="hemi" data-ch="${k}" role="img" aria-label="${o.name}: ${o.old.D+o.old.I} Democrats and independents, ${o.old.R} Republicans now; ${o.nw.D+o.nw.I} and ${o.nw.R} from January 3, 2027">${seats.map((p,i)=>`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${o.r}" data-i="${i}" style="fill:var(--${partyAt(o.old,i)})"/>`).join('')}<text x="100" y="86" text-anchor="middle" class="hc" data-c="D">${o.old.D+o.old.I}</text><text x="100" y="100" text-anchor="middle" class="hl2">D + I  ·  R <tspan data-c="R">${o.old.R}</tspan></text></svg>`}
+function swapHtml(){
+  const now=new Date(),t=new Date('2027-01-03T17:00:00Z'),days=Math.ceil((t-now)/864e5),done=days<=0;
+  return `<div class="swap"><div class="swap-h"><div><span class="kick">${done?'It happened':'Coming '+(days==1?'tomorrow':'in '+days+' days')}</span><h2>The big swap: 119th → 120th Congress</h2><p>Democrats flipped 9 Senate seats and 45 House seats in November 2026. On January 3, 2027, control of both chambers changes hands.</p></div><button class="play" id="swap-play">▶ ${done?'Replay':'Play'} the swap</button></div>
+  <div class="hemis">${['sen','rep'].map(k=>`<figure><figcaption><b>${SWAP[k].name}</b> <span class="era" data-era="${k}">119th · now</span></figcaption>${hemiSvg(k)}</figure>`).join('')}</div>
+  <div class="flips"><span class="small mute">Senate seats that flipped from Republican to Democrat:</span>${FLIPS.map(s=>`<span class="fl" title="${esc(ST[s])}">${BADGE[s]?`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${BADGE[s]}"/></svg>`:''}${s}</span>`).join('')}</div>
+  <p class="small mute">Seat totals: <a href="https://www.cookpolitical.com/analysis/national/national-politics/how-far-will-democratic-waters-recede-next-cycle">Cook Political Report</a> (House 215→260 Democrats, Senate 47→56 including the two independents who caucus with Democrats) and <a href="https://www.wsbtv.com/news/politics/democrats-flipped-9/D2BOROOJZA34BH7KMC35JLKDWM/">AP</a>. Individual new members appear here once the official roster lists them.</p></div>`}
+let swapAuto=false;
+function playSwap(){
+  for(const k of ['sen','rep']){const o=SWAP[k],svg=document.querySelector(`.hemi[data-ch=${k}]`);if(!svg)continue;
+    const cs=[...svg.querySelectorAll('circle')];cs.forEach((c,i)=>{c.style.transition='none';c.style.fill=`var(--${partyAt(o.old,i)})`;c.classList.remove('pop')});
+    const ch=cs.filter((c,i)=>partyAt(o.old,i)!=partyAt(o.nw,i));void svg.getBBox();
+    const step=k=='sen'?160:40;
+    ch.forEach((c,j)=>{c.style.transition=`fill .35s ease ${600+j*step}ms`;c.style.animationDelay=`${600+j*step}ms`;const i=+c.dataset.i;setTimeout(()=>{c.style.fill=`var(--${partyAt(o.nw,i)})`;c.classList.add('pop')},10)});
+    const T=600+ch.length*step+300,t0=performance.now(),dEl=svg.querySelector('[data-c=D]'),rEl=svg.querySelector('[data-c=R]'),era=document.querySelector(`[data-era=${k}]`);
+    era.textContent='119th · now';
+    const tick=now=>{const f=Math.min(1,Math.max(0,(now-t0-600)/(T-600)));dEl.textContent=Math.round(o.old.D+o.old.I+(o.nw.D-o.old.D)*f);rEl.textContent=Math.round(o.old.R+(o.nw.R-o.old.R)*f);if(f<1)requestAnimationFrame(tick);else era.textContent='120th · from Jan 3, 2027'};
+    requestAnimationFrame(tick);
+  }
+}
+function initSwap(){const b=$('swap-play');if(!b)return;b.onclick=playSwap;
+  const el=document.querySelector('.swap');if(!swapAuto&&'IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting){swapAuto=true;io.disconnect();setTimeout(playSwap,300)}},{threshold:.4});io.observe(el)}}
+
+// ---- community (My area) ----
+const MINN=5;
+let CDB=null,CUID=null,COMM={},CST='idle',CRO=false,CWT=null,CBUSY=false,CPEND=false;
+const UP=()=>META.upcoming||[];
+const yn=v=>v=='Y'||v=='N';
+function myDoc(){const a={},p={};for(const b of B)if(yn(S.ans[b.k]))a[b.k]=S.ans[b.k];for(const q of UP())if(yn(S.polls[q.id]))p[q.id]=S.polls[q.id];return{st:S.st,dist:S.st&&S.dist!==''?String(S.dist):'',ans:a,polls:p,day:today()}}
+async function initCommunity(){
+  const to=setTimeout(()=>{if(CST=='idle'){CST='off';renderArea()}},12000);
+  try{
+    if(!window.claude||!window.claude.use){CST='off';clearTimeout(to);renderArea();return}
+    const db=await window.claude.use('db'),u=await window.claude.use('user');
+    if(!db||!u){CST='off';clearTimeout(to);renderArea();return}
+    CDB=db;CUID=await u.id();if(!CUID){CST='off';clearTimeout(to);renderArea();return}
+    try{const ok=await u.can('data.write');if(ok===false)CRO=true}catch(e){}
+    db.collection('answers').onSnapshot(snap=>{clearTimeout(to);const c={};snap.docs.forEach(d=>{const x=d.data();if(x&&typeof x=='object')c[d.id]=x});COMM=c;CST='live';if(S.share&&!COMM[CUID]&&!snap.metadata?.fromCache&&!CRO)pushMine();renderArea();markNav()},()=>{clearTimeout(to);CST='err';renderArea()});
+  }catch(e){clearTimeout(to);CST='off';renderArea()}
+}
+function pushMine(){if(!CDB||!CUID||!S.share||CRO)return;clearTimeout(CWT);CWT=setTimeout(doPush,1200)}
+async function doPush(){if(CBUSY){CPEND=true;return}CBUSY=true;
+  try{const d=myDoc(),cur=COMM[CUID];if(!cur||JSON.stringify({...cur,day:0})!==JSON.stringify({...d,day:0}))await CDB.doc('answers/'+CUID).set(d)}catch(e){CRO=true;renderArea()}
+  CBUSY=false;if(CPEND){CPEND=false;doPush()}}
+async function leave(){S.share=false;save();clearTimeout(CWT);try{if(CDB&&CUID)await CDB.doc('answers/'+CUID).delete()}catch(e){}renderArea()}
+const inScope=(x,sc)=>sc=='us'?true:sc=='st'?x.st==S.st:(x.st==S.st&&String(x.dist)===String(S.dist));
+function tally(sc,kind,key){let y=0,n=0;for(const x of Object.values(COMM)){if(!inScope(x,sc))continue;const v=x[kind]?.[key];if(v=='Y')y++;else if(v=='N')n++}return{y,n,t:y+n}}
+const people=sc=>Object.values(COMM).filter(x=>inScope(x,sc)).length;
+const scName=sc=>sc=='us'?'Nationwide':sc=='st'?(ST[S.st]||'Your state'):`${S.st}-${S.dist==0?'AL':S.dist}`;
+function cbar(t){if(t.t<MINN)return `<div class="ctally">${t.t} of ${MINN} answers needed before results show</div>`;const py=Math.round(100*t.y/t.t);return `<div class="cbar" role="img" aria-label="${py}% yes"><i class="cy" style="width:${py}%"></i><i class="cn" style="width:${100-py}%"></i></div><div class="ctally"><strong style="color:var(--ink)">${py}% yes</strong> · ${100-py}% no · ${t.t} answers</div>`}
+function myReps(){if(!S.st)return[];const sen=M.filter(m=>m.c=='sen'&&m.s==S.st);const rep=S.dist!==''?M.filter(m=>m.c=='rep'&&m.s==S.st&&String(m.dist)===String(S.dist)):[];return sen.concat(rep)}
+function alertsList(){const out=[];for(const b of B){if(S.seen&&S.seen.includes(b.k))continue;const p=b.poll&&S.polls[b.poll];out.push({b,p})}return out}
+function markNav(){const a=document.querySelector('nav.views a[href="#match"]');if(!a)return;const n=alertsList().length;a.querySelector('.navdot')?.remove();if(n)a.insertAdjacentHTML('beforeend','<span class="navdot" aria-label="New"></span>')}
+function renderAlerts(){
+  const AL=$('m-alerts');if(!AL)return;const L=alertsList();if(!L.length){AL.innerHTML='';return}
+  const reps=myReps(),polls=L.filter(x=>x.p),rest=L.filter(x=>!x.p).sort((a,b)=>lastDate(b.b).localeCompare(lastDate(a.b))).slice(0,Math.max(0,3-polls.length)),show=polls.slice(0,3).concat(rest);
+  const chips=(b,u)=>reps.filter(m=>b.votes[m.c]).map(m=>{const v=norm(voteOf(m,b.k));const c=yn(u)&&yn(v)?(u==v?'ok':'no'):'';return `<span class="mt ${c}" title="${esc(m.n)}">${esc(m.l)} ${v=='Y'?'yes':v=='N'?'no':'—'}</span>`}).join('');
+  const row=({b,p})=>{const u=p||S.ans[b.k];return `<li><span class="nd" style="--tc:${tc(b)}" aria-hidden="true"></span><div><b>${esc(b.name)}</b><span class="small mute">${esc(b.date)}${p?` · you said <strong>${p=='Y'?'yes':'no'}</strong> before the vote`:''}</span>${reps.length&&u?`<span class="mts">${chips(b,u)}</span>`:''}</div>${!u?`<button class="btn ghost sm" data-qjump="${b.k}">Answer</button>`:''}</li>`};
+  const todo=show.filter(x=>!(x.p||S.ans[x.b.k])).length;
+  AL.innerHTML=`<section class="news" aria-label="New votes"><div class="news-h"><div><span class="kick">New since your last visit</span><h2>${polls.length?'A vote you weighed in on happened':'Fresh votes worth a look'}</h2></div><div class="news-a">${todo?`<button class="play sm" data-qnew="1">Answer ${todo==1?'it':'these '+todo}</button>`:''}<button class="btn ghost sm" data-seenall="1">${todo?'Not now':'Got it'}</button></div></div><ul class="nlist">${show.map(row).join('')}</ul></section>`;
+}
+function renderAmap(){
+  const svg=$('amap');if(!GEO){svg.innerHTML='';return}
+  svg.setAttribute('viewBox',`0 0 ${GEO.w} ${GEO.h}`);
+  const k=S.amap||'n',isP=k.startsWith('P-'),kind=isP?'polls':'ans';
+  const opts=[['n','People taking part']].concat(UP().map(q=>[q.id,q.q.replace(/^Should /,'').slice(0,34)+'…'])).concat(B.slice().sort((a,b)=>(b.date>a.date)-(b.date<a.date)).map(b=>[b.k,b.name]));
+  $('asel').innerHTML=opts.map(([v,l])=>`<button data-amap="${v}" aria-pressed="${k==v}">${esc(l)}</button>`).join('');
+  const byst={};for(const x of Object.values(COMM)){if(!x.st)continue;const o=byst[x.st]||(byst[x.st]={n:0,y:0,t:0});o.n++;const v=x[kind]?.[k];if(v=='Y'){o.y++;o.t++}else if(v=='N')o.t++}
+  const maxn=Math.max(1,...Object.values(byst).map(o=>o.n));
+  const col=st=>{const o=byst[st];if(k=='n'){if(!o)return 'var(--na)';const f=o.n/maxn;return `color-mix(in oklab,#1f8a8a ${Math.round(25+75*f)}%,var(--card))`}if(!o||o.t<MINN)return 'var(--na)';const f=o.y/o.t;return f>=.5?`color-mix(in oklab,#1f8a8a ${Math.round(200*(f-.5))}%,#e9e4dc)`:`color-mix(in oklab,#e08a2e ${Math.round(200*(.5-f))}%,#e9e4dc)`};
+  svg.innerHTML=Object.entries(GEO.s).map(([st,d])=>{const o=byst[st];const tip=k=='n'?`${ST[st]}: ${o?o.n:0} taking part`:(o&&o.t>=MINN?`${ST[st]}: ${Math.round(100*o.y/o.t)}% yes of ${o.t}`:`${ST[st]}: not enough answers yet`);return `<path d="${d}" style="fill:${col(st)}" class="${st==S.st?'me':''}"><title>${esc(tip)}</title></path>`}).join('');
+  $('akey').innerHTML=k=='n'?`<span>Fewer</span><i style="background:linear-gradient(90deg,color-mix(in oklab,#1f8a8a 25%,var(--card)),#1f8a8a)"></i><span>More people</span>`:`<span>Mostly no</span><i style="background:linear-gradient(90deg,#e08a2e,#e9e4dc,#1f8a8a)"></i><span>Mostly yes</span><span>· Gray: under ${MINN} answers</span>`;
+}
+function pollReveal(b,u){const rs=myReps().filter(m=>b.votes[m.c]).map(m=>{const v=norm(voteOf(m,b.k));const c=yn(v)?(u==v?'ok':'no'):'';return `<span class="mt ${c}">${esc(m.l)}: ${esc(VL[voteOf(m,b.k)])}${c=='ok'?' ✓':''}</span>`}).join(' ');return `<div class="reveal"><h3>The vote: ${esc(b.name)}</h3><p>${esc(b.result)}</p>${rs?`<p>Your members: ${rs}</p>`:`<p><a href="#reps">Choose your state</a> to compare.</p>`}</div>`}
+function renderPolls(){const el=$('m-polls');if(!el)return;const one=q=>{const u=S.polls[q.id];const vb=B.find(b=>b.poll==q.id);
+  return `<div class="poll" style="--tc:${TC[q.topic]||'#2e6f8e'}"><span class="kick">${esc(q.topic)} · ${vb?'Vote happened':'Not yet scheduled'}</span><h3>${esc(q.q)}</h3><p>${esc(q.plain)}</p><details><summary>Both sides</summary><p><strong>Supporters:</strong> ${esc(q.pro)}</p><p><strong>Opponents:</strong> ${esc(q.con)}</p></details><div class="ans" role="group" aria-label="Your answer">${[['Y','Yes'],['N','No'],['S','Not sure']].map(([k,l])=>`<button data-poll="${q.id}" data-a="${k}" aria-pressed="${u==k}"${k=='S'?' class="skip"':''}>${l}</button>`).join('')}</div>${vb&&yn(u)?pollReveal(vb,u):''}</div>`};const P=UP();el.innerHTML=P.slice(0,2).map(one).join('')+(P.length>2?`<details class="pmore"><summary>${P.length-2} more issues</summary><div class="polls">${P.slice(2).map(one).join('')}</div></details>`:'')}
+function renderArea(){
+  if(!$('v-area')||$('v-area').hidden){markNav();return}
+  const where=S.st?(S.dist!==''?`${S.st}-${S.dist==0?'AL':S.dist}`:ST[S.st]):'';
+  let st;
+  if(CST=='idle')st='Connecting to community results…';
+  else if(CST=='off')st='Community results need you to be signed in to Claude on this page. Your own answers still work here.';
+  else if(CST=='err')st='Community results could not load right now.';
+  else if(CRO)st='You can see community results. Adding your answers needs an invite from the page owner, for now.';
+  else st=S.share?`Your answers count toward ${esc(where||'your state')}. Saved with a random ID, never your name.`:'Not shared. Nothing leaves this page until you choose to add it.';
+  const can=CST=='live'&&!CRO;
+  $('join').innerHTML=`<h2>${S.share?'You\u2019re counted':'Add your voice to '+(where?esc(where):'your area')}</h2>
+   <p>Shares only your state, district and your yes/no answers. Area results appear once ${MINN} or more people there have answered. Turn it off any time and your answers are deleted.</p>
+   ${!S.st?`<p><a href="#reps">Choose your state or ZIP on My reps first →</a></p>`:''}
+   ${can&&S.st?(S.share?`<button class="play" id="c-leave" style="background:#fff">Remove my answers</button>`:`<button class="play" id="c-join">Add my answers anonymously</button>`):''}
+   <div class="st">${st}</div>
+   ${CST=='live'?`<div class="pcount"><div><b>${people('us')}</b><span>nationwide</span></div>${S.st?`<div><b>${people('st')}</b><span>${esc(ST[S.st])}</span></div>`:''}${S.st&&S.dist!==''?`<div><b>${people('dist')}</b><span>${esc(where)}</span></div>`:''}</div>`:''}`;
+  $('c-join')&&($('c-join').onclick=()=>{S.share=true;save();pushMine();renderArea()});
+  $('c-leave')&&($('c-leave').onclick=leave);
+  renderAlerts();renderAmap();
+  const sc=S.ascope=='dist'&&S.dist===''?'st':(!S.st?'us':S.ascope||'st');
+  $('ascope').innerHTML=[['dist','My district'],['st','My state'],['us','Nation']].filter(([v])=>v=='us'||(v=='st'&&S.st)||(v=='dist'&&S.st&&S.dist!=='')).map(([v,l])=>`<button data-ascope="${v}" aria-pressed="${sc==v}">${l}</button>`).join('');
+  $('polls').innerHTML=UP().map(q=>{const t=tally(sc,'polls',q.id),u=S.polls[q.id];const vb=B.find(b=>b.poll==q.id);
+    return `<div class="poll" style="--tc:${TC[q.topic]||'#2e6f8e'}"><span class="kick">${esc(q.topic)} · ${vb?'Vote happened':'Not yet scheduled'}</span><h3>${esc(q.q)}</h3><p>${esc(q.plain)}</p>
+    <details><summary>Both sides</summary><p><strong>Supporters:</strong> ${esc(q.pro)}</p><p><strong>Opponents:</strong> ${esc(q.con)}</p></details>
+    <div class="ans" role="group" aria-label="Your answer">${[['Y','Yes'],['N','No'],['S','Not sure']].map(([k,l])=>`<button data-poll="${q.id}" data-a="${k}" aria-pressed="${u==k}">${l}</button>`).join('')}</div>
+    ${CST=='live'?`<div><span class="small mute">${esc(scName(sc))}</span>${cbar(t)}</div>`:''}</div>`}).join('');
+  // represented table
+  const reps=myReps(),rows=B.slice().sort((a,b)=>Object.values(b.votes)[0].date.localeCompare(Object.values(a.votes)[0].date));
+  let agreeU=0,totU=0,agreeA=0,totA=0;
+  const tr=rows.map(b=>{const t=tally(sc,'ans',b.k),maj=t.t>=MINN&&t.y!=t.n?(t.y>t.n?'Y':'N'):null,u=S.ans[b.k];
+    const rs=reps.filter(m=>b.votes[m.c]).map(m=>{const v=norm(voteOf(m,b.k));let cls='na',lab=VL[voteOf(m,b.k)];
+      if(yn(v)&&maj){cls=v==maj?'ok':'no';totA++;if(v==maj)agreeA++}
+      if(yn(v)&&yn(u)){totU++;if(v==u)agreeU++}
+      return `<span class="mt ${cls}" title="${esc(m.n)}">${esc(m.l)}: ${esc(lab)}</span>`}).join('');
+    return `<tr><td><strong>${esc(b.name)}</strong><br><span class="small mute">${esc(b.date)} · ${esc(b.topic)}</span></td><td class="hide-s" style="min-width:150px">${CST=='live'?cbar(t):'<span class="ctally">Sign in to see</span>'}</td><td>${yn(u)?`<span class="chip ${u}">${u=='Y'?'Yes':'No'}</span>`:'<a class="small" href="#match">Answer</a>'}</td><td><div class="who2">${rs||`<span class="small mute">${!S.st?'Choose your state':b.votes.rep?'Pick your district on My reps':'—'}</span>`}</div></td></tr>`}).join('');
+  $('rep-area').innerHTML=`<div class="rsum"><div><b>${totU?agreeU+' of '+totU:'—'}</b><span>times your members voted the way you would</span></div><div><button class="play" data-share="1" style="min-height:42px;font-size:15px">Share my results ↗</button></div><div><b>${totA?agreeA+' of '+totA:'—'}</b><span>times they voted with ${esc(scName(sc).replace('Nationwide','the national'))} majority here (needs ${MINN}+ answers)</span></div></div>
+   <table class="rtab"><thead><tr><th>Vote</th><th class="hide-s">${esc(scName(sc))} answers</th><th>You</th><th>Your members (green = with the area's majority)</th></tr></thead><tbody>${tr}</tbody></table>
+   <p class="small mute">Community answers come from people who chose to take part, so they aren't a poll of everyone. Treat them as a rough read of who's using this page.</p>`;
+  markNav();
+}
+
+// ---- shareable results card ----
+const SITE_URL='claude.ai/artifact/VxQcQGB2gkyKjzgVC9T8PT';
+function shareData(){const reps=myReps().concat(EXEC.filter(e=>e.id=='potus'));const rows=reps.map(m=>({m,s:matchScore(m)})).filter(r=>r.s);let a=0,t=0;for(const r of rows){if(r.m.ex)continue;a+=r.s.a;t+=r.s.t}return{rows,a,t,n:B.filter(b=>yn(S.ans[b.k])).length}}
+async function drawShare(){
+  const d=shareData(),W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  try{await document.fonts.ready}catch(e){}
+  const serif="'Source Serif 4',Georgia,serif",sans="Inter,system-ui,sans-serif";
+  x.fillStyle='#163c4d';x.fillRect(0,0,W,H);
+  const g=x.createRadialGradient(W-80,80,10,W-80,80,520);g.addColorStop(0,'rgba(255,216,74,.22)');g.addColorStop(1,'rgba(255,216,74,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+  x.fillStyle='#ffd84a';x.beginPath();x.roundRect(80,80,72,72,18);x.fill();
+  x.strokeStyle='#163c4d';x.lineWidth=10;x.lineCap='round';x.lineJoin='round';x.beginPath();x.moveTo(100,118);x.lineTo(112,130);x.lineTo(134,104);x.stroke();
+  x.fillStyle='#fff';x.font=`800 44px ${serif}`;x.fillText('Where They Stand',172,132);
+  x.fillStyle='#cfe0e8';x.font=`600 34px ${sans}`;x.fillText(S.st?`My members of Congress · ${ST[S.st]}${S.dist!==''&&S.dist!=null?' '+S.st+'-'+(S.dist==0?'AL':S.dist):''}`:'My members of Congress',80,250);
+  x.fillStyle='#fff';x.font=`800 64px ${serif}`;x.fillText('voted the way I would',80,330);
+  x.fillStyle='#ffd84a';x.font=`900 230px ${serif}`;const big=d.t?`${d.a}/${d.t}`:'—';x.fillText(big,74,560);
+  x.fillStyle='#cfe0e8';x.font=`600 34px ${sans}`;x.fillText(d.t?`times, on ${d.n} real ${d.n==1?'vote':'votes'} I answered`:'Answer a few votes to see your score',80,620);
+  let y=700;const colr={D:'#5b8def',R:'#ef5a5a',I:'#a78bfa'};
+  for(const r of d.rows.slice(0,5)){const pct=r.s.a/r.s.t;
+    x.fillStyle='#ffffff14';x.beginPath();x.roundRect(80,y,W-160,104,22);x.fill();
+    x.fillStyle=colr[r.m.p]||'#ccc';x.beginPath();x.arc(132,y+52,24,0,7);x.fill();
+    x.fillStyle='#fff';x.font=`800 20px ${sans}`;x.textAlign='center';x.fillText(ini(r.m.n),132,y+59);x.textAlign='left';
+    x.font=`700 34px ${sans}`;let nm=r.m.n;while(x.measureText(nm).width>470&&nm.length>4)nm=nm.slice(0,-2);if(nm!=r.m.n)nm+='…';x.fillText(nm,176,y+48);
+    x.fillStyle='#b7cad3';x.font=`500 24px ${sans}`;x.fillText(r.m.ex?'President':`${PN[r.m.p]} · ${r.m.c=='sen'?'Senator':'Representative'}`,176,y+82);
+    x.fillStyle='#ffffff22';x.beginPath();x.roundRect(680,y+40,180,24,12);x.fill();x.fillStyle='#ffd84a';x.beginPath();x.roundRect(680,y+40,Math.max(12,180*pct),24,12);x.fill();
+    x.fillStyle='#fff';x.font=`800 32px ${sans}`;x.textAlign='right';x.fillText(`${r.s.a}/${r.s.t}`,W-110,y+64);x.textAlign='left';
+    y+=122}
+  x.fillStyle='#ffd84a';x.fillRect(0,H-150,W,6);
+  x.fillStyle='#fff';x.font=`800 38px ${sans}`;x.fillText('How do yours vote? Find out:',80,H-82);
+  x.fillStyle='#ffe68a';x.font=`600 28px ${sans}`;x.fillText(SITE_URL,80,H-38);
+  return c}
+async function openShare(){
+  const dlg=$('dlg'),c=await drawShare();const url=c.toDataURL('image/png');
+  $('dlg-body').innerHTML=`<button class="x" aria-label="Close" id="dlg-x">×</button><h2 style="font-size:26px">Share your results</h2><p class="mute">Only your scores and members' names are on the image. Your answers aren't.</p><img src="${url}" alt="Your results card" style="width:100%;border-radius:14px;margin:10px 0"><div class="acts" style="flex-wrap:wrap"><button id="sh-share" class="btn">Share…</button><button id="sh-save" class="btn ghost">Save image</button><button id="sh-copy" class="btn ghost">Copy text</button></div><p class="small mute" id="sh-msg" role="status">Or press and hold the image to save it.</p>`;
+  try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}
+  $('dlg-x').onclick=()=>dlg.close();
+  const d=shareData(),txt=d.t?`My members of Congress voted the way I would ${d.a} of ${d.t} times on real votes. How do yours vote? ${'https://'+SITE_URL}`:`See how your members of Congress actually vote: https://${SITE_URL}`;
+  const blob=await new Promise(r=>c.toBlob(r,'image/png')),file=new File([blob],'where-they-stand.png',{type:'image/png'});
+  const canFile=navigator.canShare&&navigator.canShare({files:[file]});
+  if(!navigator.share)$('sh-share').hidden=true;
+  $('sh-share').onclick=async()=>{try{await navigator.share(canFile?{files:[file],text:txt}:{text:txt,url:'https://'+SITE_URL})}catch(e){$('sh-msg').textContent='Sharing was canceled or isn\u2019t available here. Save the image instead.'}};
+  $('sh-copy').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('sh-msg').textContent='Copied.'}catch(e){$('sh-msg').textContent=txt}};
+  $('sh-save').onclick=async()=>{let ok=false;try{const dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null;if(dl){const buf=new Uint8Array(await blob.arrayBuffer());await dl.save({filename:'where-they-stand.png',data:new Blob([buf],{type:'image/png'})});ok=true}}catch(e){}
+    if(!ok){try{const a=document.createElement('a');a.href=url;a.download='where-they-stand.png';document.body.appendChild(a);a.click();a.remove();ok=true}catch(e){}}
+    $('sh-msg').textContent=ok?'Saving…':'Press and hold the image to save it.'};
+}
+
+// ---- languages ----
+const LANGS=[['en','English'],['es','Español'],['zh-Hans','中文（简体）'],['zh-Hant','中文（繁體）'],['tl','Tagalog'],['vi','Tiếng Việt'],['ar','العربية'],['fr','Français'],['ko','한국어'],['ru','Русский'],['ht','Kreyòl ayisyen'],['pt','Português'],['hi','हिन्दी']];
+const LNAME={es:'Spanish',"zh-Hans":'Simplified Chinese',"zh-Hant":'Traditional Chinese',tl:'Tagalog (Filipino)',vi:'Vietnamese',ar:'Modern Standard Arabic',fr:'French',ko:'Korean',ru:'Russian',ht:'Haitian Creole',pt:'Portuguese (as used in the U.S.)',hi:'Hindi'};
+let DICT=null,MT={},TRQ=new Set(),TRBUSY=false,TROBS=null,TRT=null,SAMPLE=undefined,NAMESET=null,TRFAIL=0;
+const trLoad=l=>{if(MT[l])return MT[l];try{MT[l]=JSON.parse(localStorage.getItem('wts-tr-'+l)||'{}')}catch(e){MT[l]={}}return MT[l]};
+const trSave=l=>{try{localStorage.setItem('wts-tr-'+l,JSON.stringify(MT[l]))}catch(e){}};
+function trSkip(k){if(!/[a-z]{2}/.test(k))return true;if(!NAMESET)NAMESET=new Set(M.map(m=>m.n).concat(EXEC.map(e=>e.n)));if(NAMESET.has(k))return true;if(/^[^a-z]*\((?:[DRI])-[A-Z]{2}\)$/.test(k))return true;return false}
+function trNodes(root){const out=[];const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;if(!p||p.closest('script,style,textarea,svg,[translate=no],.langbox'))return NodeFilter.FILTER_REJECT;return n.data.trim()?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT}});let n;while(n=w.nextNode())out.push(n);return out}
+function applyLang(){
+  const l=S.lang||'en';document.documentElement.lang=l=='en'?'en':l;document.documentElement.dir=l=='ar'?'rtl':'ltr';
+  if(TROBS)TROBS.disconnect();
+  const d=l=='en'?null:(DICT&&DICT[l])||{},mt=l=='en'?null:trLoad(l);
+  for(const n of trNodes(document.body)){
+    if(n.__t===undefined||n.data!==n.__t){n.__o=n.data}
+    const o=n.__o,k=o.trim();let t=o;
+    if(l!='en'){const v=d[k]||mt[k];if(v)t=o.replace(k,v);else if(!trSkip(k)&&!n.parentElement.closest('[hidden]'))TRQ.add(k)}
+    if(n.data!==t)n.data=t;n.__t=t;
+  }
+  for(const el of document.querySelectorAll('input[placeholder]')){if(el.__p===undefined)el.__p=el.placeholder;const k=el.__p;el.placeholder=l=='en'?k:((d&&d[k])||(mt&&mt[k])||k)}
+  if(TROBS)TROBS.observe(document.body,{subtree:true,childList:true,characterData:true});
+  if(l!='en'&&TRQ.size)pumpTr();else trStatus();
+}
+function trStatus(msg){const el=$('trstat');if(!el)return;const l=S.lang||'en';
+  if(l=='en'){el.hidden=true;return}
+  if(msg){el.hidden=false;el.textContent=msg;return}
+  if(SAMPLE===null&&TRQ.size&&!trStatus.shown){trStatus.shown=1;el.hidden=false;el.textContent='Menus are translated. Sign in to Claude to translate the rest.';setTimeout(()=>{el.hidden=true},7000);return}
+  el.hidden=true}
+async function getSample(){if(SAMPLE!==undefined)return SAMPLE;try{SAMPLE=window.claude&&window.claude.use?await window.claude.use('sample'):null}catch(e){SAMPLE=null}return SAMPLE}
+async function pumpTr(){
+  if(TRBUSY)return;const l=S.lang;if(!l||l=='en')return;
+  const sp=await getSample();if(!sp||TRFAIL>2){trStatus();return}
+  TRBUSY=true;
+  try{while(TRQ.size&&S.lang==l){
+    const mt=trLoad(l),batch=[];let chars=0;
+    for(const k of TRQ){if(mt[k]){TRQ.delete(k);continue}batch.push(k);chars+=k.length;if(batch.length>=40||chars>5000)break}
+    if(!batch.length)break;
+    trStatus(`Translating into ${LANGS.find(x=>x[0]==l)[1]} with Claude… ${TRQ.size} left`);
+    let res=null;
+    try{res=await sp.json(`Translate each string in this JSON array from English into ${LNAME[l]}. The text is from a nonpartisan U.S. civic website that shows how members of Congress voted. Rules: keep people's names, bill numbers (like H.R. 1 or S.J.Res. 88), state codes (like TX-18), numbers, dates' digits and symbols (→ ↗ ★ · ×) as they are; keep leading or trailing punctuation and spaces; use neutral, plain, everyday wording; keep "Yes"/"No" as the ordinary words for yes and no. Return ONLY a JSON array of translated strings, the same length and order.\n\n${JSON.stringify(batch)}`,{modelTier:'default'})}
+    catch(e){TRFAIL++;if(e&&e.code=='not_granted'){SAMPLE=null}break}
+    if(Array.isArray(res)&&res.length==batch.length){batch.forEach((k,i)=>{if(typeof res[i]=='string'&&res[i].trim())mt[k]=res[i]});trSave(l)}else TRFAIL++;
+    batch.forEach(k=>TRQ.delete(k));
+    applyLangSoon(0);
+  }}finally{TRBUSY=false}
+  trStatus();
+}
+function applyLangSoon(ms){clearTimeout(TRT);TRT=setTimeout(applyLang,ms??200)}
+async function initLang(){
+  const sel=$('lang');sel.innerHTML=LANGS.map(([k,n])=>`<option value="${k}">${n}</option>`).join('');sel.value=S.lang||'en';
+  sel.onchange=async()=>{S.lang=sel.value;save();TRFAIL=0;trStatus.shown=0;TRQ.clear();await ensureDict();applyLang()};
+  $('trstat').onclick=()=>{$('trstat').hidden=true};
+  TROBS=new MutationObserver(()=>{if((S.lang||'en')!='en')applyLangSoon()});
+  if((S.lang||'en')!='en'){await ensureDict();applyLang()}
+}
+async function ensureDict(){if(DICT)return;try{DICT=await (await fetch('i18n.json')).json()}catch(e){DICT={}}}
+
+// ---- corrections: report an error + public log ----
+let CFG={repo:'',email:''},CORR=[];
+fetch('config.json').then(r=>r.ok?r.json():{}).then(c=>{CFG=Object.assign(CFG,c||{})}).catch(()=>{});
+fetch('corrections.json').then(r=>r.ok?r.json():[]).then(c=>{CORR=Array.isArray(c)?c:[];if(!$('v-method').hidden)renderCorr()}).catch(()=>{});
+const KINDS=[['vote','A member\u2019s vote is recorded wrong'],['summary','A summary is unclear, wrong or slanted'],['contact','Contact info or a link is wrong'],['map','A district, ZIP or map is wrong'],['other','Something else']];
+function openReport(ctx){ctx=ctx||{};const dlg=$('dlg');
+  const about=[ctx.vote?`Vote: ${ctx.vote}`:'',ctx.member?`Member: ${ctx.member}`:''].filter(Boolean).join(' · ');
+  $('dlg-body').innerHTML=`<button class="x" aria-label="Close" id="dlg-x">×</button><h2 style="font-size:26px">Report an error</h2><p class="mute">Thank you. Every report is read, and confirmed fixes are listed publicly on How it works.</p>${about?`<p class="note">${esc(about)}</p>`:''}
+  <form id="rep-f" class="repf"><label>What's wrong?<select id="rep-k">${KINDS.map(([k,l])=>`<option value="${k}" ${ctx.kind==k?'selected':''}>${l}</option>`).join('')}</select></label>
+  <label>Details<textarea id="rep-d" rows="5" required placeholder="What you saw, and what it should be. A link to the official record helps a lot."></textarea></label>
+  <label>Source link (optional)<input id="rep-s" type="url" placeholder="https://clerk.house.gov/… or senate.gov"></label>
+  <div class="acts" style="flex-wrap:wrap">${CFG.repo?'<button class="btn" type="submit" data-via="gh">Send on GitHub ↗</button>':''}${CFG.email?`<button class="btn${CFG.repo?' ghost':''}" type="submit" data-via="mail">Send by email</button>`:''}<button class="btn ghost" type="button" id="rep-copy">Copy report</button></div>
+  <p class="small mute" id="rep-msg" role="status">${CFG.repo||CFG.email?'Nothing is sent until you press send. Don\u2019t include personal information you don\u2019t want public.':'Copy the report and send it to the site\u2019s owner.'}</p></form>`;
+  try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}
+  $('dlg-x').onclick=()=>dlg.close();
+  const body=()=>{const k=KINDS.find(x=>x[0]==$('rep-k').value)[1];return `**Type:** ${k}\n${about?`**About:** ${about}\n`:''}**Page:** ${location.hash||'#reps'}\n\n${$('rep-d').value.trim()}\n\n${$('rep-s').value.trim()?'**Source:** '+$('rep-s').value.trim():''}`};
+  const title=()=>`Correction: ${ctx.vote||ctx.member||KINDS.find(x=>x[0]==$('rep-k').value)[1]}`.slice(0,120);
+  let via='gh';$('rep-f').querySelectorAll('[data-via]').forEach(b=>b.onclick=()=>{via=b.dataset.via});
+  $('rep-f').onsubmit=e=>{e.preventDefault();if(!$('rep-d').value.trim())return;
+    const u=via=='gh'&&CFG.repo?`https://github.com/${CFG.repo}/issues/new?labels=correction&title=${encodeURIComponent(title())}&body=${encodeURIComponent(body())}`:`mailto:${CFG.email}?subject=${encodeURIComponent(title())}&body=${encodeURIComponent(body().replace(/\*\*/g,''))}`;
+    window.open(u,'_blank','noopener');$('rep-msg').textContent='Opened in a new tab. Finish sending it there.'};
+  $('rep-copy').onclick=async()=>{const t=title()+'\n\n'+body();try{await navigator.clipboard.writeText(t);$('rep-msg').textContent='Copied.'}catch(e){$('rep-msg').textContent=t}};
+}
+function renderCorr(){const el=$('corr');if(!el)return;
+  el.innerHTML=CORR.length?`<ul class="corr">${CORR.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(c=>`<li><span class="kv">${esc(c.date)} · ${esc(c.type=='check'?'Check':'Correction')}</span><p><strong>${esc(c.what)}</strong></p>${c.fix?`<p class="small">${esc(c.fix)}</p>`:''}${c.src&&/^https:\/\//.test(c.src)?`<a class="small" href="${esc(c.src)}">Source</a>`:''}</li>`).join('')}</ul>`:'<p class="mute">No corrections yet.</p>'}
+
+function renderChanges(){
+  const t=today(),sworn=t>=SWEAR;
+  const nw=M.filter(isNew),cnt=c=>M.filter(m=>m.c==c);
+  const pc=xs=>['D','R','I'].map(p=>[p,xs.filter(m=>m.p==p).length]).filter(([,n])=>n).map(([p,n])=>`${n} ${PN[p]}${n>1?'s':''}`).join(', ');
+  const votingReps=cnt('rep').filter(m=>!TERR.includes(m.s));
+  let h=swapHtml()+`<div class="kpis"><div><b>${sworn?'In session':'Jan 3, 2027'}</b><span>${sworn?'120th Congress':'120th Congress is sworn in'}</span></div><div><b>${esc(ROS.updated)}</b><span>Roster last updated</span></div><div><b>${nw.length}</b><span>Sworn in since Jan 3, 2027</span></div><div><b>${(ROS.left||[]).length}</b><span>Departures recorded</span></div></div>`;
+  h+=`<h2>Who serves today</h2><p><strong>Senate:</strong> ${pc(cnt('sen'))}. <strong>House:</strong> ${pc(votingReps)} (voting members), plus ${cnt('rep').length-votingReps.length} non-voting delegates.</p>`;
+  if(!sworn||!nw.length)h+=`<p class="note">${sworn?'The 120th Congress has convened, but this roster hasn\'t picked up the new members yet. It refreshes as soon as the public roster does, usually within a few days.':'Democrats won majorities in both chambers in November 2026. Until noon Eastern on January 3, 2027, the members shown are those serving in the outgoing 119th Congress. The roster refreshes after the swearing-in.'}</p>`;
+  if(nw.length)h+=`<h2>New members (${nw.length})</h2><p class="mute">No reviewed votes yet. Their records start with their first roll call.</p><div class="grid">${nw.map(card).join('')}</div>`;
+  if((ROS.left||[]).length)h+=`<h2>Left Congress since tracking began</h2><ul>${ROS.left.map(x=>`<li>${esc(x.n)} (${esc(x.p)}-${esc(x.s)}), ${x.c=='sen'?'Senate':'House'}</li>`).join('')}</ul>`;
+  h+=`<h2>How tracking works</h2><ol><li>The roster comes from the public-domain <a href="https://github.com/unitedstates/congress-legislators">congress-legislators</a> project, which follows official sources. It's refreshed every week, and right after January 3.</li><li>Each refresh records who joined and who left, and marks new members.</li><li>New roll-call votes are added only after review: plain-language summary, both sides' case, and the full vote list checked against the House Clerk or Senate records.</li></ol>`;
+  $('chg').innerHTML=h;initSwap();
+}
+
+function renderBalance(){
+  const el=$('balance');if(!el)return;const tot=B.length;
+  const tc={};B.forEach(b=>tc[b.topic]=(tc[b.topic]||0)+1);
+  let dv=0,rv=0,dn=0,rn=0;
+  for(const b of B){let d=0,r=0;for(const m of M){if(!b.votes[m.c]||!broke(m,b.k))continue;if(partyNow(m)=='R')r++;else d++}if(d)dv++;if(r)rv++;dn+=d;rn+=r}
+  const cap=Math.ceil(tot*0.2);
+  const bar=(n,max,c)=>`<span class="bbar"><i style="width:${Math.round(100*n/Math.max(1,max))}%;background:${c}"></i></span>`;
+  const mx=Math.max(...Object.values(tc));
+  el.innerHTML=`<div class="kpis"><div><b>${dv} of ${tot}</b><span>votes where at least one Democrat or independent broke with their party</span></div><div><b>${rv} of ${tot}</b><span>votes where at least one Republican broke with their party</span></div><div><b>${dn} · ${rn}</b><span>individual breaks by Democrats/independents · by Republicans (members serving today)</span></div><div><b>${B.filter(b=>b.votes.sen).length} · ${B.filter(b=>b.votes.rep).length}</b><span>Senate votes · House votes</span></div></div>
+  <table class="rtab" style="margin-top:14px"><thead><tr><th>Topic</th><th>Votes</th><th style="width:45%"></th></tr></thead><tbody>${Object.entries(tc).sort((a,b)=>b[1]-a[1]).map(([t,n])=>`<tr><td>${esc(t)}</td><td>${n}${n>cap?' <span class="flag">Over the limit</span>':''}</td><td>${bar(n,mx,TC[t]||'var(--slate)')}</td></tr>`).join('')}</tbody></table>
+  <p class="note">${rv>dv*1.3?`<strong>Where we fall short:</strong> Republican breaks show up in more of these votes than Democratic ones. That's partly because Republicans held Congress and the White House in 2025–26, so most close votes were on their agenda and Democrats mostly voted together against it. It's also partly down to which votes have been reviewed so far. We're adding votes where Democrats split, plus more House votes, to even this out.`:`Breaks by each party are roughly even right now.`}${Object.values(tc).some(n=>n>cap)?' Topics marked "Over the limit" will be balanced as more votes are added.':''}</p>`;
+}
+function renderMethod(){
+  renderBalance();renderCorr();
+  $('bills').innerHTML=B.map(b=>`<div class="vote" style="margin-bottom:10px"><span class="kv">${esc(b.date)} · ${esc(b.topic)} · ${esc(Object.keys(b.votes).map(c=>c=='sen'?'Senate':'House').join(' + '))}</span><h3>${esc(b.name)} (${esc(b.num)})</h3><p>${esc(b.plain)}</p><p class="small mute">${esc(b.result)}</p></div>`).join('');
+  $('nb').textContent=`${B.length} bills so far: ${B.filter(b=>b.votes.sen).length} Senate votes and ${B.filter(b=>b.votes.rep).length} House votes.`;
+  $('srcs').innerHTML=B.flatMap(b=>b.src).map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('')+'<li><a href="https://github.com/unitedstates/congress-legislators">congress-legislators roster (public domain)</a></li>';
+  const head=['name','party','chamber','state','district','in_chamber_since',...B.map(b=>b.k+'_'+b.num.replace(/[^A-Za-z0-9]/g,'')),'phone','website'];
+  const rows=[head].concat(M.map(m=>[m.n,m.p,m.c,m.s,m.dist??'',m.since,...B.map(b=>voteOf(m,b.k)),m.ph||'',m.url||'']));
+  $('csv').value=rows.map(r=>r.map(x=>/[",\n]/.test(String(x))?'"'+String(x).replace(/"/g,'""')+'"':x).join(',')).join('\n');
+  $('ros-date').textContent=ROS.updated;
+}
+
+function show(){
+  const v=(location.hash||'#reps').slice(1);
+  const ok=['reps','match','map','changes','rights','method'].includes(v)?v:'reps';
+  document.querySelectorAll('[data-view]').forEach(s=>s.hidden=s.dataset.view!=ok);
+  document.querySelectorAll('nav.views a').forEach(a=>a.getAttribute('href')=='#'+ok?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(ok=='map')renderMap();if(ok=='match')renderRes();if(ok=='reps'){renderReps();renderUS()}if(ok=='changes')renderChanges();if(ok=='area')renderArea();
+  scrollTo(0,0);
+}
+
+
+let GEO=null,CITIES=[];
+const SMALL=['VT','NH','MA','RI','CT','NJ','DE','MD','DC','PR','GU','VI','AS','MP'];
+const REDRAWN=['AL','CA','FL','LA','MO','NC','OH','TN','TX','UT'];
+// nudges so state codes sit on land, in map units
+const NUDGE={MI:[22,34],FL:[28,8],LA:[-12,-4],KY:[8,4],VA:[10,6],ID:[-6,26],OK:[16,-2],MN:[-6,10],CA:[-14,10],NY:[8,6],WV:[-3,4],TX:[6,8],NV:[-2,-6],HI:[18,8],AK:[-4,6],ME:[-2,6],SC:[4,2],NC:[10,4],TN:[6,0],MA:[0,0],WA:[6,4]};
+const ord=n=>{const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])};
+let ZPIN=null;
+function lean(st,mode){
+  const xs=M.filter(m=>m.s==st&&(mode=='all'||m.c==mode));
+  if(!xs.length)return null;
+  const d=xs.filter(m=>m.p=='D').length,r=xs.filter(m=>m.p=='R').length,i=xs.length-d-r;
+  return{v:(d-r)/xs.length,d,r,i,n:xs.length};
+}
+function youScore(st){
+  const xs=M.filter(m=>m.s==st).map(matchScore).filter(Boolean);
+  if(!xs.length)return null;
+  const a=xs.reduce((s,x)=>s+x.a,0),t=xs.reduce((s,x)=>s+x.t,0);return{v:a/t,a,t};
+}
+const leanVar=v=>v===null?'--na':v<=-0.6?'--l0':v<-0.2?'--l1':v<=0.2?'--l2':v<0.6?'--l3':'--l4';
+const youVar=v=>v===null?'--na':v<0.34?'--m0':v<0.67?'--m1':'--m2';
+function stateInfo(st,mode){
+  if(mode=='you'){const y=youScore(st);return{c:youVar(y&&y.v),t:y?`${ST[st]}: voted your way on ${Math.round(100*y.v)}% of your answers`:`${ST[st]}: answer the quiz to compare`}}
+  const l=lean(st,mode);
+  if(!l)return{c:'--na',t:`${ST[st]}: no ${mode=='sen'?'senators':'voting members'}`};
+  const parts=[l.d&&`${l.d} D`,l.r&&`${l.r} R`,l.i&&`${l.i} I`].filter(Boolean).join(' · ');
+  return{c:leanVar(l.v),t:`${ST[st]} · ${parts}`};
+}
+// Greedy label placement: keeps labels from overlapping each other.
+function placer(){const boxes=[];return{fits(b){for(const o of boxes)if(b.x<o.x+o.w&&b.x+b.w>o.x&&b.y<o.y+o.h&&b.y+b.h>o.y)return false;return true},add(b){boxes.push(b)}}}
+const starPath=(x,y,r)=>{let d='';for(let i=0;i<10;i++){const a=Math.PI/5*i-Math.PI/2,rr=i%2?r*.45:r;d+=(i?'L':'M')+(x+rr*Math.cos(a)).toFixed(2)+','+(y+rr*Math.sin(a)).toFixed(2)}return d+'Z'};
+function cityLayer(list,vb,px,limit,pl){
+  // list: [name,x,y,pop,isCapital]; vb: viewBox [x,y,w,h]; px: screen pixels per map unit
+  const fs=11.5/px,out=[];let n=0;
+  for(const [nm,x,y,,cap] of list){
+    if(x<vb[0]||x>vb[0]+vb[2]||y<vb[1]||y>vb[1]+vb[3])continue;
+    if(n>=limit)break;
+    const w=(nm.length*6.4+10)/px,h=15/px,right=x+w<vb[0]+vb[2];
+    const lb={x:right?x+5/px:x-w-5/px,y:y-h/2,w,h},dot={x:x-4/px,y:y-4/px,w:8/px,h:8/px};
+    if(!pl.fits(lb)||!pl.fits(dot))continue;
+    pl.add(lb);pl.add(dot);n++;
+    const mk=cap?`<path class="star" d="${starPath(x,y,6/px)}" stroke-width="${1/px}"/>`:`<circle class="city" cx="${x}" cy="${y}" r="${2.8/px}" stroke-width="${1.2/px}"/>`;
+    out.push(`<g class="town">${mk}<text x="${right?x+6/px:x-6/px}" y="${y+4/px}" text-anchor="${right?'start':'end'}" style="font-size:${fs}px;stroke-width:${3/px}px;font-weight:${cap?700:500}">${esc(nm)}</text></g>`);
+  }
+  return out.join('');
+}
+const pinSvg=(x,y,px,label)=>`<g class="pin" aria-hidden="true"><circle class="pulse" cx="${x}" cy="${y}" r="${16/px}"/><path d="M${x},${y}l${-7/px},${-12/px}a${8.5/px},${8.5/px} 0 1 1 ${14/px},0z" fill="var(--ink)" stroke="var(--hi)" stroke-width="${2/px}"/><circle cx="${x}" cy="${y-17/px}" r="${3.4/px}" fill="var(--hi)"/>${label?`<text x="${x}" y="${y-30/px}" text-anchor="middle" style="font-size:${12/px}px;font-weight:800;stroke-width:${3.5/px}px">${esc(label)}</text>`:''}</g>`;
+
+function renderUS(){
+  renderDistricts();
+  if(!GEO)return;
+  const mode=S.lm||'all',svg=$('us');
+  const answered=Object.values(S.ans).some(a=>a=='Y'||a=='N');
+  let h=Object.entries(GEO.s).map(([st,d])=>{const i=stateInfo(st,mode);return `<path d="${d}" style="fill:var(${i.c})" data-st="${st}" tabindex="0" role="button" aria-label="${esc(i.t)}" data-tip="${esc(i.t)}" class="${S.st==st?'sel':''}"></path>`}).join('');
+  svg.innerHTML=h;
+  const px=(svg.clientWidth||975)/975,pl=placer();
+  let labs='';
+  // state codes first
+  for(const el of svg.querySelectorAll('path[data-st]')){const st=el.dataset.st,b=el.getBBox();if(b.width*px<24||b.height*px<16)continue;const [dx,dy]=NUDGE[st]||[0,0];const x=b.x+b.width/2+dx,y=b.y+b.height/2+dy;const fs=12/px;pl.add({x:x-fs,y:y-fs*.8,w:fs*2,h:fs*1.1});labs+=`<text class="stc" x="${x}" y="${y+fs*.35}" text-anchor="middle" style="font-size:${fs}px">${st}</text>`}
+  const limit=px<.45?10:px<.75?24:44;
+  labs+=cityLayer(CITIES.map(c=>[c[0],c[2],c[3],c[4],c[5]]),[0,0,975,610],px,limit,pl);
+  if(ZPIN&&ZPIN.nx!=null)labs+=pinSvg(ZPIN.nx,ZPIN.ny,px,'');
+  svg.insertAdjacentHTML('beforeend',`<g class="lab">${labs}</g>`);
+  $('smalls').innerHTML=SMALL.map(st=>{const i=stateInfo(st,mode);return `<button data-st="${st}" aria-pressed="${S.st==st}" aria-label="${esc(i.t)}" title="${esc(i.t)}" style="background:var(${i.c})">${st}</button>`}).join('');
+  document.querySelectorAll('[data-lm]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lm==mode));
+  const cityKey='<span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><circle cx="6" cy="6" r="3" fill="currentColor"/></svg>City</span><span><svg width="14" height="14" viewBox="-7 -7 14 14" aria-hidden="true"><path d="'+starPath(0,0,6)+'" fill="var(--hi)" stroke="currentColor"/></svg>State capital</span>';
+  if(mode=='you'&&!answered)$('lkey').innerHTML='<span>Answer the <a href="#match">quiz</a> first to color states by how often their members vote your way.</span>';
+  else if(mode=='you')$('lkey').innerHTML=[['--m2','Your way 67%+'],['--m1','34–66%'],['--m0','Under 34%']].map(([c,l])=>`<span><i style="background:var(${c})"></i>${l}</span>`).join('')+cityKey;
+  else $('lkey').innerHTML=[['--l4','Mostly D'],['--l3','Leans D'],['--l2','Split'],['--l1','Leans R'],['--l0','Mostly R']].map(([c,l])=>`<span><i style="background:var(${c})"></i>${l}</span>`).join('')+cityKey;
+}
+function tips(svgId,tipId){
+  const svg=$(svgId),tip=$(tipId);
+  svg.addEventListener('pointermove',e=>{const t=e.target.closest('[data-tip]');if(!t||e.pointerType=='touch'){tip.classList.remove('on');return}const r=svg.parentNode.getBoundingClientRect();tip.textContent=t.dataset.tip;tip.style.left=(e.clientX-r.left)+'px';tip.style.top=(e.clientY-r.top)+'px';tip.classList.add('on')});
+  svg.addEventListener('pointerleave',()=>tip.classList.remove('on'));
+}
+
+const DGEO={};
+async function drawDMap(st,reps){
+  const w=$('dmapw');
+  if(!reps.length){w.hidden=true;return}
+  const after=today()>=SWEAR;
+  let g=DGEO[st];
+  if(!g){try{g=DGEO[st]=await (await fetch('districts/'+st+'.json')).json()}catch(e){w.hidden=true;return}}
+  if(S.st!=st)return;
+  const pend=after&&g.congress=='119'&&REDRAWN.includes(st);
+  if(pend)$('dnote').innerHTML+=` ${esc(ST[st])} uses new district lines starting Jan 3, 2027. The map shows the state until the Census Bureau publishes them; use the tiles or house.gov to find your district.`;
+  w.hidden=false;
+  const zd=ZPIN&&ZPIN.st==st?ZPIN.ds.map(String):[];
+  const fill=r=>!r?'--na':r.p=='D'?(String(S.dist)===String(r.dist)?'--l4':'--l3'):r.p=='R'?(String(S.dist)===String(r.dist)?'--l0':'--l1'):'--I';
+  const svg=$('dmap');
+  svg.innerHTML=pend?`<path class="d st" d="${Object.values(g.d).join('')}" style="fill:var(--l2)"></path>`:Object.entries(g.d).map(([d,path])=>{const r=reps.length==1?reps[0]:reps.find(x=>String(x.dist)===d);const lab=`${st}-${d}`+' · '+(r?r.n+' ('+r.p+')':'vacant');return `<path class="d${String(S.dist)===d?' on':''}" d="${path}" data-dist="${r?d:''}" data-dn="${d}" tabindex="0" role="button" aria-label="${esc(lab)}" data-tip="${esc(lab)}" style="fill:var(${fill(r)})"></path>`}).join('')+(g.b&&S.tb!==false?`<path class="tb" d="${g.b}"></path>`:'')+(pend?'':`<path class="dl2" d="${Object.values(g.d).join('')}"></path><path class="dl" d="${Object.values(g.d).join('')}"></path>`);
+  let vb=[0,0,g.w,g.h];
+  const sel=S.dist!==''&&svg.querySelector(`path[data-dn="${CSS.escape(String(S.dist))}"]`);
+  if(sel){const b=sel.getBBox(),pad=Math.max(b.width,b.height)*0.6+10,cx=b.x+b.width/2,cy=b.y+b.height/2;let vw=Math.max(b.width+pad*2,60),vh=Math.max(b.height+pad*2,60);const ar=g.w/g.h;if(vw/vh<ar)vw=vh*ar;else vh=vw/ar;vb=[cx-vw/2,cy-vh/2,vw,vh]}
+  if(!sel&&zd.length&&!ZPIN.nozoom&&g.proj&&ZPIN.lat!=null){let bx=null;for(const d of zd){const el=svg.querySelector(`path[data-dn="${CSS.escape(d)}"]`);if(!el)continue;const b=el.getBBox();bx=bx?{x0:Math.min(bx.x0,b.x),y0:Math.min(bx.y0,b.y),x1:Math.max(bx.x1,b.x+b.width),y1:Math.max(bx.y1,b.y+b.height)}:{x0:b.x,y0:b.y,x1:b.x+b.width,y1:b.y+b.height}}
+    if(bx&&(bx.x1-bx.x0)<g.w*.7){const cx=(bx.x0+bx.x1)/2,cy=(bx.y0+bx.y1)/2,ar=g.w/g.h;let vw=Math.max((bx.x1-bx.x0)*1.5,g.w*.14),vh=Math.max((bx.y1-bx.y0)*1.5,g.h*.14);if(vw/vh<ar)vw=vh*ar;else vh=vw/ar;vb=[cx-vw/2,cy-vh/2,vw,vh]}}
+  DCUR={st,g,zd,pend,home:[0,0,g.w,g.h]};
+  dSetVB(vb);
+}
+let DCUR=null,DLT=null;
+function dSetVB(vb,live){
+  const svg=$('dmap'),c=DCUR;if(!c)return;const g=c.g;
+  const minW=g.w/8;let [x,y,w,h]=vb;if(w<minW){const f=minW/w;w*=f;h*=f;x=vb[0]+(vb[2]-w)/2;y=vb[1]+(vb[3]-h)/2}
+  if(w>g.w*1.05){w=g.w;h=g.h;x=0;y=0}
+  x=Math.min(Math.max(x,-w*.3),g.w-w*.7);y=Math.min(Math.max(y,-h*.3),g.h-h*.7);
+  c.vb=[x,y,w,h];svg.setAttribute('viewBox',c.vb.join(' '));$('dzoom').hidden=w>=g.w*.98;
+  $('dz-out').disabled=w>=g.w*.98;
+  if(live){clearTimeout(DLT);DLT=setTimeout(()=>dLabels(),140);return}
+  dLabels();
+}
+function dLabels(){
+  const svg=$('dmap'),c=DCUR;if(!c)return;const {st,g,zd,pend}=c,vb=c.vb;
+  svg.querySelector('g.lab')?.remove();
+  const px=(svg.clientWidth||600)/vb[2],pl=placer();
+  let labs='';
+  if(!pend)for(const el of svg.querySelectorAll('path.d')){if(Object.keys(g.d).length<2)break;const b=el.getBBox();if(b.width*px<26||b.height*px<20)continue;const x=b.x+b.width/2,y=b.y+b.height/2,fs=14/px;pl.add({x:x-fs*.9,y:y-fs*.8,w:fs*1.8,h:fs*1.1});labs+=`<text class="dn" x="${x}" y="${y+fs*.35}" text-anchor="middle" style="font-size:${fs}px;stroke-width:${3.5/px}px">${esc(el.dataset.dn)}</text>`}
+  const zf=Math.max(1,g.w/vb[2]);labs+=cityLayer(g.t||[],vb,px,Math.round(((svg.clientWidth||600)<500?9:18)*Math.min(2.5,Math.sqrt(zf))),pl);
+  if(zd.length&&g.proj&&ZPIN.lat!=null){const [,k,x0,y0,sc]=g.proj;let lo=ZPIN.lon;if(st=='AK'&&lo>0)lo-=360;labs+=pinSvg((lo*k-x0)*sc,(-ZPIN.lat-y0)*sc,px,'')}
+  svg.insertAdjacentHTML('beforeend',`<g class="lab">${labs}</g>`);
+  const after=today()>=SWEAR;
+  $('dcap').textContent=(pend?`${ST[st]}: new district lines take effect Jan 3, 2027.`:Object.keys(g.d).length<2?`${ST[st]} is one district: everyone here shares the same House member.`:REDRAWN.includes(st)&&!after?`Lines for today's members (119th Congress). ${ST[st]} switches to new lines on Jan 3, 2027.`:`District lines for the ${after?'districts in use':'119th Congress'}.`)+' Boundaries and places: U.S. Census Bureau.';
+  const tk=$('tbkey');if(tk)tk.innerHTML=g.b?`<span><i class="dk"></i> District lines</span> <label class="tbt"><input type="checkbox" id="tb-on" ${S.tb!==false?'checked':''}><i></i> ${g.bk=='towns'?'Town':'City and town'} borders</label>`:'';
+  const cb=$('tb-on');if(cb)cb.onchange=()=>{S.tb=cb.checked;save();renderDistricts()};
+}
+function renderDistricts(){
+  const st=S.st,pn=$('dpanel');
+  const reps=st?M.filter(m=>m.c=='rep'&&m.s==st).sort((a,b)=>a.dist-b.dist):[];
+  if(!reps.length){pn.hidden=true;return}
+  pn.hidden=false;
+  const one=reps.length==1,zd=ZPIN&&ZPIN.st==st?ZPIN.ds.map(String):[];
+  $('dtitle').textContent=one?(TERR.includes(st)?`${ST[st]} has one non-voting delegate in the House`:`${ST[st]} has one House seat`):`${ST[st]}: ${reps.length} House districts`;
+  $('dnote').innerHTML=one?'':'Tap your district on the map or pick a tile. Exact address? <a href="https://www.house.gov/representatives/find-your-representative">Check it on house.gov ↗</a>';
+  const cnt=p=>reps.filter(r=>r.p==p).length;
+  const tile=r=>`<button data-dist="${r.dist}" class="${zd.includes(String(r.dist))?'zip':''}" aria-pressed="${String(S.dist)===String(r.dist)}" style="--pc:var(--${r.p})" aria-label="${esc((r.dist==0?'At large':'District '+r.dist)+': '+r.n+', '+PN[r.p])}" title="${esc(r.n)}"><b>${r.dist==0?(TERR.includes(st)?'Delegate':'At large'):esc(st+'-'+r.dist)}</b><span>${esc(r.l)}</span></button>`;
+  const mx=Math.max(...reps.map(r=>r.dist||0)),slots=[];
+  for(let d=1;d<=mx;d++){const r=reps.find(x=>x.dist==d);slots.push(r?tile(r):`<button disabled aria-label="District ${d}: vacant" style="--pc:var(--rule);cursor:default"><b>${esc(st+'-'+d)}</b><span>Vacant</span></button>`)}
+  const vac=slots.filter(x=>x.includes('Vacant')).length;
+  if(vac)$('dnote').innerHTML+=` ${vac} seat${vac>1?'s are':' is'} vacant right now.`;
+  $('dgrid').innerHTML=(one?'':`<button class="all" data-dist="" aria-pressed="${S.dist===''}" style="--pc:var(--rule)"><b>All</b><span>${['D','R','I'].filter(cnt).map(p=>cnt(p)+' '+p).join(' · ')}</span></button>`)+(mx?slots.join(''):reps.map(tile).join(''));
+  const cur=S.dist!==''&&reps.find(r=>String(r.dist)===String(S.dist)),ds=$('dsel');
+  ds.hidden=!cur||one;
+  if(cur&&!one)ds.innerHTML=`<strong>${esc(st+'-'+cur.dist)}: ${esc(cur.n)} (${esc(cur.p)})</strong><button class="btn ghost" style="min-height:40px" data-open="${esc(cur.id)}">Full record</button><a href="#reps" id="jump">See your senators and this member ↓</a>`;
+  drawDMap(st,reps);
+}
+const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+function pickState(st,dist='',keepZip=false){
+  if(!keepZip&&ZPIN&&ZPIN.st!=st){ZPIN=null;S.zip='';$('zipmsg').innerHTML=''}
+  S.st=st;S.dist=dist;save();$('st').value=st;renderUS();renderReps();
+  const many=M.filter(m=>m.c=='rep'&&m.s==st).length>1;
+  (many&&dist===''?$('dpanel'):$('reps-out')).scrollIntoView({behavior:smooth(),block:'start'});
+}
+
+// ZIP lookup: Census ZIP Code Tabulation Areas linked to 119th Congress districts.
+const ZC={};
+async function lookupZip(z,quiet){
+  const msg=h=>{$('zipmsg').innerHTML=h};
+  z=(z||'').trim();
+  if(!/^\d{5}$/.test(z)){msg('Enter a 5-digit ZIP code.');return}
+  let tab=ZC[z[0]];
+  if(!tab){msg('Looking it up…');try{tab=ZC[z[0]]=await (await fetch('zips/'+z[0]+'.json')).json()}catch(e){msg('The lookup didn\'t load. Try again, or use the house.gov link below.');return}}
+  const e=tab[z];
+  if(!e){msg(`We couldn't find ZIP ${esc(z)}. P.O. box and business-only ZIPs have no area on Census maps. Choose your state instead, or use house.gov.`);return}
+  const [lat,lon,nx,ny,parts]=e;
+  const ps=parts.split(';').map(p=>{const [s,c,sh]=p.split(',');return{s,c:+c,sh:+sh}});
+  const st=ps[0].s,inSt=ps.filter(p=>p.s==st),other=[...new Set(ps.filter(p=>p.s!=st).map(p=>p.s))];
+  ZPIN={z,lat,lon,nx,ny,st,ds:inSt.map(p=>p.c)};S.zip=z;
+  const lines=today()>=SWEAR&&REDRAWN.includes(st);
+  const reps=M.filter(m=>m.c=='rep'&&m.s==st),single=reps.length<=1;
+  let h=`<strong>ZIP ${esc(z)} is in ${esc(ST[st])}.</strong> `;
+  let dist='';
+  if(lines)h+=`<span class="dchg-i">⚠</span> ${esc(ST[st])} has new House districts as of Jan 3, 2027, so this ZIP can't tell your district yet. Your senators are below, with all of ${esc(ST[st])}'s House members. <a href="https://www.house.gov/representatives/find-your-representative">Find your district by address on house.gov ↗</a>`;
+  else if(single)h+='';
+  else if(inSt.length==1){dist=String(inSt[0].c);h+=`It's in the ${ord(inSt[0].c)} Congressional District.`}
+  else h+=`It's split between ${inSt.length} districts. Pick yours, or check your street address on house.gov:<div class="pickd">${inSt.map(p=>{const r=reps.find(x=>x.dist==p.c);return `<button type="button" data-dist="${p.c}" style="--pc:var(--${r?r.p:'I'})">${esc(st)}-${p.c}${r?' · '+esc(r.l):''} <span style="font-weight:500">(${p.sh}% of area)</span></button>`}).join('')}</div>`;
+  if(!lines&&REDRAWN.includes(st)&&!single)h+=` <span class="small"><span class="dchg-i">⚠</span> ${esc(ST[st])} switches to new district lines on Jan 3, 2027, so your district and House member may change.</span>`;
+  if(other.length)h+=` <span class="small">Part of this ZIP crosses into ${other.map(s=>esc(ST[s])).join(', ')}.</span>`;
+  msg(h);
+  if(quiet){S.st=st;S.dist=S.dist||dist;$('st').value=st;return}
+  pickState(st,lines?'':dist,true);
+}
+
+function boot(){
+  $('st').innerHTML='<option value="">Choose…</option>'+Object.entries(ST).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+  $('st').value=S.st;
+  $('st').onchange=e=>{if(ZPIN&&ZPIN.st!=e.target.value){ZPIN=null;S.zip='';$('zipmsg').innerHTML=''}S.st=e.target.value;S.dist='';save();renderReps();renderUS()};
+  $('zipform').addEventListener('submit',e=>{e.preventDefault();lookupZip($('zip').value)});
+  $('zip').addEventListener('input',e=>{const v=e.target.value.replace(/\D/g,'').slice(0,5);if(v!==e.target.value)e.target.value=v;if(v.length==5)lookupZip(v)});
+  tips('us','tip');tips('dmap','dtip');
+  {let rw=0,rt;new ResizeObserver(()=>{const w=$('us').clientWidth;if(Math.abs(w-rw)<20)return;rw=w;clearTimeout(rt);rt=setTimeout(()=>{if(!$('v-reps').hidden)renderUS()},120)}).observe($('us'))}
+  const vr=M.filter(m=>m.c=='rep'&&!TERR.includes(m.s)).length;
+  $('stats').innerHTML=[[M.filter(m=>m.c=='sen').length,'senators'],[vr,'voting House members'],[B.length,'featured votes'],['<span id="rcn">1,742</span>','roll calls on record'],['33,791','ZIP areas mapped']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+  if(S.zip){$('zip').value=S.zip;lookupZip(S.zip,true).then(()=>{renderUS();renderReps()})}
+  document.addEventListener('click',e=>{if(e.target.id=='jump'){e.preventDefault();$('reps-out').scrollIntoView({block:'start'})}});
+  {const svg=$('dmap'),pts=new Map();let st0=null,moved=0;
+    const toSvg=(cx,cy)=>{const r=svg.getBoundingClientRect(),vb=DCUR.vb;return[vb[0]+(cx-r.left)/r.width*vb[2],vb[1]+(cy-r.top)/r.height*vb[3]]};
+    const zoomAt=(f,cx,cy,live)=>{if(!DCUR)return;const vb=DCUR.vb,[px,py]=toSvg(cx,cy);dSetVB([px-(px-vb[0])/f,py-(py-vb[1])/f,vb[2]/f,vb[3]/f],live)};
+    svg.addEventListener('wheel',e=>{if(!DCUR)return;e.preventDefault();zoomAt(Math.exp(-e.deltaY*0.0022),e.clientX,e.clientY,true)},{passive:false});
+    svg.addEventListener('pointerdown',e=>{if(!DCUR)return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;st0={vb:[...DCUR.vb],pts:new Map([...pts].map(([k,v])=>[k,{...v}]))};});
+    svg.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId)||!st0)return;pts.set(e.pointerId,{x:e.clientX,y:e.clientY});const r=svg.getBoundingClientRect(),P=[...pts.values()],P0=[...st0.pts.values()];
+      if(P.length==1&&P0.length==1){const dx=P[0].x-P0[0].x,dy=P[0].y-P0[0].y;if(Math.abs(dx)+Math.abs(dy)>5){moved=1;svg.classList.add('drag');try{svg.setPointerCapture(e.pointerId)}catch(_){}}if(moved){const vb=st0.vb;dSetVB([vb[0]-dx/r.width*vb[2],vb[1]-dy/r.height*vb[3],vb[2],vb[3]],true)}}
+      else if(P.length>=2&&P0.length>=2){moved=1;const d=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y),f=d(P[0],P[1])/Math.max(1,d(P0[0],P0[1])),cx=(P0[0].x+P0[1].x)/2,cy=(P0[0].y+P0[1].y)/2,vb=st0.vb;const px=vb[0]+(cx-r.left)/r.width*vb[2],py=vb[1]+(cy-r.top)/r.height*vb[3];dSetVB([px-(px-vb[0])/f,py-(py-vb[1])/f,vb[2]/f,vb[3]/f],true)}});
+    const up=e=>{pts.delete(e.pointerId);svg.classList.remove('drag');if(pts.size){st0={vb:[...DCUR.vb],pts:new Map([...pts].map(([k,v])=>[k,{...v}]))}}else st0=null};
+    svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+    svg.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=0}},true);
+    const btnZoom=f=>{if(!DCUR)return;const r=svg.getBoundingClientRect();zoomAt(f,r.left+r.width/2,r.top+r.height/2)};
+    $('dz-in').onclick=()=>btnZoom(1.6);$('dz-out').onclick=()=>btnZoom(1/1.6);
+  }
+  $('dzoom').onclick=()=>{S.dist='';if(ZPIN)ZPIN.nozoom=true;save();renderDistricts();renderReps()};
+  $('dmap').addEventListener('keydown',e=>{const t=e.target.closest('[data-dist]');if(t&&(e.key=='Enter'||e.key==' ')){e.preventDefault();t.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
+  $('us').addEventListener('keydown',e=>{const t=e.target.closest('[data-st]');if(t&&(e.key=='Enter'||e.key==' ')){e.preventDefault();pickState(t.dataset.st)}});
+  $('dist').onchange=e=>{S.dist=e.target.value;save();renderReps();renderDistricts()};
+  $('q').oninput=renderReps;
+  $('mv').onclick=e=>{if(e.target.closest('[data-mall]')){S.mall=!S.mall;save();renderMap();return}const c=e.target.closest('[data-mv]');if(c){S.mv=c.dataset.mv;save();renderMap()}};$('mv-prev').onclick=()=>stepMap(-1);$('mv-next').onclick=()=>stepMap(1);
+  document.addEventListener('click',e=>{
+    const o=e.target.closest('[data-open]');if(o){profile(o.dataset.open);return}
+    const a=e.target.closest('[data-q]');if(a){S.ans[a.dataset.q]=a.dataset.a;save();renderQuiz();pushMine();return}
+    const qi=e.target.closest('[data-qi]');if(qi&&!qi.disabled){S.qi=+qi.dataset.qi;save();renderQuiz();$('qs').scrollIntoView({block:'start',behavior:'smooth'});return}
+    const qm=e.target.closest('[data-qmode]');if(qm){S.qmode=qm.dataset.qmode;save();renderQuiz();return}
+    if(e.target.closest('[data-qres]')){$('res').scrollIntoView({block:'start',behavior:'smooth'});return}
+    const rp=e.target.closest('[data-report]');if(rp){e.preventDefault();openReport({kind:rp.dataset.report,vote:rp.dataset.rv,member:rp.dataset.rm});return}
+    if(e.target.closest('[data-share]')){openShare();return}
+    if(e.target.closest('[data-seenall]')){S.seen=B.map(b=>b.k);if(S.qall=='new')S.qall=false;save();renderQuiz();markNav();return}
+    if(e.target.closest('[data-qnew]')){S.qall='new';const L=qSet();S.qi=Math.max(0,L.findIndex(b=>!S.ans[b.k]));S.qmode='focus';save();renderQuiz();$('qs').scrollIntoView({block:'start',behavior:'smooth'});return}
+    const qj=e.target.closest('[data-qjump]');if(qj){S.qall='new';const L=qSet();S.qi=Math.max(0,L.findIndex(b=>b.k==qj.dataset.qjump));S.qmode='focus';save();renderQuiz();$('qs').scrollIntoView({block:'start',behavior:'smooth'});return}
+    if(e.target.closest('[data-qx]')){S.qx=(S.qx||0)+5;S.qi=S.qx;save();renderQuiz();$('qs').scrollIntoView({block:'start',behavior:'smooth'});return}
+    const qa=e.target.closest('[data-qall]');if(qa){S.qall=qa.dataset.qall=='new'?'new':qa.dataset.qall=='1';S.qi=0;save();renderQuiz();return}
+    const pl=e.target.closest('[data-poll]');if(pl){S.polls[pl.dataset.poll]=pl.dataset.a;save();renderPolls();return}
+    const sn=e.target.closest('[data-seen]');if(sn){S.seen=(S.seen||[]).concat(sn.dataset.seen);save();renderAlerts();markNav();return}
+    const am=e.target.closest('[data-amap]');if(am){S.amap=am.dataset.amap;save();renderAmap();return}
+    const as=e.target.closest('[data-ascope]');if(as){S.ascope=as.dataset.ascope;save();renderArea();return}
+    const st=e.target.closest('[data-st]');if(st){pickState(st.dataset.st);return}
+    const dd=e.target.closest('[data-dist]');if(dd){if(dd.dataset.dist===''&&dd.tagName=='path')return;const fromMap=!!dd.closest('#dmap');S.dist=dd.dataset.dist;save();renderDistricts();renderReps();if(!fromMap)$('reps-out').scrollIntoView({block:'start'});return}
+    const lm=e.target.closest('[data-lm]');if(lm){S.lm=lm.dataset.lm;save();renderUS();return}
+  });
+  $('ch-sen').onclick=()=>{S.ch='sen';save();renderMap()};$('ch-rep').onclick=()=>{S.ch='rep';save();renderMap()};
+  $('hl-all').onclick=()=>{S.hl='all';save();renderMap()};$('hl-mine').onclick=()=>{S.hl='mine';save();renderMap()};
+  $('dlg').addEventListener('click',e=>{if(e.target.id=='dlg')$('dlg').close()});
+  $('copy-csv').onclick=async()=>{try{await navigator.clipboard.writeText($('csv').value);$('copy-msg').textContent='Copied.'}catch(e){$('csv').select();$('copy-msg').textContent='Select all in the box below and copy.'}};
+  const sworn=today()>=SWEAR,nw=M.filter(isNew).length;
+  $('banner').innerHTML=sworn?(nw?`The 120th Congress is in session. ${nw} new members are shown; <a href="#changes">see who changed</a>.`:`The 120th Congress convened on January 3, 2027. New members appear here as soon as the public roster updates. <a href="#changes">Tracking status</a>`):`New Congress: members elected in November take office on Sunday, January 3, 2027, when Democrats take control of both chambers. Until then this shows who is serving now. <a href="#changes">Tracking status</a>`;
+  if(!Array.isArray(S.seen)){S.seen=B.map(b=>b.k);save()}
+  S.polls=S.polls||{};
+  partyMaj();renderQuiz();renderMethod();markNav();initLang();
+  setTimeout(()=>loadRC().then(()=>{const v=(location.hash||'#reps').slice(1);if(v=='reps')renderReps();if(v=='changes')renderChanges();renderMethod();const rn=$('rcn');if(rn&&RCD.H)rn.textContent=(RCD.H.rc.length+RCD.S.rc.length).toLocaleString()}),600);
+  addEventListener('keydown',e=>{if($('v-match').hidden||e.target.closest('input,select,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;const QB=qSet(),b=QB[S.qi||0];const k=e.key.toLowerCase();if(k=='y'||k=='n'){S.ans[b.k]=k.toUpperCase();save();renderQuiz();pushMine()}else if(e.key=='ArrowRight'&&S.qi<QB.length-1){S.qi++;save();renderQuiz()}else if(e.key=='ArrowLeft'&&S.qi>0){S.qi--;save();renderQuiz()}});
+  addEventListener('hashchange',show);show();
+  window.claude?.hot?.snapshot?.(()=>S);
+}
+
+fetch('badges.json').then(r=>r.json()).then(b=>{BADGE=b;const v=(location.hash||'#reps').slice(1);if(v=='map')renderMap();else if(v=='changes')renderChanges();else renderReps()}).catch(()=>{});
+Promise.all([fetch('states.json').then(r=>r.json()),fetch('cities.json').then(r=>r.json()).catch(()=>({c:[]}))]).then(([g,c])=>{GEO=g;CITIES=c.c;if(M.length){renderUS();if(!$('v-area').hidden)renderAmap()}}).catch(()=>{const u=$('usmap');if(u)u.hidden=true});
+Promise.all([fetch('roster.json').then(r=>r.json()),fetch('votes.json').then(r=>r.json())]).then(([r,v])=>{
+  ROS=r;M=r.members;META=v;B=v.bills;
+  const start=data=>{if(data&&data.ans)Object.assign(S,data);boot()};
+  window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data);
+}).catch(()=>{$('reps-out').innerHTML='<p class="note">The data could not load. Please refresh the page.</p>'});
+}
+</script>
+</body>
+</html>

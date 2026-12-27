@@ -1,0 +1,42 @@
+name: Update Congress data
+on:
+  schedule:
+    - cron: "37 21 * * 4"   # every Thursday, 21:37 UTC
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh the roster (who serves in Congress)
+        run: |
+          curl -fsSL -o /tmp/legislators-current.json https://raw.githubusercontent.com/unitedstates/congress-legislators/gh-pages/legislators-current.json
+          python3 scripts/build_roster.py /tmp/legislators-current.json site/roster.json > /tmp/roster.json
+          mv /tmp/roster.json site/roster.json
+      - name: Refresh every roll call from Voteview and re-check featured votes
+        run: |
+          mkdir -p /tmp/vv
+          for CG in 119 120; do
+            ok=1
+            for ch in H S; do
+              for kind in rollcalls votes members; do
+                curl -fsSL -o /tmp/vv/${ch}${CG}_${kind}.csv https://voteview.com/static/data/out/${kind}/${ch}${CG}_${kind}.csv || ok=0
+              done
+            done
+            if [ "$ok" = 1 ] && [ "$(wc -l < /tmp/vv/H${CG}_rollcalls.csv)" -gt 1 ]; then
+              python3 scripts/build_rollcalls.py /tmp/vv site $CG --write-featured | tee -a /tmp/report.txt
+            else
+              echo "Congress $CG: no Voteview data yet" | tee -a /tmp/report.txt
+            fi
+          done
+      - name: Save changes
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add site
+          if git diff --cached --quiet; then echo "No changes"; else git commit -m "Weekly data update $(date -u +%F)" && git push; fi
