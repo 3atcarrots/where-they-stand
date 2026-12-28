@@ -124,6 +124,7 @@ nav.views a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 var(--hi)}
 .tagc input:focus-visible+span{outline:2px solid var(--slate);outline-offset:2px}
 
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:min(92vw,520px);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:14px;z-index:99;box-shadow:0 4px 16px #0005;cursor:pointer}
+.cfts:empty{display:none}.cfts{margin-top:8px}
 .signin{margin:8px 0;padding:10px 12px;border-radius:12px;background:var(--panel)}.signin p{margin:2px 0}
 .propf{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.propf input,.propf select{min-height:42px;border-radius:10px;border:1px solid var(--rule);background:var(--card);padding:0 10px;font-size:15px}.propf input{flex:1 1 220px}
 .plist{list-style:none;padding:0;display:grid;gap:6px}.plist li{display:flex;gap:10px;align-items:center}.pvote{min-width:56px;min-height:36px;border-radius:10px;border:1px solid var(--rule);background:var(--card);font-weight:800;cursor:pointer}.pvote[aria-pressed=true]{background:var(--deep);color:#fff}
@@ -584,7 +585,8 @@ textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border
     <li><b>What we keep:</b> your email address, your ratings (scores, priorities, reasons, and whether you said you live there), topics you proposed and proposals you voted for, plus when you signed in.</li>
     <li><b>Why:</b> so each person gets one rating per leader, and so you can change or delete what you've added.</li>
     <li><b>Who sees it:</b> the public only ever sees totals, and only once at least 5 people have rated a leader. Topics you propose are shown without your name or email. The site's owner can see the database. Nobody else can.</li>
-    <li><b>Where it's stored:</b> with Supabase, the database service this site uses. Sign-in emails are sent through Supabase.</li>
+    <li><b>Where it's stored:</b> with Supabase, the database service this site uses. Sign-in emails are sent through Brevo, an email service.</li>
+    <li><b>Bot check:</b> when you ask for a sign-in link, Cloudflare Turnstile checks that you're a person. Most people never see it. Cloudflare sees basic browser information to do this, and doesn't use it for ads.</li>
     <li><b>What we never do:</b> sell or share your email, send you marketing, or use your ratings to work out your politics.</li>
   </ul>
   <h3>Deleting your data</h3>
@@ -852,11 +854,19 @@ async function syncLocal(){if(!SB||!SBU)return;const R=S.rated||{};const rows=Ob
   if(rows.length){const {error}=await SB.from('ratings').upsert(rows);if(!error){S.synced=Object.keys(R);save()}}
   const {data}=await SB.from('ratings').select('leader,scores,weights,reasons,resident');if(data){S.rated={};data.forEach(r=>S.rated[r.leader]={scores:r.scores,weights:r.weights,reasons:r.reasons,resident:r.resident});save()}
   loadSummary()}
-function signInHtml(why){return `<form class="signin" data-signin="1"><p class="small"><strong>${esc(why||'Sign in to count your rating.')}</strong> We'll email you a link: no password. Your email is never shown publicly and is used only for signing in and one rating per person. <a href="#privacy">Privacy</a></p><div class="propf"><input type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Email me a link</button></div><p class="small mute" role="status"></p></form>`}
+function signInHtml(why){return `<form class="signin" data-signin="1"><p class="small"><strong>${esc(why||'Sign in to count your rating.')}</strong> We'll email you a link: no password. Your email is never shown publicly and is used only for signing in and one rating per person. <a href="#privacy">Privacy</a></p><div class="propf"><input type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Email me a link</button></div><div class="cfts"></div><p class="small mute" role="status"></p></form>`}
+let TSP=null;function tsLoad(){if(!CFG.turnstileSiteKey)return Promise.resolve(null);if(TSP)return TSP;
+  TSP=new Promise(res=>{if(window.turnstile)return res(window.turnstile);const sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';sc.async=true;sc.onload=()=>res(window.turnstile||null);sc.onerror=()=>{TSP=null;res(null)};document.head.appendChild(sc)});return TSP}
+async function tsToken(form){const ts=await tsLoad();if(!ts)return CFG.turnstileSiteKey?'':null;const slot=form.querySelector('.cfts');
+  return new Promise(res=>{let id;const done=t=>{res(t);setTimeout(()=>{try{ts.remove(id)}catch(e){}},50)};
+    id=ts.render(slot,{sitekey:CFG.turnstileSiteKey,appearance:'interaction-only',theme:'auto',callback:t=>done(t),'error-callback':()=>done(''),'expired-callback':()=>done('')})})}
 async function sendLink(form){const c=await sbInit();const msg=form.querySelector('[role=status]');if(!c){msg.textContent='Sign-in isn\u2019t set up yet.';return}
-  const email=form.email.value.trim();msg.textContent='Sending…';
+  const email=form.email.value.trim();msg.textContent=CFG.turnstileSiteKey?'Checking you\u2019re not a bot…':'Sending…';
+  const captchaToken=await tsToken(form);if(captchaToken===''){msg.textContent='The bot check didn\u2019t load or didn\u2019t pass. Please try again.';return}
+  msg.textContent='Sending…';
   try{localStorage.setItem('wts-back',location.hash||'')}catch(e){}
-  const {error}=await c.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true}});
+  const opt={emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true};if(captchaToken)opt.captchaToken=captchaToken;
+  const {error}=await c.auth.signInWithOtp({email,options:opt});
   msg.textContent=error?('Couldn\u2019t send the link: '+error.message):'Check your email and open the link on this device. Your ratings saved here will be added when you come back.'}
 function acctRender(){const el=$('acct');if(!el)return;if(!CFG.supabaseUrl){el.innerHTML='';return}
   el.innerHTML=SBU?`<p class="small">Signed in as <strong>${esc(SBU.email||'')}</strong> · <button class="linkbtn" id="so">Sign out</button> · <button class="linkbtn" id="delall">Delete my account</button> · <a href="#privacy">Privacy</a></p>`:signInHtml('Sign in to rate leaders and vote on proposals.');
