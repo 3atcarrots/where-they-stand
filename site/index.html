@@ -3,6 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="See how your members of Congress actually voted, in plain words, with both sides' case and an official source for every vote. Free and nonpartisan.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Where They Stand">
+<meta property="og:title" content="Where They Stand: how your members of Congress actually voted">
+<meta property="og:description" content="See how your members of Congress actually voted, in plain words, with both sides' case and an official source for every vote. Free and nonpartisan.">
+<meta property="og:url" content="https://3atcarrots.github.io/where-they-stand/">
+<meta property="og:image" content="https://3atcarrots.github.io/where-they-stand/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Where They Stand: how your members of Congress actually voted. Nonpartisan, free, every state and district.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://3atcarrots.github.io/where-they-stand/">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#11262f">
 <title>Where They Stand</title>
 <meta name="claude:search" content="A free, nonpartisan civic tool for U.S. residents. Enter a ZIP code or tap a state on a map with major cities to see your senators and House member, with district maps, their recorded votes on major bills in plain language, and how to contact them. A tracker follows the January 2027 changeover to the new Congress. Take a short quiz to compare your own views with their votes, explore a stance map of the Senate, and read a plain guide to your constitutional and civil rights with official places to get help.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -125,6 +140,7 @@ nav.views a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 var(--hi)}
 
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:min(92vw,520px);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:14px;z-index:99;box-shadow:0 4px 16px #0005;cursor:pointer}
 .cfts:empty{display:none}.cfts{margin-top:8px}
+body.proto .db-only{display:none}body:not(.proto) .proto-only{display:none}
 .signin{margin:8px 0;padding:10px 12px;border-radius:12px;background:var(--panel)}.signin p{margin:2px 0}
 .propf{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.propf input,.propf select{min-height:42px;border-radius:10px;border:1px solid var(--rule);background:var(--card);padding:0 10px;font-size:15px}.propf input{flex:1 1 220px}
 .plist{list-style:none;padding:0;display:grid;gap:6px}.plist li{display:flex;gap:10px;align-items:center}.pvote{min-width:56px;min-height:36px;border-radius:10px;border:1px solid var(--rule);background:var(--card);font-weight:800;cursor:pointer}.pvote[aria-pressed=true]{background:var(--deep);color:#fff}
@@ -580,7 +596,7 @@ textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border
     <li><b>No ads, no tracking.</b> There are no ads, no analytics and no tracking cookies.</li>
     <li><b>The site's fonts</b> load from Google Fonts. Like any website, Google sees your browser's address when it sends them.</li>
   </ul>
-  <h3>If you sign in to rate leaders</h3>
+  <div class="db-only"><h3>If you sign in to rate leaders</h3>
   <ul>
     <li><b>What we keep:</b> your email address, your ratings (scores, priorities, reasons, and whether you said you live there), topics you proposed and proposals you voted for, plus when you signed in.</li>
     <li><b>Why:</b> so each person gets one rating per leader, and so you can change or delete what you've added.</li>
@@ -589,9 +605,9 @@ textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border
     <li><b>Bot check:</b> when you ask for a sign-in link, Cloudflare Turnstile checks that you're a person. Most people never see it. Cloudflare sees basic browser information to do this, and doesn't use it for ads.</li>
     <li><b>What we never do:</b> sell or share your email, send you marketing, or use your ratings to work out your politics.</li>
   </ul>
-  <h3>Deleting your data</h3>
+  </div><h3>Deleting your data</h3>
   <ul>
-    <li><b>Your account:</b> go to <a href="#method">How it works</a> and choose <b>Delete my account</b>. Your email, ratings, proposals and votes are deleted from the database for good.</li>
+    <li class="db-only"><b>Your account:</b> go to <a href="#method">How it works</a> and choose <b>Delete my account</b>. Your email, ratings, proposals and votes are deleted from the database for good.</li>
     <li><b>Your device:</b> clear this site's data in your browser settings to remove everything saved on your device.</li>
   </ul>
   <h3>Reporting an error</h3>
@@ -639,7 +655,7 @@ textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border
     <ol class="rules">
       <li><b>You set the priorities.</b> For each topic you say how much it matters to you (not at all, some, a lot, most) and how the leader is doing (poor to great). Skip anything you don't know.</li>
       <li><b>The score is weighted by everyone's priorities.</b> The 0–100 community score averages everyone's ratings and weights each topic by how much raters said it matters. You can also see the score using only your own priorities.</li>
-      <li><b>One rating per person, kept private.</b> You sign in with an email link, with no password. Each email gets one rating per leader, which you can change or delete any time. Results only show once 5 people have rated, and only as totals. Your email is never shown, and the public results can't be linked back to you.</li>
+      <li class="proto-only"><b>Early version.</b> Ratings stay on your own device for now. Shared community results, with one rating per person, come in a later version.</li><li class="db-only"><b>One rating per person, kept private.</b> You sign in with an email link, with no password. Each email gets one rating per leader, which you can change or delete any time. Results only show once 5 people have rated, and only as totals. Your email is never shown, and the public results can't be linked back to you.</li>
       <li><b>Residents are counted separately.</b> Anyone can rate, and people who say they live there are shown as their own count. That isn't verified, so treat results as a signal, not a poll.</li>
       <li><b>You decide what's measured.</b> Propose a new topic below and vote for others. The most-supported proposals are added at each monthly review and noted in the corrections log.</li>
     </ol>
@@ -674,7 +690,7 @@ dialog::backdrop{background:#0008}
 </style>
 <dialog id="dlg" aria-labelledby="dlg-h"><div class="dlg" id="dlg-body"></div></dialog>
 
-<footer class="foot"><div class="wrap"><p style="margin:0 0 8px"><a href="#rights">Know your rights</a> · <a href="#changes">The new Congress</a> · <a href="#method">How it works</a> · <a href="#privacy">Privacy</a></p>Where They Stand is nonpartisan and not affiliated with any party, campaign, or government office. Votes reviewed Dec 26, 2026. Found an error? Every vote links to its source so you can check it, and you can <button class="replink" data-report="other" style="color:inherit">report it here</button>.</div></footer>
+<footer class="foot"><div class="wrap"><p style="margin:0 0 8px"><a href="#rights">Know your rights</a> · <a href="#changes">The new Congress</a> · <a href="#method">How it works</a> · <a href="#privacy">Privacy</a></p><strong>Early version.</strong> Feedback is welcome. Where They Stand is nonpartisan and not affiliated with any party, campaign, or government office. Votes reviewed Dec 26, 2026. Found an error? Every vote links to its source so you can check it, and you can <button class="replink" data-report="other" style="color:inherit">report it here</button>.</div></footer>
 
 <script>
 {
@@ -838,7 +854,7 @@ const REASONS=['Kept promises','Broke promises','Visible results','Things got wo
 const SCALE=['','Poor','Weak','OK','Good','Great'];
 let SB=null,SBP=null,SUM={},SUMT=0;
 const leaderId=(kind,o,st)=>kind=='gov'?'gov:'+st:'mayor:'+o.city.replace(/[^A-Za-z0-9]+/g,'-');
-function sbInit(){if(SBP)return SBP;SBP=(async()=>{if(!CFG.supabaseUrl||!CFG.supabaseKey)return null;
+function sbInit(){if(SBP)return SBP;SBP=(async()=>{if(!CFG.supabaseUrl||!CFG.supabaseKey||CFG.community===false)return null;
   await new Promise((ok,no)=>{if(window.supabase)return ok();const s=document.createElement('script');s.src='vendor/supabase-2.121.0.js';s.onload=ok;s.onerror=no;document.head.appendChild(s)});
   const c=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseKey,{auth:{persistSession:true,flowType:'pkce',detectSessionInUrl:true}});SB=c;
   c.auth.onAuthStateChange((ev,ses)=>{SBU=ses&&ses.user&&!ses.user.is_anonymous?ses.user:null;if(SBU&&ev=='SIGNED_IN')syncLocal();acctRender()});
@@ -869,7 +885,7 @@ async function sendLink(form){const c=await sbInit();const msg=form.querySelecto
   const opt={emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true};if(captchaToken)opt.captchaToken=captchaToken;
   const {error}=await c.auth.signInWithOtp({email,options:opt});
   msg.textContent=error?(/captcha/i.test(error.message)?'The bot check didn\u2019t go through. Please refresh the page and try again.':'Couldn\u2019t send the link: '+error.message):'Check your email and open the link on this device. Your ratings saved here will be added when you come back.'}
-function acctRender(){const el=$('acct');if(!el)return;if(!CFG.supabaseUrl){el.innerHTML='';return}
+function acctRender(){const el=$('acct');if(!el)return;if(!CFG.supabaseUrl||CFG.community===false){el.innerHTML='';return}
   el.innerHTML=SBU?`<p class="small">Signed in as <strong>${esc(SBU.email||'')}</strong> · <button class="linkbtn" id="so">Sign out</button> · <button class="linkbtn" id="delall">Delete my account</button> · <a href="#privacy">Privacy</a></p>`:signInHtml('Sign in to rate leaders and vote on proposals.');
   const so=$('so');if(so)so.onclick=async()=>{await SB.auth.signOut();SBU=null;acctRender()};
   const da=$('delall');if(da)da.onclick=async()=>{if(!confirm('Delete your account? This removes your email, ratings, proposals and votes from the database for good.'))return;
@@ -887,7 +903,7 @@ function pollHtml(p,kind){if(!p)return `<div class="appr none"><span class="kv">
   <p class="small"><strong>${a}% ${p.measure=='favorable'?'favorable':'approve'}</strong>${d!=null?` · ${d}% ${p.measure=='favorable'?'unfavorable':'disapprove'}`:''} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)}</a>, ${esc(p.pop)}</p>
   ${p.why&&p.why.length?`<ul class="why">${p.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:''}</div>`}
 function commHtml(id,kind){const r=SUM[id],mine=(S.rated||{})[id];
-  if(!r)return `<div class="comm"><span class="kv">People's report card</span><p class="small">${CFG.supabaseUrl?'Results appear once 5 people have rated.':'Ratings are saved on this device. Community results will appear here once the database is connected.'}${mine?' You\u2019ve rated.':''}</p><button class="btn ghost sm" data-rate="${esc(id)}">${mine?'Change my rating':'Rate them'}</button></div>`;
+  if(!r)return `<div class="comm"><span class="kv">People's report card</span><p class="small">${CFG.supabaseUrl&&CFG.community!==false?'Results appear once 5 people have rated.':'Your rating is saved on this device. Shared community results are coming in a later version.'}${mine?' You\u2019ve rated.':''}</p><button class="btn ghost sm" data-rate="${esc(id)}">${mine?'Change my rating':'Rate them'}</button></div>`;
   const cs=commScore(r,kind),ys=myScoreFor(r,kind),tops=Object.entries(r.reasons||{}).sort((a,b)=>b[1]-a[1]).slice(0,3);
   return `<div class="comm"><span class="kv">People's report card · ${r.n} rating${r.n==1?'':'s'}${r.n_res?` (${r.n_res} residents)`:''}</span>
   <div class="cscore"><b>${cs}</b><span>/100 · weighted by what raters said matters most</span></div>
@@ -899,7 +915,7 @@ function openRate(id){const kind=id.startsWith('gov:')?'gov':'mayor',L=LOC;let n
   if(kind=='gov'){const st=id.slice(4),g=L.gov[st];const sw=today()>=L.switch&&g.elect;name=(sw?g.elect.n:g.n)+', Governor of '+ST[st]}else{const m=L.mayors.find(x=>leaderId('mayor',x)==id);name=m.n+', Mayor of '+m.city}
   const prev=(S.rated||{})[id]||{scores:{},weights:Object.assign({},S.myw||{}),reasons:[],resident:false};
   const dlg=$('dlg');$('dlg-body').innerHTML=`<button class="x" aria-label="Close" id="dlg-x">×</button><h2 style="font-size:24px">Rate ${esc(name)}</h2>
-  <p class="mute small">Takes under a minute. You'll sign in with an email link to count your rating. Results only show once 5 people have rated, and only as totals.</p>
+  <p class="mute small">Takes under a minute. ${CFG.community===false?'In this early version your rating stays on your device.':'You\u2019ll sign in with an email link to count your rating. Results only show once 5 people have rated, and only as totals.'}</p>
   <p id="r-who" class="small mute"></p><form id="rate-f" class="ratef"><fieldset><legend>1. What matters most to you? Pick up to 3</legend><div class="tags">${CRIT[kind].map(([k,l])=>`<label class="tagc"><input type="checkbox" name="pick" value="${k}" ${(prev.weights[k]??0)>=3?'checked':''}><span>${esc(l)}</span></label>`).join('')}</div></fieldset>
    <fieldset><legend>2. How are they doing on those?</legend><div id="r-main"><p class="small mute" id="r-hint">Pick topics above first.</p></div>
    <details id="r-more"><summary class="small">Rate other topics too (optional)</summary><div id="r-other"></div></details></fieldset>
@@ -926,7 +942,7 @@ function openRate(id){const kind=id.startsWith('gov:')?'gov':'mayor',L=LOC;let n
 }
 // proposals: what should we measure?
 async function renderProposals(){const el=$('props');if(!el)return;const c=await sbInit();
-  if(!c){el.innerHTML='<p class="small mute">Proposals open once the database is connected.</p>';return}
+  if(!c){el.innerHTML='<p class="small mute">Proposing and voting on topics opens in a later version. Ideas are welcome through Report an error.</p>';return}
   const {data}=await c.from('proposal_tally').select('*').order('votes',{ascending:false}).limit(15);const mine=new Set(S.pvoted||[]);
   el.innerHTML=(SBU?'':signInHtml('Sign in to propose topics and vote.'))+`<form id="prop-f" class="propf" ${SBU?'':'hidden'}><input id="prop-t" maxlength="40" minlength="3" required placeholder="e.g. Climate resilience, Child care"><select id="prop-k"><option value="both">Mayors and governors</option><option value="mayor">Mayors</option><option value="gov">Governors</option></select><button class="btn" type="submit">Propose</button></form>
   <ul class="plist">${(data||[]).map(p=>`<li><button class="pvote" data-pv="${p.id}" aria-pressed="${mine.has(p.id)}">▲ ${p.votes}</button><span>${esc(p.label)}</span><span class="small mute">${p.kind=='both'?'Both':p.kind=='gov'?'Governors':'Mayors'}</span></li>`).join('')||'<li class="small mute">No proposals yet. Be the first.</li>'}</ul>`;
@@ -1007,7 +1023,7 @@ function profile(id){
    <div id="ins">${insightSection(m)}</div>
    ${rcSection(m)}
    <div class="acts">${acts(m)}<button class="btn ghost" data-link="m/${esc(m.id)}">Copy link to this page</button></div>`;
-  const d=$('dlg');try{d.showModal()}catch(e){d.setAttribute('open','')}
+  const d=$('dlg');try{d.showModal();$('dlg').dataset.link='m/'+id}catch(e){d.setAttribute('open','')}
   $('dlg-x').onclick=()=>{d.close();if(/^#m\//.test(location.hash))history.replaceState(null,'','#reps')};rcWire(m);insightWire(m);
   if(!m.ex&&!RCD[chOf(m)])loadRC().then(()=>{const el=$('ins');if(el&&d.open){el.innerHTML=insightSection(m);insightWire(m)}});
 }
@@ -1321,7 +1337,7 @@ async function ensureDict(){if(DICT)return;try{DICT=await (await fetch('i18n.jso
 
 // ---- corrections: report an error + public log ----
 let CFG={repo:'',email:''},CORR=[];
-fetch('config.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(c=>{CFG=Object.assign(CFG,c||{})}).catch(()=>{});
+fetch('config.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(c=>{CFG=Object.assign(CFG,c||{});document.body.classList.toggle('proto',CFG.community===false||!CFG.supabaseUrl)}).catch(()=>{});
 fetch('corrections.json').then(r=>r.ok?r.json():[]).then(c=>{CORR=Array.isArray(c)?c:[];if(!$('v-method').hidden)renderCorr()}).catch(()=>{});
 const KINDS=[['vote','A member\u2019s vote is recorded wrong'],['summary','A summary is unclear, wrong or slanted'],['contact','Contact info or a link is wrong'],['map','A district, ZIP or map is wrong'],['other','Something else']];
 function openReport(ctx){ctx=ctx||{};const dlg=$('dlg');
@@ -1385,6 +1401,7 @@ function renderMethod(){
 function show(){
   let v=(location.hash||'#reps').slice(1);
   const dm=/^m\/([A-Z]\d{6}|potus|nyc)$/.exec(v),dv=/^v\/([A-Z]{2})$/.exec(v);
+  if(!dm&&!dv){const d=$('dlg');if(d&&d.open&&d.dataset.link)d.close()}
   if(dm){const m=M.find(x=>x.id==dm[1]);v='reps';if(m&&!S.st){S.st=m.s;if(m.c=='rep')S.dist=String(m.dist);save()}setTimeout(()=>profile(dm[1]),50)}
   if(dv&&B.find(b=>b.k==dv[1])){const b=B.find(x=>x.k==dv[1]);S.mv=b.k;S.ch=b.votes[S.ch]?S.ch:Object.keys(b.votes)[0];v='map'}
   const ok=['reps','match','map','changes','rights','method','privacy'].includes(v)?v:'reps';
@@ -1644,6 +1661,7 @@ function boot(){
   addEventListener('keydown',e=>{if($('v-match').hidden||e.target.closest('input,select,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;const QB=qSet(),b=QB[S.qi||0];const k=e.key.toLowerCase();if(k=='y'||k=='n'){S.ans[b.k]=k.toUpperCase();save();renderQuiz();pushMine()}else if(e.key=='ArrowRight'&&S.qi<QB.length-1){S.qi++;save();renderQuiz()}else if(e.key=='ArrowLeft'&&S.qi>0){S.qi--;save();renderQuiz()}});
   document.addEventListener('submit',e=>{const f=e.target.closest('[data-signin]');if(f){e.preventDefault();sendLink(f)}});
   if(/[?&]code=/.test(location.search))setTimeout(()=>sbInit(),0);
+  $('dlg').addEventListener('close',()=>{delete $('dlg').dataset.link});
   addEventListener('hashchange',show);show();
   window.claude?.hot?.snapshot?.(()=>S);
 }

@@ -3,5 +3,6 @@
  "email": "",
  "supabaseUrl": "https://peitewteonqcrdqahobh.supabase.co",
  "supabaseKey": "sb_publishable_Ws9WWlbip318BlWd-sUraA_ugrWXWkL",
- "turnstileSiteKey": "0x4AAAAAAHGSPYFhAlIizf0R"
+ "turnstileSiteKey": "0x4AAAAAAHGSPYFhAlIizf0R",
+ "community": false
 }
