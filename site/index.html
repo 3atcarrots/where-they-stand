@@ -117,8 +117,13 @@ nav.views a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 var(--hi)}
 .tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--rule);margin:2px 2px 0 0}
 .ratef summary{font:600 14px system-ui,sans-serif;color:var(--slate);min-height:36px}#dlg-body>h2{padding-right:44px}
 .ratef{display:grid;gap:10px;margin-top:8px}.ratef fieldset{border:1px solid var(--rule);border-radius:12px;padding:8px 10px;margin:0}.ratef legend{font-weight:700;padding:0 4px}
-.rrow{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;align-items:center;margin:4px 0}.sm2{flex-wrap:wrap}.sm2 label{position:relative}.sm2 input{position:absolute;opacity:0;width:1px;height:1px}.sm2 span{display:inline-block;min-height:34px;line-height:34px;padding:0 10px;border-radius:8px;font-size:13px;font-weight:650;cursor:pointer}.sm2 input:checked+span{background:var(--card);box-shadow:0 1px 3px #0003}.sm2 input:focus-visible+span{outline:2px solid var(--slate)}
-.tags{display:flex;flex-wrap:wrap;gap:6px}.tagc input{position:absolute;opacity:0;width:1px;height:1px}.tagc span{display:inline-block;padding:6px 10px;border-radius:999px;font-size:13px;box-shadow:inset 0 0 0 1px var(--rule);cursor:pointer}.tagc input:checked+span{background:var(--deep);color:#fff;box-shadow:none}
+.rrow{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;align-items:center;margin:4px 0}.sm2{flex-wrap:wrap}.sm2 label{position:relative}.sm2 input{position:absolute;opacity:0;width:1px;height:1px}.sm2 span{display:inline-block;min-height:34px;line-height:34px;padding:0 10px;border-radius:8px;font-size:13px;font-weight:650;cursor:pointer}.sm2 span{color:var(--mute);font-weight:550}
+.sm2 input:checked+span{background:var(--slate);color:light-dark(#fff,#0f171c);font-weight:750;box-shadow:none}.sm2 input:focus-visible+span{outline:2px solid var(--slate)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tagc input{position:absolute;opacity:0;width:1px;height:1px}.tagc span{display:inline-block;padding:6px 10px;border-radius:999px;font-size:13px;box-shadow:inset 0 0 0 1px var(--rule);cursor:pointer}.tagc input:checked+span{background:var(--slate);color:light-dark(#fff,#0f171c);box-shadow:none;font-weight:650}
+.tagc input:checked+span::before{content:'\2713  ';font-weight:800}
+.tagc input:focus-visible+span{outline:2px solid var(--slate);outline-offset:2px}
+
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);max-width:min(92vw,520px);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:12px;font-size:14px;z-index:99;box-shadow:0 4px 16px #0005;cursor:pointer}
 .signin{margin:8px 0;padding:10px 12px;border-radius:12px;background:var(--panel)}.signin p{margin:2px 0}
 .propf{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.propf input,.propf select{min-height:42px;border-radius:10px;border:1px solid var(--rule);background:var(--card);padding:0 10px;font-size:15px}.propf input{flex:1 1 220px}
 .plist{list-style:none;padding:0;display:grid;gap:6px}.plist li{display:flex;gap:10px;align-items:center}.pvote{min-width:56px;min-height:36px;border-radius:10px;border:1px solid var(--rule);background:var(--card);font-weight:800;cursor:pointer}.pvote[aria-pressed=true]{background:var(--deep);color:#fff}
@@ -809,9 +814,13 @@ function sbInit(){if(SBP)return SBP;SBP=(async()=>{if(!CFG.supabaseUrl||!CFG.sup
   const c=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseKey,{auth:{persistSession:true,flowType:'pkce',detectSessionInUrl:true}});SB=c;
   c.auth.onAuthStateChange((ev,ses)=>{SBU=ses&&ses.user&&!ses.user.is_anonymous?ses.user:null;if(SBU&&ev=='SIGNED_IN')syncLocal();acctRender()});
   const {data}=await c.auth.getSession();SBU=data&&data.session&&!data.session.user.is_anonymous?data.session.user:null;
-  if(/[?&]code=/.test(location.search))history.replaceState(null,'',location.pathname+location.hash);
+  if(/[?&](code|error)=/.test(location.search)){let back=location.hash;try{back=back||localStorage.getItem('wts-back')||'';localStorage.removeItem('wts-back')}catch(e){}
+    const err=new URLSearchParams(location.search).get('error_description');history.replaceState(null,'',location.pathname+back);if(back)show();
+    if(err||!SBU)setTimeout(()=>note(SBU?'':'That sign-in link didn\u2019t work'+(err?': '+err:'')+'. Links work once and expire after an hour, and must be opened in the same browser where you asked for them. Please ask for a new one.'),300);
+    else setTimeout(()=>note('You\u2019re signed in as '+(SBU.email||'')+'. Your ratings now count toward the community results.'),300)}
   return c})().catch(()=>null);return SBP}
 let SBU=null;
+function note(t){if(!t)return;const d=document.createElement('div');d.className='toast';d.setAttribute('role','status');d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),9000);d.onclick=()=>d.remove()}
 async function syncLocal(){if(!SB||!SBU)return;const R=S.rated||{};const rows=Object.entries(R).map(([leader,r])=>({leader,scores:r.scores,weights:r.weights,reasons:r.reasons,resident:r.resident,updated_at:new Date().toISOString()}));
   if(rows.length){const {error}=await SB.from('ratings').upsert(rows);if(!error){S.synced=Object.keys(R);save()}}
   const {data}=await SB.from('ratings').select('leader,scores,weights,reasons,resident');if(data){S.rated={};data.forEach(r=>S.rated[r.leader]={scores:r.scores,weights:r.weights,reasons:r.reasons,resident:r.resident});save()}
@@ -819,7 +828,8 @@ async function syncLocal(){if(!SB||!SBU)return;const R=S.rated||{};const rows=Ob
 function signInHtml(why){return `<form class="signin" data-signin="1"><p class="small"><strong>${esc(why||'Sign in to count your rating.')}</strong> We'll email you a link: no password. Your email is never shown publicly and is used only for signing in and one rating per person.</p><div class="propf"><input type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Email me a link</button></div><p class="small mute" role="status"></p></form>`}
 async function sendLink(form){const c=await sbInit();const msg=form.querySelector('[role=status]');if(!c){msg.textContent='Sign-in isn\u2019t set up yet.';return}
   const email=form.email.value.trim();msg.textContent='Sending…';
-  const {error}=await c.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname+location.hash,shouldCreateUser:true}});
+  try{localStorage.setItem('wts-back',location.hash||'')}catch(e){}
+  const {error}=await c.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true}});
   msg.textContent=error?('Couldn\u2019t send the link: '+error.message):'Check your email and open the link on this device. Your ratings saved here will be added when you come back.'}
 function acctRender(){const el=$('acct');if(!el)return;if(!CFG.supabaseUrl){el.innerHTML='';return}
   el.innerHTML=SBU?`<p class="small">Signed in as <strong>${esc(SBU.email||'')}</strong> · <button class="linkbtn" id="so">Sign out</button> · <button class="linkbtn" id="delall">Delete all my ratings and proposals votes</button></p>`:signInHtml('Sign in to rate leaders and vote on proposals.');
