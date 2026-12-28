@@ -70,3 +70,14 @@ grant select on leader_summary, proposal_tally to anon, authenticated;
 grant select, insert, update, delete on ratings, proposal_votes to authenticated;
 grant select, insert on proposals to authenticated;
 grant usage on sequence proposals_id_seq to authenticated;
+
+-- Lets a signed-in person delete their own account. Deleting the sign-in also deletes
+-- their ratings, proposals and votes (the tables above use "on delete cascade").
+create or replace function public.delete_my_account()
+returns void language plpgsql security definer set search_path = '' as $$
+begin
+  if auth.uid() is null then raise exception 'not signed in'; end if;
+  delete from auth.users where id = auth.uid();
+end $$;
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;

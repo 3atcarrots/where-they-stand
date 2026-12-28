@@ -1,0 +1,574 @@
+{
+ "gov": {
+  "AL": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 58,
+   "d": 36,
+   "who": "Kay Ivey"
+  },
+  "AZ": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 55,
+   "d": 36,
+   "who": "Katie Hobbs"
+  },
+  "AR": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 52,
+   "d": 41,
+   "who": "Sarah Huckabee Sanders"
+  },
+  "CA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 55,
+   "d": 40,
+   "who": "Gavin Newsom"
+  },
+  "CO": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 48,
+   "d": 43,
+   "who": "Jared Polis"
+  },
+  "CT": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 59,
+   "d": 36,
+   "who": "Ned Lamont"
+  },
+  "DE": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 63,
+   "d": 25,
+   "who": "Matt Meyer"
+  },
+  "FL": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 56,
+   "d": 38,
+   "who": "Ron DeSantis"
+  },
+  "GA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 61,
+   "d": 31,
+   "who": "Brian Kemp"
+  },
+  "HI": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 64,
+   "d": 29,
+   "who": "Josh Green"
+  },
+  "ID": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 61,
+   "d": 33,
+   "who": "Brad Little"
+  },
+  "IL": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 57,
+   "d": 38,
+   "who": "JB Pritzker"
+  },
+  "IN": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 46,
+   "d": 40,
+   "who": "Mike Braun"
+  },
+  "IA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 41,
+   "d": 53,
+   "who": "Kim Reynolds"
+  },
+  "KS": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 37,
+   "who": "Laura Kelly"
+  },
+  "KY": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 61,
+   "d": 32,
+   "who": "Andy Beshear"
+  },
+  "LA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 51,
+   "d": 40,
+   "who": "Jeff Landry"
+  },
+  "ME": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 52,
+   "d": 45,
+   "who": "Janet Mills"
+  },
+  "MD": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 59,
+   "d": 33,
+   "who": "Wes Moore"
+  },
+  "MA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 62,
+   "d": 30,
+   "who": "Maura Healey"
+  },
+  "MI": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 42,
+   "who": "Gretchen Whitmer"
+  },
+  "MN": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 47,
+   "d": 50,
+   "who": "Tim Walz"
+  },
+  "MS": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 51,
+   "d": 41,
+   "who": "Tate Reeves"
+  },
+  "MO": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 47,
+   "d": 37,
+   "who": "Mike Kehoe"
+  },
+  "MT": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 37,
+   "who": "Greg Gianforte"
+  },
+  "NE": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 52,
+   "d": 39,
+   "who": "Jim Pillen"
+  },
+  "NV": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 53,
+   "d": 36,
+   "who": "Joe Lombardo"
+  },
+  "NH": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 39,
+   "who": "Kelly Ayotte"
+  },
+  "NJ": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 33,
+   "who": "Mikie Sherrill"
+  },
+  "NM": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 39,
+   "who": "Michelle Lujan Grisham"
+  },
+  "NY": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 55,
+   "d": 37,
+   "who": "Kathy Hochul"
+  },
+  "NC": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 29,
+   "who": "Josh Stein"
+  },
+  "ND": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 69,
+   "d": 17,
+   "who": "Kelly Armstrong"
+  },
+  "OH": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 50,
+   "d": 43,
+   "who": "Mike DeWine"
+  },
+  "OK": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 45,
+   "d": 47,
+   "who": "Kevin Stitt"
+  },
+  "OR": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 47,
+   "d": 46,
+   "who": "Tina Kotek"
+  },
+  "PA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 61,
+   "d": 30,
+   "who": "Josh Shapiro"
+  },
+  "RI": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 43,
+   "d": 46,
+   "who": "Dan McKee"
+  },
+  "SC": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 53,
+   "d": 36,
+   "who": "Henry McMaster"
+  },
+  "SD": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 54,
+   "d": 33,
+   "who": "Larry Rhoden"
+  },
+  "TN": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 57,
+   "d": 32,
+   "who": "Bill Lee"
+  },
+  "TX": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 52,
+   "d": 42,
+   "who": "Greg Abbott"
+  },
+  "UT": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 48,
+   "d": 43,
+   "who": "Spencer Cox"
+  },
+  "VT": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 59,
+   "d": 24,
+   "who": "Phil Scott"
+  },
+  "VA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 53,
+   "d": 38,
+   "who": "Abigail Spanberger"
+  },
+  "WA": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 48,
+   "d": 39,
+   "who": "Bob Ferguson"
+  },
+  "WV": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 47,
+   "d": 42,
+   "who": "Patrick Morrisey"
+  },
+  "WI": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 53,
+   "d": 41,
+   "who": "Tony Evers"
+  },
+  "WY": {
+   "src": "Morning Consult",
+   "url": "https://pro-assets.morningconsult.com/wp-uploads/2026/10/State-Leader-Pulse-Q3-2026-MC_261012.pdf",
+   "dates": "Jul 1–Sep 30, 2026",
+   "pop": "registered voters",
+   "measure": "approve",
+   "a": 71,
+   "d": 22,
+   "who": "Mark Gordon"
+  }
+ },
+ "mayors": {
+  "New York City": {
+   "src": "Marist Poll",
+   "url": "https://maristpoll.marist.edu/polls/mayor-mamdanis-first-100-days-april-2026/",
+   "dates": "Mar 26–31, 2026",
+   "pop": "city adults",
+   "measure": "approve",
+   "a": 48,
+   "d": 30,
+   "why": [
+    "65% approved of his handling of the winter snowstorms.",
+    "Many residents saw him as keeping campaign promises.",
+    "A later Siena poll found 69% of city voters view him favorably."
+   ]
+  },
+  "Chicago": {
+   "src": "One Future Illinois (a civic and business group)",
+   "url": "https://abc7chicago.com/post/chicago-mayor-brandon-johnson-faces-low-approval-ratings-new-poll-budget-battle-continues-election-approaches/20071437/",
+   "dates": "Nov 2026",
+   "pop": "Chicago residents",
+   "measure": "approve",
+   "a": 31,
+   "d": null,
+   "why": [
+    "His ratings were even lower on handling the city budget and finances, amid a City Hall budget standoff."
+   ]
+  },
+  "Philadelphia": {
+   "src": "Suffolk University / Philadelphia Inquirer",
+   "url": "https://www.inquirer.com/politics/philadelphia/mayor-parker-approval-philadelphia-crime-clean-poll-20260624.html",
+   "dates": "Jun 2026",
+   "pop": "residents",
+   "measure": "favorable",
+   "a": 44,
+   "d": 35,
+   "why": [
+    "Residents reported feeling safer and seeing a cleaner city.",
+    "Schools remained a major concern."
+   ]
+  },
+  "San Francisco": {
+   "src": "USC poll",
+   "url": "https://missionlocal.org/2026/10/daniel-lurie-san-francisco-popularity-polls/",
+   "dates": "Oct 2026",
+   "pop": "likely voters",
+   "measure": "approve",
+   "a": 63,
+   "d": null,
+   "why": [
+    "Down from 74% in the spring.",
+    "In a spring Chronicle poll, 71% approved of his downtown revitalization and 67% of keeping neighborhoods clean; homelessness was his weakest issue (48%)."
+   ]
+  },
+  "Seattle": {
+   "src": "Poll by a progressive nonprofit",
+   "url": "https://www.kuow.org/topics/politics/2026-12-01/poll-seattle-split-on-mayor-wilson-near-end-of-her-first-year",
+   "dates": "Nov 2026",
+   "pop": "Seattle voters",
+   "measure": "favorable",
+   "a": 45,
+   "d": 46,
+   "why": [
+    "Polls disagree: surveys commissioned by the Seattle Chamber of Commerce and the group Change Washington earlier this year found over 60% disapproved."
+   ]
+  },
+  "Denver": {
+   "src": "Colorado Polling Institute",
+   "url": "https://www.coloradopolitics.com/2026/09/03/favorability-rating-of-mayor-mike-johnston-denver-city-council-slides/",
+   "dates": "Sep 2026",
+   "pop": "likely voters",
+   "measure": "favorable",
+   "a": 39,
+   "d": null,
+   "why": [
+    "Down from 46% a year earlier.",
+    "About 6 in 10 said he has made at least some progress on the city's challenges, but 43% said none on jobs and the economy."
+   ]
+  }
+ },
+ "pollnote": "Approval comes from the most recent public poll we could find, with who ran it and when. Polls paid for by interest groups are labeled. Most mayors have no recent public poll."
+}

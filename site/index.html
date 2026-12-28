@@ -569,6 +569,33 @@ summary{cursor:pointer;min-height:52px;display:flex;align-items:center;font-fami
 .mwrap ol,.mwrap ul{padding-left:1.2em}.mwrap li{margin:6px 0}
 textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border:1px solid var(--rule);border-radius:10px;padding:10px;background:var(--card);color:var(--ink)}
 </style>
+<section id="v-privacy" data-view="privacy" hidden>
+  <header class="vhead"><div class="wrap"><span class="eyebrow">Privacy</span><h1>What we keep, and what we don't</h1><p><strong>Short version:</strong> you can use almost all of this site without giving us anything. If you rate a governor or mayor, we keep your email address so each person counts once, and nothing else about you.</p></div></header>
+  <div class="mwrap">
+  <h3>Without signing in</h3>
+  <ul>
+    <li><b>Your answers stay on your device.</b> Your state, district, ZIP code, Match my views answers, language and ratings are saved in your browser's own storage. They are never sent to us.</li>
+    <li><b>Looking up a ZIP code</b> uses files on this site. Your ZIP code isn't sent anywhere.</li>
+    <li><b>No ads, no tracking.</b> There are no ads, no analytics and no tracking cookies.</li>
+    <li><b>The site's fonts</b> load from Google Fonts. Like any website, Google sees your browser's address when it sends them.</li>
+  </ul>
+  <h3>If you sign in to rate leaders</h3>
+  <ul>
+    <li><b>What we keep:</b> your email address, your ratings (scores, priorities, reasons, and whether you said you live there), topics you proposed and proposals you voted for, plus when you signed in.</li>
+    <li><b>Why:</b> so each person gets one rating per leader, and so you can change or delete what you've added.</li>
+    <li><b>Who sees it:</b> the public only ever sees totals, and only once at least 5 people have rated a leader. Topics you propose are shown without your name or email. The site's owner can see the database. Nobody else can.</li>
+    <li><b>Where it's stored:</b> with Supabase, the database service this site uses. Sign-in emails are sent through Supabase.</li>
+    <li><b>What we never do:</b> sell or share your email, send you marketing, or use your ratings to work out your politics.</li>
+  </ul>
+  <h3>Deleting your data</h3>
+  <ul>
+    <li><b>Your account:</b> go to <a href="#method">How it works</a> and choose <b>Delete my account</b>. Your email, ratings, proposals and votes are deleted from the database for good.</li>
+    <li><b>Your device:</b> clear this site's data in your browser settings to remove everything saved on your device.</li>
+  </ul>
+  <h3>Reporting an error</h3>
+  <p>The Report an error button opens a public GitHub issue that you send yourself, under your GitHub account. Don't include anything private.</p>
+  <p class="small mute">Questions about privacy: <a href="https://github.com/3atcarrots/where-they-stand/issues">open an issue on GitHub</a>. Last updated December 28, 2026.</p>
+  </div></section>
 <section id="v-method" data-view="method" hidden>
   <header class="vhead"><div class="wrap"><span class="eyebrow">How it works</span><h1>How this works, and what it can't tell you yet</h1><p><strong>Records over rhetoric.</strong> Every position here comes from a recorded vote or a signed bill. Statements are shown next to the votes and are never mixed into the score. The same rules apply to everyone, whatever their party.</p></div></header>
   <div class="mwrap">
@@ -645,7 +672,7 @@ dialog::backdrop{background:#0008}
 </style>
 <dialog id="dlg" aria-labelledby="dlg-h"><div class="dlg" id="dlg-body"></div></dialog>
 
-<footer class="foot"><div class="wrap"><p style="margin:0 0 8px"><a href="#rights">Know your rights</a> · <a href="#changes">The new Congress</a> · <a href="#method">How it works</a></p>Where They Stand is nonpartisan and not affiliated with any party, campaign, or government office. Votes reviewed Dec 26, 2026. Found an error? Every vote links to its source so you can check it, and you can <button class="replink" data-report="other" style="color:inherit">report it here</button>.</div></footer>
+<footer class="foot"><div class="wrap"><p style="margin:0 0 8px"><a href="#rights">Know your rights</a> · <a href="#changes">The new Congress</a> · <a href="#method">How it works</a> · <a href="#privacy">Privacy</a></p>Where They Stand is nonpartisan and not affiliated with any party, campaign, or government office. Votes reviewed Dec 26, 2026. Found an error? Every vote links to its source so you can check it, and you can <button class="replink" data-report="other" style="color:inherit">report it here</button>.</div></footer>
 
 <script>
 {
@@ -825,16 +852,20 @@ async function syncLocal(){if(!SB||!SBU)return;const R=S.rated||{};const rows=Ob
   if(rows.length){const {error}=await SB.from('ratings').upsert(rows);if(!error){S.synced=Object.keys(R);save()}}
   const {data}=await SB.from('ratings').select('leader,scores,weights,reasons,resident');if(data){S.rated={};data.forEach(r=>S.rated[r.leader]={scores:r.scores,weights:r.weights,reasons:r.reasons,resident:r.resident});save()}
   loadSummary()}
-function signInHtml(why){return `<form class="signin" data-signin="1"><p class="small"><strong>${esc(why||'Sign in to count your rating.')}</strong> We'll email you a link: no password. Your email is never shown publicly and is used only for signing in and one rating per person.</p><div class="propf"><input type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Email me a link</button></div><p class="small mute" role="status"></p></form>`}
+function signInHtml(why){return `<form class="signin" data-signin="1"><p class="small"><strong>${esc(why||'Sign in to count your rating.')}</strong> We'll email you a link: no password. Your email is never shown publicly and is used only for signing in and one rating per person. <a href="#privacy">Privacy</a></p><div class="propf"><input type="email" name="email" required autocomplete="email" placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Email me a link</button></div><p class="small mute" role="status"></p></form>`}
 async function sendLink(form){const c=await sbInit();const msg=form.querySelector('[role=status]');if(!c){msg.textContent='Sign-in isn\u2019t set up yet.';return}
   const email=form.email.value.trim();msg.textContent='Sending…';
   try{localStorage.setItem('wts-back',location.hash||'')}catch(e){}
   const {error}=await c.auth.signInWithOtp({email,options:{emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true}});
   msg.textContent=error?('Couldn\u2019t send the link: '+error.message):'Check your email and open the link on this device. Your ratings saved here will be added when you come back.'}
 function acctRender(){const el=$('acct');if(!el)return;if(!CFG.supabaseUrl){el.innerHTML='';return}
-  el.innerHTML=SBU?`<p class="small">Signed in as <strong>${esc(SBU.email||'')}</strong> · <button class="linkbtn" id="so">Sign out</button> · <button class="linkbtn" id="delall">Delete all my ratings and proposals votes</button></p>`:signInHtml('Sign in to rate leaders and vote on proposals.');
+  el.innerHTML=SBU?`<p class="small">Signed in as <strong>${esc(SBU.email||'')}</strong> · <button class="linkbtn" id="so">Sign out</button> · <button class="linkbtn" id="delall">Delete my account</button> · <a href="#privacy">Privacy</a></p>`:signInHtml('Sign in to rate leaders and vote on proposals.');
   const so=$('so');if(so)so.onclick=async()=>{await SB.auth.signOut();SBU=null;acctRender()};
-  const da=$('delall');if(da)da.onclick=async()=>{if(!confirm('Delete all your ratings and proposal votes?'))return;await SB.from('ratings').delete().eq('user_id',SBU.id);await SB.from('proposal_votes').delete().eq('user_id',SBU.id);S.rated={};S.pvoted=[];save();loadSummary();acctRender()}}
+  const da=$('delall');if(da)da.onclick=async()=>{if(!confirm('Delete your account? This removes your email, ratings, proposals and votes from the database for good.'))return;
+    let {error}=await SB.rpc('delete_my_account');
+    if(error){await SB.from('ratings').delete().eq('user_id',SBU.id);await SB.from('proposal_votes').delete().eq('user_id',SBU.id);note('Your ratings and votes were deleted, but the account itself couldn\u2019t be: '+error.message+'. Use Report an error and we\u2019ll remove it.')}
+    else note('Your account and everything in it were deleted.');
+    try{await SB.auth.signOut({scope:'local'})}catch(e){}SBU=null;S.rated={};S.pvoted=[];S.myw={};save();loadSummary();acctRender();renderProposals()}}
 async function sbUser(){await sbInit();return SBU}
 async function loadSummary(){const c=await sbInit();if(!c)return;const {data,error}=await c.from('leader_summary').select('*');if(error||!data)return;SUM={};data.forEach(r=>SUM[r.leader]=r);SUMT=Date.now();if(!$('v-reps').hidden&&S.st)renderReps()}
 function commScore(r,kind){if(!r||!r.avg_scores)return null;let s=0,w=0;for(const [k] of CRIT[kind]){const a=r.avg_scores[k];if(a==null)continue;const wt=(r.avg_weights&&r.avg_weights[k])??1;s+=wt*a;w+=wt}return w?Math.round((s/w-1)/4*100):null}
@@ -1345,7 +1376,7 @@ function show(){
   const dm=/^m\/([A-Z]\d{6}|potus|nyc)$/.exec(v),dv=/^v\/([A-Z]{2})$/.exec(v);
   if(dm){const m=M.find(x=>x.id==dm[1]);v='reps';if(m&&!S.st){S.st=m.s;if(m.c=='rep')S.dist=String(m.dist);save()}setTimeout(()=>profile(dm[1]),50)}
   if(dv&&B.find(b=>b.k==dv[1])){const b=B.find(x=>x.k==dv[1]);S.mv=b.k;S.ch=b.votes[S.ch]?S.ch:Object.keys(b.votes)[0];v='map'}
-  const ok=['reps','match','map','changes','rights','method'].includes(v)?v:'reps';
+  const ok=['reps','match','map','changes','rights','method','privacy'].includes(v)?v:'reps';
   document.querySelectorAll('[data-view]').forEach(s=>s.hidden=s.dataset.view!=ok);
   document.querySelectorAll('nav.views a').forEach(a=>a.getAttribute('href')=='#'+ok?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
   if(ok=='map')renderMap();if(ok=='match')renderRes();if(ok=='reps'){renderReps();renderUS()}if(ok=='changes')renderChanges();if(ok=='area')renderArea();

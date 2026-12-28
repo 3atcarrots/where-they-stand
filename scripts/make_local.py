@@ -15,7 +15,13 @@ mayors=[dict(rank=r,city=c,s=s,n=n,p=p,since=d) for r,c,s,n,p,d in M]
 for m in mayors:
   if m['city']=='Washington': m['elect']=dict(n="Janeese Lewis George",p="D",start='January 2027')
   if m['city']=='Los Angeles': m['prev']='Karen Bass'
-json.dump(dict(updated='2026-12-27',switch='2027-02-01',gov=gov,mayors=mayors,
+# Approval polls live in scripts/local_polls.json so rebuilding never drops them.
+P=json.load(open('scripts/local_polls.json'))
+for st,poll in P['gov'].items():
+  if st in gov: gov[st]['poll']=poll
+for m in mayors:
+  if m['city'] in P['mayors']: m['poll']=P['mayors'][m['city']]
+json.dump(dict(updated='2026-12-27',switch='2027-02-01',gov=gov,mayors=mayors,pollnote=P.get('pollnote'),
   src=[["Wikipedia: current U.S. governors","https://en.wikipedia.org/wiki/List_of_current_United_States_governors"],["MultiState: 2026 governor results","https://www.multistate.us/resources/governors-2026-state-election-results"],["Wikipedia: mayors of the 50 largest cities","https://en.wikipedia.org/wiki/List_of_mayors_of_the_50_largest_cities_in_the_United_States"]]),
   open('site/local.json','w'),separators=(',',':'),ensure_ascii=False)
 print(len(gov),len(mayors),sum(1 for g in gov.values() if 'elect' in g),'transitions')
