@@ -20,7 +20,8 @@ for ch,cn in (('H','rep'),('S','sen')):
     if not m or not m['bioguide_id'] or int(r['rollnumber']) not in idx: continue
     votes[m['bioguide_id']][idx[int(r['rollnumber'])]]=code(r['cast_code'])
   out={'updated':rcs[-1]['date'],'rc':[[int(r['rollnumber']),r['date'],r['bill_number'],r['vote_question'],(r['vote_desc'] or r['dtl_desc'])[:160],r['vote_result'],int(r['yea_count']),int(r['nay_count'])] for r in rcs],
-       'v':{k:''.join(v) for k,v in votes.items() if k in byid}}
+       'v':{k:''.join(v) for k,v in votes.items() if k in byid},
+       'nom':{m['bioguide_id']:[round(float(m['nominate_dim1']),3),round(float(m['nominate_dim2']),3)] for m in mem.values() if m['bioguide_id'] in byid and m.get('nominate_dim1') not in (None,'')}}
   json.dump(out,open(f'{site}/rc/{ch}{CG}.json','w'),separators=(',',':'),ensure_ascii=False)
   RC[cn]=(rcs,idx,votes)
   print(ch,len(rcs),'roll calls',len(out['v']),'current members matched;',os.path.getsize(f'{site}/rc/{ch}{CG}.json')//1024,'KB')
