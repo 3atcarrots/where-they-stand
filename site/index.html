@@ -109,6 +109,19 @@ nav.views a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 var(--hi)}
 .week{margin:18px 0 6px;padding:14px 16px;border-radius:16px;border:1px solid var(--rule);border-left:6px solid var(--slate);background:var(--card)}.week .kick{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}.week ul{margin:6px 0 4px;padding-left:1.1em;display:grid;gap:4px;font-size:15px}
 .nom{margin:14px 0 0;background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:10px 12px}.nom svg{width:100%;height:auto;display:block}.nom circle{stroke:var(--card);stroke-width:.8;cursor:pointer;opacity:.85}.nom circle:hover{opacity:1;stroke:var(--ink);stroke-width:1.5}.nom circle.me{stroke:var(--ink);stroke-width:2.2;opacity:1}
 .nom .ax{stroke:var(--rule);stroke-width:1.5}.nom .mid{stroke:var(--rule);stroke-dasharray:3 4}.nom .al{font:600 13px system-ui,sans-serif;fill:var(--mute)}
+.appr,.comm{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:var(--panel)}.appr.none p{margin:2px 0 0}
+.abar{display:flex;height:10px;border-radius:6px;overflow:hidden;background:var(--card);margin:6px 0 4px}.abar .ay{background:#1f8a8a}.abar .an{background:#e08a2e;margin-left:auto}
+.why{margin:4px 0 0;padding-left:1.1em;font-size:13px;display:grid;gap:2px}
+.cscore{display:flex;align-items:baseline;gap:8px;margin:4px 0}.cscore b{font:800 32px 'Source Serif 4',Georgia,serif}.cscore span{font-size:13px;color:var(--mute)}
+.crit{display:grid;gap:4px;margin:6px 0}.crit div{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr) 3.5em;gap:8px;align-items:center;font-size:13px}.crit i{display:block;height:8px;border-radius:5px;background:var(--card);overflow:hidden}.crit i b{display:block;height:100%;background:var(--slate)}.crit em{font-style:normal;color:var(--mute);font-size:12px}
+.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;box-shadow:inset 0 0 0 1px var(--rule);margin:2px 2px 0 0}
+.ratef summary{font:600 14px system-ui,sans-serif;color:var(--slate);min-height:36px}#dlg-body>h2{padding-right:44px}
+.ratef{display:grid;gap:10px;margin-top:8px}.ratef fieldset{border:1px solid var(--rule);border-radius:12px;padding:8px 10px;margin:0}.ratef legend{font-weight:700;padding:0 4px}
+.rrow{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;align-items:center;margin:4px 0}.sm2{flex-wrap:wrap}.sm2 label{position:relative}.sm2 input{position:absolute;opacity:0;width:1px;height:1px}.sm2 span{display:inline-block;min-height:34px;line-height:34px;padding:0 10px;border-radius:8px;font-size:13px;font-weight:650;cursor:pointer}.sm2 input:checked+span{background:var(--card);box-shadow:0 1px 3px #0003}.sm2 input:focus-visible+span{outline:2px solid var(--slate)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tagc input{position:absolute;opacity:0;width:1px;height:1px}.tagc span{display:inline-block;padding:6px 10px;border-radius:999px;font-size:13px;box-shadow:inset 0 0 0 1px var(--rule);cursor:pointer}.tagc input:checked+span{background:var(--deep);color:#fff;box-shadow:none}
+.propf{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.propf input,.propf select{min-height:42px;border-radius:10px;border:1px solid var(--rule);background:var(--card);padding:0 10px;font-size:15px}.propf input{flex:1 1 220px}
+.plist{list-style:none;padding:0;display:grid;gap:6px}.plist li{display:flex;gap:10px;align-items:center}.pvote{min-width:56px;min-height:36px;border-radius:10px;border:1px solid var(--rule);background:var(--card);font-weight:800;cursor:pointer}.pvote[aria-pressed=true]{background:var(--deep);color:#fff}
+@media(max-width:600px){.rrow{grid-template-columns:minmax(0,1fr)}.crit div{grid-template-columns:minmax(0,7em) minmax(0,1fr) 3em}}
 .bio{display:inline-block;margin-top:3px;font-size:13px;font-weight:600}
 .who h3{font-size:21px}.role{font-size:14px;color:var(--mute)}
 .vrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:7px 10px;font-size:14px;align-items:center;border-top:1px solid var(--rule);padding-top:10px}
@@ -587,6 +600,16 @@ textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border
       <li style="--tc:#0891b2"><b>Immigration enforcement</b> Funding for detention and deportations, and limits on how enforcement operates.</li>
       <li style="--tc:#65a30d"><b>AI and tech</b> Federal rules for AI, kids' online safety, and whether federal law overrides state AI laws.</li>
     </ul>
+    <h2>How the report card works</h2>
+    <ol class="rules">
+      <li><b>You set the priorities.</b> For each topic you say how much it matters to you (not at all, some, a lot, most) and how the leader is doing (poor to great). Skip anything you don't know.</li>
+      <li><b>The score is weighted by everyone's priorities.</b> The 0–100 community score averages everyone's ratings and weights each topic by how much raters said it matters. You can also see the score using only your own priorities.</li>
+      <li><b>Anonymous and private.</b> No name or email is collected. Each device gets one rating per leader and can change or remove it. Results only show once 5 people have rated, and only as totals.</li>
+      <li><b>Residents are counted separately.</b> Anyone can rate, and people who say they live there are shown as their own count. That isn't verified, so treat results as a signal, not a poll.</li>
+      <li><b>You decide what's measured.</b> Propose a new topic below and vote for others. The most-supported proposals are added at each monthly review and noted in the corrections log.</li>
+    </ol>
+    <h3>What should we measure?</h3>
+    <div id="props"></div>
     <h2>Corrections</h2>
     <p>Found something wrong? Tell us. Confirmed fixes and record checks are listed here, newest first.</p>
     <p><button class="btn" data-report="other">Report an error</button></p>
@@ -769,9 +792,75 @@ function loyHtml(m,full){const lab=partyNow(m)=='I'?'Democrats (their caucus)':P
   if(F)return `<div class="loy"><div class="loyb" role="img" aria-label="${F.pct}% with party"><i style="width:${F.pct}%"></i></div><span><strong>Sides with ${esc(lab)} ${F.pct}%</strong> · misses ${F.mp}% of votes</span>${full?`<span class="small mute">Across all ${F.tot.toLocaleString()} roll calls: ${F.t-F.w} votes against most of their party, ${F.miss} missed.</span>`:''}</div>`;
   const L=loyalty(m);if(!L)return '';
   return `<div class="loy"><div class="loyb" role="img" aria-label="${L.pct}% with party"><i style="width:${L.pct}%"></i></div><span><strong>Voted with most ${esc(lab)} ${L.w} of ${L.t} times</strong>${L.br.length?` · broke ranks ${L.br.length}×`:' · never broke ranks'}</span>${full&&L.br.length?`<span class="small mute">Broke ranks on: ${L.br.map(b=>esc(b.name)).join(', ')}</span>`:''}</div>`}
-let LOC=null;fetch('local.json').then(r=>r.json()).then(d=>{LOC=d;if(!$('v-reps').hidden&&S.st)renderReps()}).catch(()=>{});
+let LOC=null;fetch('local.json').then(r=>r.json()).then(d=>{LOC=d;setTimeout(()=>{sbInit().then(c=>{if(c)loadSummary()})},300);if(!$('v-reps').hidden&&S.st)renderReps()}).catch(()=>{});
 const mon=d=>{if(!d||!/^\d{4}-\d\d/.test(d))return d||'';const [y,m]=d.split('-');return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y};
 const usaGov=st=>'https://www.usa.gov/states/'+(ST[st]||'').toLowerCase().replace(/[^a-z]+/g,'-');
+// ---- community report cards for governors and mayors ----
+const CRIT={mayor:[['safety','Public safety'],['housing','Housing costs'],['homeless','Homelessness'],['services','Streets, transit & services'],['budget','Budget & taxes'],['jobs','Jobs & economy'],['honest','Honesty & transparency'],['listens','Listens to residents']],
+  gov:[['economy','Jobs & economy'],['cost','Cost of living'],['schools','Schools'],['health','Health care'],['safety','Public safety'],['budget','Budget & taxes'],['honest','Honesty & transparency'],['listens','Listens to residents']]};
+const REASONS=['Kept promises','Broke promises','Visible results','Things got worse','Listens to people','Out of touch','Honest','Ethics concerns','Good in a crisis','Too partisan','Works across the aisle','Wastes money'];
+const SCALE=['','Poor','Weak','OK','Good','Great'];
+let SB=null,SBP=null,SUM={},SUMT=0;
+const leaderId=(kind,o,st)=>kind=='gov'?'gov:'+st:'mayor:'+o.city.replace(/[^A-Za-z0-9]+/g,'-');
+function sbInit(){if(SBP)return SBP;SBP=(async()=>{if(!CFG.supabaseUrl||!CFG.supabaseKey)return null;
+  await new Promise((ok,no)=>{if(window.supabase)return ok();const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js';s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+  const c=window.supabase.createClient(CFG.supabaseUrl,CFG.supabaseKey,{auth:{persistSession:true}});SB=c;return c})().catch(()=>null);return SBP}
+async function sbUser(){const c=await sbInit();if(!c)return null;let {data}=await c.auth.getSession();if(data&&data.session)return data.session.user;const r=await c.auth.signInAnonymously();return r.data&&r.data.user}
+async function loadSummary(){const c=await sbInit();if(!c)return;const {data,error}=await c.from('leader_summary').select('*');if(error||!data)return;SUM={};data.forEach(r=>SUM[r.leader]=r);SUMT=Date.now();if(!$('v-reps').hidden&&S.st)renderReps()}
+function commScore(r,kind){if(!r||!r.avg_scores)return null;let s=0,w=0;for(const [k] of CRIT[kind]){const a=r.avg_scores[k];if(a==null)continue;const wt=(r.avg_weights&&r.avg_weights[k])??1;s+=wt*a;w+=wt}return w?Math.round((s/w-1)/4*100):null}
+function myScoreFor(r,kind){if(!r||!r.avg_scores)return null;let s=0,w=0;const W=S.myw||{};for(const [k] of CRIT[kind]){const a=r.avg_scores[k];if(a==null)continue;const wt=W[k]??1;if(!wt)continue;s+=wt*a;w+=wt}return w?Math.round((s/w-1)/4*100):null}
+function pollHtml(p,kind){if(!p)return `<div class="appr none"><span class="kv">Approval</span><p class="small">No recent public poll found.</p></div>`;
+  const a=p.a,d=p.d;return `<div class="appr"><span class="kv">${p.measure=='favorable'?'Favorable rating':'Job approval'} · ${esc(p.dates)}</span>
+  <div class="abar" role="img" aria-label="${a}% ${p.measure=='favorable'?'favorable':'approve'}${d!=null?', '+d+'% '+(p.measure=='favorable'?'unfavorable':'disapprove'):''}"><i class="ay" style="width:${a}%"></i>${d!=null?`<i class="an" style="width:${d}%"></i>`:''}</div>
+  <p class="small"><strong>${a}% ${p.measure=='favorable'?'favorable':'approve'}</strong>${d!=null?` · ${d}% ${p.measure=='favorable'?'unfavorable':'disapprove'}`:''} · <a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.src)}</a>, ${esc(p.pop)}</p>
+  ${p.why&&p.why.length?`<ul class="why">${p.why.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`:''}</div>`}
+function commHtml(id,kind){const r=SUM[id],mine=(S.rated||{})[id];
+  if(!r)return `<div class="comm"><span class="kv">People's report card</span><p class="small">${CFG.supabaseUrl?'Results appear once 5 people have rated.':'Ratings are saved on this device. Community results will appear here once the database is connected.'}${mine?' You\u2019ve rated.':''}</p><button class="btn ghost sm" data-rate="${esc(id)}">${mine?'Change my rating':'Rate them'}</button></div>`;
+  const cs=commScore(r,kind),ys=myScoreFor(r,kind),tops=Object.entries(r.reasons||{}).sort((a,b)=>b[1]-a[1]).slice(0,3);
+  return `<div class="comm"><span class="kv">People's report card · ${r.n} rating${r.n==1?'':'s'}${r.n_res?` (${r.n_res} residents)`:''}</span>
+  <div class="cscore"><b>${cs}</b><span>/100 · weighted by what raters said matters most</span></div>
+  ${ys!=null&&S.myw?`<p class="small">Using <em>your</em> priorities: <strong>${ys}/100</strong></p>`:''}
+  <div class="crit">${CRIT[kind].filter(([k])=>r.avg_scores&&r.avg_scores[k]!=null).sort((a,b)=>((r.avg_weights||{})[b[0]]||0)-((r.avg_weights||{})[a[0]]||0)).map(([k,l])=>`<div><span>${esc(l)}</span><i><b style="width:${Math.round((r.avg_scores[k]-1)/4*100)}%"></b></i><em>${SCALE[Math.round(r.avg_scores[k])]}</em></div>`).join('')}</div>
+  ${tops.length?`<p class="small">Why people rated this way: ${tops.map(([t,c])=>`<span class="tag">${esc(t)} · ${c}</span>`).join(' ')}</p>`:''}
+  <button class="btn ghost sm" data-rate="${esc(id)}">${mine?'Change my rating':'Add my rating'}</button></div>`}
+function openRate(id){const kind=id.startsWith('gov:')?'gov':'mayor',L=LOC;let name='';
+  if(kind=='gov'){const st=id.slice(4),g=L.gov[st];const sw=today()>=L.switch&&g.elect;name=(sw?g.elect.n:g.n)+', Governor of '+ST[st]}else{const m=L.mayors.find(x=>leaderId('mayor',x)==id);name=m.n+', Mayor of '+m.city}
+  const prev=(S.rated||{})[id]||{scores:{},weights:Object.assign({},S.myw||{}),reasons:[],resident:false};
+  const dlg=$('dlg');$('dlg-body').innerHTML=`<button class="x" aria-label="Close" id="dlg-x">×</button><h2 style="font-size:24px">Rate ${esc(name)}</h2>
+  <p class="mute small">Takes under a minute. Anonymous: no name or email, and results only show once 5 people have rated.</p>
+  <form id="rate-f" class="ratef"><fieldset><legend>1. What matters most to you? Pick up to 3</legend><div class="tags">${CRIT[kind].map(([k,l])=>`<label class="tagc"><input type="checkbox" name="pick" value="${k}" ${(prev.weights[k]??0)>=3?'checked':''}><span>${esc(l)}</span></label>`).join('')}</div></fieldset>
+   <fieldset><legend>2. How are they doing on those?</legend><div id="r-main"><p class="small mute" id="r-hint">Pick topics above first.</p></div>
+   <details id="r-more"><summary class="small">Rate other topics too (optional)</summary><div id="r-other"></div></details></fieldset>
+   <fieldset><legend>3. Why? Pick up to 3 (optional)</legend><div class="tags">${REASONS.map(t=>`<label class="tagc"><input type="checkbox" name="why" value="${esc(t)}" ${prev.reasons.includes(t)?'checked':''}><span>${esc(t)}</span></label>`).join('')}</div></fieldset>
+   <label class="small"><input type="checkbox" id="r-res" ${prev.resident?'checked':''}> I live ${kind=='gov'?'in this state':'in this city'}</label>
+   <div class="acts"><button class="btn" type="submit">Save my rating</button>${(S.rated||{})[id]?'<button class="btn ghost" type="button" id="r-del">Remove my rating</button>':''}</div><p class="small mute" id="r-msg" role="status"></p></form>`;
+  try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}$('dlg-x').onclick=()=>dlg.close();
+  const f=$('rate-f');const row=([k,l])=>{const d=document.createElement('div');d.className='rrow';d.dataset.k=k;d.innerHTML=`<span class="small">${esc(l)}</span><div class="seg sm2" role="radiogroup" aria-label="${esc(l)}">${[1,2,3,4,5].map(v=>`<label><input type="radio" name="s-${k}" value="${v}" ${(prev.scores[k]||0)==v?'checked':''}><span>${SCALE[v]}</span></label>`).join('')}</div>`;return d};
+  const rows={};CRIT[kind].forEach(c=>rows[c[0]]=row(c));
+  const place=()=>{const picked=[...f.querySelectorAll('input[name=pick]:checked')].map(x=>x.value);$('r-hint').hidden=!!picked.length;CRIT[kind].forEach(([k])=>(picked.includes(k)?$('r-main'):$('r-other')).appendChild(rows[k]))};
+  f.querySelectorAll('input[name=pick]').forEach(c=>c.onchange=()=>{if(f.querySelectorAll('input[name=pick]:checked').length>3)c.checked=false;place()});place();
+  if(Object.keys(prev.scores).some(k=>(prev.weights[k]??0)<3))$('r-more').open=true;
+  f.querySelectorAll('input[name=why]').forEach(c=>c.onchange=()=>{const on=[...f.querySelectorAll('input[name=why]:checked')];if(on.length>3)c.checked=false});
+  f.onsubmit=async e=>{e.preventDefault();const scores={},weights={},picked=[...f.querySelectorAll('input[name=pick]:checked')].map(x=>x.value);for(const [k] of CRIT[kind]){const s=+(f.querySelector(`input[name=s-${k}]:checked`)||{}).value||0;if(s)scores[k]=s;weights[k]=picked.includes(k)?3:(s?1:0)}
+    if(!Object.keys(scores).length){$('r-msg').textContent='Rate at least one topic in step 2.';return}
+    const reasons=[...f.querySelectorAll('input[name=why]:checked')].map(c=>c.value),resident=$('r-res').checked;
+    S.rated=Object.assign(S.rated||{},{[id]:{scores,weights,reasons,resident}});S.myw=Object.assign(S.myw||{},weights);save();
+    $('r-msg').textContent='Saved on this device.';
+    try{const u=await sbUser();if(u){const {error}=await SB.from('ratings').upsert({leader:id,scores,weights,reasons,resident,updated_at:new Date().toISOString()});$('r-msg').textContent=error?'Saved on this device. The shared database didn\u2019t accept it: '+error.message:'Saved. Thank you!';loadSummary()}}catch(err){}
+    setTimeout(()=>{dlg.close();renderReps()},900)};
+  const del=$('r-del');if(del)del.onclick=async()=>{delete S.rated[id];save();try{const u=await sbUser();if(u)await SB.from('ratings').delete().eq('leader',id)}catch(e){}dlg.close();loadSummary();renderReps()};
+}
+// proposals: what should we measure?
+async function renderProposals(){const el=$('props');if(!el)return;const c=await sbInit();
+  if(!c){el.innerHTML='<p class="small mute">Proposals open once the database is connected.</p>';return}
+  const {data}=await c.from('proposal_tally').select('*').order('votes',{ascending:false}).limit(15);const mine=new Set(S.pvoted||[]);
+  el.innerHTML=`<form id="prop-f" class="propf"><input id="prop-t" maxlength="40" minlength="3" required placeholder="e.g. Climate resilience, Child care"><select id="prop-k"><option value="both">Mayors and governors</option><option value="mayor">Mayors</option><option value="gov">Governors</option></select><button class="btn" type="submit">Propose</button></form>
+  <ul class="plist">${(data||[]).map(p=>`<li><button class="pvote" data-pv="${p.id}" aria-pressed="${mine.has(p.id)}">▲ ${p.votes}</button><span>${esc(p.label)}</span><span class="small mute">${p.kind=='both'?'Both':p.kind=='gov'?'Governors':'Mayors'}</span></li>`).join('')||'<li class="small mute">No proposals yet. Be the first.</li>'}</ul>`;
+  $('prop-f').onsubmit=async e=>{e.preventDefault();const u=await sbUser();if(!u)return;const label=$('prop-t').value.trim();if(label.length<3)return;await SB.from('proposals').insert({label,kind:$('prop-k').value});renderProposals()};
+  el.querySelectorAll('[data-pv]').forEach(b=>b.onclick=async()=>{const u=await sbUser();if(!u)return;const id=+b.dataset.pv;const on=mine.has(id);
+    if(on){await SB.from('proposal_votes').delete().eq('proposal_id',id);S.pvoted=(S.pvoted||[]).filter(x=>x!=id)}else{await SB.from('proposal_votes').insert({proposal_id:id});S.pvoted=(S.pvoted||[]).concat(id)}save();renderProposals()});
+}
+
 function lcard(o,kind,st){const sw=LOC&&today()>=LOC.switch&&o.elect,cur=sw?{n:o.elect.n,p:o.elect.p,since:LOC.switch}:o;
   const m={n:cur.n,p:cur.p,s:st,ex:'L'};
   const role=kind=='gov'?`Governor of ${ST[st]}`:`Mayor of ${o.city}`;
@@ -779,11 +868,12 @@ function lcard(o,kind,st){const sw=LOC&&today()>=LOC.switch&&o.elect,cur=sw?{n:o
   ${o.re&&!sw?'<span class="agree">Re-elected in November 2026</span>':''}${o.prev&&!sw?`<p class="small mute" style="margin:6px 0 0">Succeeded ${esc(o.prev)} after the 2026 election.</p>`:''}
   ${o.elect&&!sw?`<div class="elect"><b>${kind=='gov'?'Governor':'Mayor'}-elect: ${esc(o.elect.n)} (${esc(o.elect.p)})</b><span>Takes office in ${esc(o.elect.start)}</span></div>`:''}
   ${kind=='mayor'&&o.rank?`<p class="small mute" style="margin:6px 0 0">${esc(o.city)} is the ${ord(o.rank)} largest U.S. city.</p>`:''}
+  ${sw?'':pollHtml(o.poll,kind)}${commHtml(leaderId(kind,o,st),kind)}
   <div class="acts">${kind=='gov'?`<a href="${usaGov(st)}">Contact info on USA.gov ↗</a>`:''}<a href="https://www.google.com/search?q=${encodeURIComponent(role+' official website')}">Official website ↗</a></div></article>`}
 function localHtml(st){if(!LOC)return '';const g=LOC.gov[st],ms=LOC.mayors.filter(m=>m.s==st);if(!g&&!ms.length)return '';
-  let h=`<div class="sec-h" style="margin-top:26px"><h2>State and city leaders</h2><span class="small mute">Updated ${esc(LOC.updated)}</span></div><p class="small mute" style="max-width:70ch">Governors and mayors don't vote in Congress. Their records are state and city laws, budgets and vetoes, which this site doesn't score yet, so their cards show who they are, when they took office and any change coming.</p>`;
+  let h=`<div class="sec-h" style="margin-top:26px"><h2>State and city leaders</h2><span class="small mute">Updated ${esc(LOC.updated)}</span></div><p class="small mute" style="max-width:70ch">Governors and mayors don't vote in Congress, so they're judged two ways here: the latest independent approval poll, and a report card that you and other residents fill out. You decide what matters most, and the score is weighted by what raters care about. ${esc(LOC.pollnote)} <a href="#method">How the report card works</a></p>`;
   if(g)h+=`<h3>Your governor</h3><div class="grid">${lcard(g,'gov',st)}</div>`;
-  if(ms.length)h+=`<h3>${ms.length==1?'Mayor of':'Mayors of'} ${ms.length==1?esc(ms[0].city):'the largest cities in '+esc(ST[st])}</h3><div class="grid">${ms.map(m=>m.city=='New York City'?card(EXEC[1]):lcard(m,'mayor',st)).join('')}</div>`;
+  if(ms.length)h+=`<h3>${ms.length==1?'Mayor of':'Mayors of'} ${ms.length==1?esc(ms[0].city):'the largest cities in '+esc(ST[st])}</h3><div class="grid">${ms.map(m=>lcard(m,'mayor',st)).join('')}</div>`;
   return h}
 function card(m){
   const pc=`var(--${m.p})`;
@@ -1208,7 +1298,7 @@ function renderBalance(){
   <p class="note">${rv>dv*1.3?`<strong>Where we fall short:</strong> Republican breaks show up in more of these votes than Democratic ones. That's partly because Republicans held Congress and the White House in 2025–26, so most close votes were on their agenda and Democrats mostly voted together against it. It's also partly down to which votes have been reviewed so far. We're adding votes where Democrats split, plus more House votes, to even this out.`:`Breaks by each party are roughly even right now.`}${Object.values(tc).some(n=>n>cap)?' Topics marked "Over the limit" will be balanced as more votes are added.':''}</p>`;
 }
 function renderMethod(){
-  renderBalance();renderCorr();
+  renderBalance();renderCorr();renderProposals();
   $('bills').innerHTML=B.map(b=>`<div class="vote" style="margin-bottom:10px"><span class="kv">${esc(b.date)} · ${esc(b.topic)} · ${esc(Object.keys(b.votes).map(c=>c=='sen'?'Senate':'House').join(' + '))}</span><h3>${esc(b.name)} (${esc(b.num)})</h3><p>${esc(b.plain)}</p><p class="small mute">${esc(b.result)}</p></div>`).join('');
   $('nb').textContent=`${B.length} bills so far: ${B.filter(b=>b.votes.sen).length} Senate votes and ${B.filter(b=>b.votes.rep).length} House votes.`;
   $('srcs').innerHTML=B.flatMap(b=>b.src).map(s=>`<li><a href="${esc(s[1])}">${esc(s[0])}</a></li>`).join('')+'<li><a href="https://github.com/unitedstates/congress-legislators">congress-legislators roster (public domain)</a></li>';
@@ -1449,6 +1539,7 @@ function boot(){
     const qi=e.target.closest('[data-qi]');if(qi&&!qi.disabled){S.qi=+qi.dataset.qi;save();renderQuiz();$('qs').scrollIntoView({block:'start',behavior:'smooth'});return}
     const qm=e.target.closest('[data-qmode]');if(qm){S.qmode=qm.dataset.qmode;save();renderQuiz();return}
     if(e.target.closest('[data-qres]')){$('res').scrollIntoView({block:'start',behavior:'smooth'});return}
+    const rt=e.target.closest('[data-rate]');if(rt){openRate(rt.dataset.rate);return}
     const lk=e.target.closest('[data-link]');if(lk){const u=location.origin+location.pathname+'#'+lk.dataset.link;(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{lk.textContent='Link copied ✓'},()=>{prompt('Copy this link:',u)});return}
     const rp=e.target.closest('[data-report]');if(rp){e.preventDefault();openReport({kind:rp.dataset.report,vote:rp.dataset.rv,member:rp.dataset.rm});return}
     if(e.target.closest('[data-share]')){openShare();return}
