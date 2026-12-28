@@ -17,7 +17,7 @@ It's a static site: plain HTML and JSON files in `site/`, with no server and no 
 3. **Turn on Pages:** Settings → Pages → Source: **GitHub Actions**.
 4. **Allow the data bot to save:** Settings → Actions → General → Workflow permissions → **Read and write permissions**.
 5. **Run it once:** Actions tab → "Publish site" → Run workflow. Your site appears at `https://YOUR-NAME.github.io/where-they-stand/`.
-6. **Error reports** are already set to open issues on `3atcarrots/where-they-stand` (in `site/config.json`). The site's "Report an error" button then opens a pre-filled GitHub issue. You can also set `"email"` if you want reports by email (that address becomes visible to anyone who reports).
+6. **Error reports** open issues on the repository named in `site/config.json` (`"repo"`). The site's "Report an error" button then opens a pre-filled GitHub issue. You can also set `"email"` if you want reports by email (that address becomes visible to anyone who reports).
 
 ## Use your own domain
 
@@ -41,17 +41,18 @@ Featured votes live in `site/votes.json` → `bills`. Add an entry with a plain 
 
 `site/local.json` lists every governor (with governors-elect from the November 2026 election) and the mayors of the 50 largest cities. It's updated by hand: edit `scripts/make_local.py` and run `python3 scripts/make_local.py` from the repository root. Governors-elect replace the current governor on the date in `switch` (Feb 1, 2027).
 
-## Community report cards (Supabase)
+## Community report cards (off in this version)
 
-Ratings of governors and mayors, and topic proposals, are stored in a free Supabase project:
+Ratings of governors and mayors currently stay on each visitor's device, and the site sends nothing to any server. The code for shared results (email sign-in, a Supabase database and a Cloudflare Turnstile bot check) is included but switched off.
 
-1. Create a project at supabase.com.
-2. Authentication → Sign In / Providers: keep **Email** on and **anonymous sign-ins off**.
-3. Authentication → URL Configuration: set **Site URL** to `https://3atcarrots.github.io/where-they-stand/` and add it under **Redirect URLs**.
-4. SQL Editor: run `supabase/setup.sql` (safe to run again).
-5. Put the Project URL and the **anon public** key in `site/config.json` as `supabaseUrl` and `supabaseKey`. Never put the service_role key in the site.
+To switch it on later:
 
-Supabase's built-in email sender only allows a few sign-in emails per hour. Before inviting many people, connect a free email service under Authentication → Emails → SMTP settings (for example Resend or Brevo).
+1. Create a Supabase project, keep **Email** sign-in on and **anonymous sign-ins off**, and run `supabase/setup.sql` in the SQL Editor.
+2. Under Authentication → URL Configuration, set the Site URL and a Redirect URL to the site's address.
+3. Connect an email sender (for example Brevo) under Authentication → Emails → SMTP, and turn on CAPTCHA (Turnstile) under Attack Protection.
+4. In `site/config.json`, set `supabaseUrl`, `supabaseKey` (the publishable key, never the secret key), `turnstileSiteKey`, and `"community": true`.
+5. In `site/index.html`, add the Supabase project address to `connect-src` and `https://challenges.cloudflare.com` to `script-src`, `frame-src` and `connect-src` in the Content-Security-Policy.
+6. Update the Privacy page.
 
 ## Corrections
 
