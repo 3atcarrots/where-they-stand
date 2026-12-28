@@ -1,6 +1,7 @@
 -- Where They Stand: community report cards for governors and mayors.
 -- Paste this whole file into Supabase → SQL Editor → New query → Run.
--- Visitors sign in anonymously (no email); each device gets one rating per leader.
+-- Visitors sign in with an email link; each email gets one rating per leader.
+-- Safe to run again: it replaces the rules each time.
 
 create table if not exists ratings (
   user_id uuid not null default auth.uid() references auth.users(id) on delete cascade,
@@ -30,11 +31,21 @@ alter table ratings enable row level security;
 alter table proposals enable row level security;
 alter table proposal_votes enable row level security;
 
--- Each person can read, write and delete only their own rows.
-create policy "own ratings" on ratings for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+-- Each person can read, write and delete only their own rows, and only with an email sign-in
+-- (anonymous sessions are refused even if anonymous sign-ins get switched on by mistake).
+drop policy if exists "own ratings" on ratings;
+drop policy if exists "read proposals" on proposals;
+drop policy if exists "add proposals" on proposals;
+drop policy if exists "own votes" on proposal_votes;
+create policy "own ratings" on ratings for all to authenticated
+  using (user_id = auth.uid())
+  with check (user_id = auth.uid() and coalesce((auth.jwt()->>'is_anonymous')::boolean, false) = false);
 create policy "read proposals" on proposals for select to anon, authenticated using (not hidden);
-create policy "add proposals" on proposals for insert to authenticated with check (user_id = auth.uid());
-create policy "own votes" on proposal_votes for all to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+create policy "add proposals" on proposals for insert to authenticated
+  with check (user_id = auth.uid() and coalesce((auth.jwt()->>'is_anonymous')::boolean, false) = false);
+create policy "own votes" on proposal_votes for all to authenticated
+  using (user_id = auth.uid())
+  with check (user_id = auth.uid() and coalesce((auth.jwt()->>'is_anonymous')::boolean, false) = false);
 
 -- Public results are only ever aggregates, never individual rows.
 create or replace view leader_summary with (security_invoker = false) as

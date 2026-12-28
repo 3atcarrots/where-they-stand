@@ -41,6 +41,18 @@ Featured votes live in `site/votes.json` → `bills`. Add an entry with a plain 
 
 `site/local.json` lists every governor (with governors-elect from the November 2026 election) and the mayors of the 50 largest cities. It's updated by hand: edit `scripts/make_local.py` and run `python3 scripts/make_local.py` from the repository root. Governors-elect replace the current governor on the date in `switch` (Feb 1, 2027).
 
+## Community report cards (Supabase)
+
+Ratings of governors and mayors, and topic proposals, are stored in a free Supabase project:
+
+1. Create a project at supabase.com.
+2. Authentication → Sign In / Providers: keep **Email** on and **anonymous sign-ins off**.
+3. Authentication → URL Configuration: set **Site URL** to `https://3atcarrots.github.io/where-they-stand/` and add it under **Redirect URLs**.
+4. SQL Editor: run `supabase/setup.sql` (safe to run again).
+5. Put the Project URL and the **anon public** key in `site/config.json` as `supabaseUrl` and `supabaseKey`. Never put the service_role key in the site.
+
+Supabase's built-in email sender only allows a few sign-in emails per hour. Before inviting many people, connect a free email service under Authentication → Emails → SMTP settings (for example Resend or Brevo).
+
 ## Corrections
 
 Confirmed fixes go in `site/corrections.json` (`date`, `type` = `correction` or `check`, `what`, `fix`, optional `src`). They're shown on How it works.
