@@ -862,12 +862,13 @@ async function tsToken(form){const ts=await tsLoad();if(!ts)return CFG.turnstile
     id=ts.render(slot,{sitekey:CFG.turnstileSiteKey,appearance:'interaction-only',theme:'auto',callback:t=>done(t),'error-callback':()=>done(''),'expired-callback':()=>done('')})})}
 async function sendLink(form){const c=await sbInit();const msg=form.querySelector('[role=status]');if(!c){msg.textContent='Sign-in isn\u2019t set up yet.';return}
   const email=form.email.value.trim();msg.textContent=CFG.turnstileSiteKey?'Checking you\u2019re not a bot…':'Sending…';
+  if(!CFG.turnstileSiteKey){try{const r=await fetch('config.json',{cache:'reload'});const n=await r.json();if(n.turnstileSiteKey)CFG.turnstileSiteKey=n.turnstileSiteKey}catch(e){}}
   const captchaToken=await tsToken(form);if(captchaToken===''){msg.textContent='The bot check didn\u2019t load or didn\u2019t pass. Please try again.';return}
   msg.textContent='Sending…';
   try{localStorage.setItem('wts-back',location.hash||'')}catch(e){}
   const opt={emailRedirectTo:location.origin+location.pathname,shouldCreateUser:true};if(captchaToken)opt.captchaToken=captchaToken;
   const {error}=await c.auth.signInWithOtp({email,options:opt});
-  msg.textContent=error?('Couldn\u2019t send the link: '+error.message):'Check your email and open the link on this device. Your ratings saved here will be added when you come back.'}
+  msg.textContent=error?(/captcha/i.test(error.message)?'The bot check didn\u2019t go through. Please refresh the page and try again.':'Couldn\u2019t send the link: '+error.message):'Check your email and open the link on this device. Your ratings saved here will be added when you come back.'}
 function acctRender(){const el=$('acct');if(!el)return;if(!CFG.supabaseUrl){el.innerHTML='';return}
   el.innerHTML=SBU?`<p class="small">Signed in as <strong>${esc(SBU.email||'')}</strong> · <button class="linkbtn" id="so">Sign out</button> · <button class="linkbtn" id="delall">Delete my account</button> · <a href="#privacy">Privacy</a></p>`:signInHtml('Sign in to rate leaders and vote on proposals.');
   const so=$('so');if(so)so.onclick=async()=>{await SB.auth.signOut();SBU=null;acctRender()};
@@ -1320,7 +1321,7 @@ async function ensureDict(){if(DICT)return;try{DICT=await (await fetch('i18n.jso
 
 // ---- corrections: report an error + public log ----
 let CFG={repo:'',email:''},CORR=[];
-fetch('config.json').then(r=>r.ok?r.json():{}).then(c=>{CFG=Object.assign(CFG,c||{})}).catch(()=>{});
+fetch('config.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(c=>{CFG=Object.assign(CFG,c||{})}).catch(()=>{});
 fetch('corrections.json').then(r=>r.ok?r.json():[]).then(c=>{CORR=Array.isArray(c)?c:[];if(!$('v-method').hidden)renderCorr()}).catch(()=>{});
 const KINDS=[['vote','A member\u2019s vote is recorded wrong'],['summary','A summary is unclear, wrong or slanted'],['contact','Contact info or a link is wrong'],['map','A district, ZIP or map is wrong'],['other','Something else']];
 function openReport(ctx){ctx=ctx||{};const dlg=$('dlg');
