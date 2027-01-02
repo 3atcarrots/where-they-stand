@@ -117,6 +117,19 @@ nav.views a[aria-current=page]{color:#fff;box-shadow:inset 0 -3px 0 var(--hi)}
 .sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:28px}
 .sec-h h2{font-size:30px}
 .note{background:var(--panel);border-radius:10px;padding:12px 14px;font-size:14px}
+.sinfo{margin-top:8px}.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:10px 0}
+.pcard{background:var(--panel);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.pcard .pk{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
+.pcard .pv{font:800 34px/1.05 Georgia,serif}.pcard .pv small{display:block;margin-top:4px;font:600 14px/1.3 system-ui,sans-serif;color:var(--mute)}
+.pcard .pb{height:8px;border-radius:5px;background:var(--rule);position:relative;margin:6px 0 2px}.pcard .pb i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--warn)}.pcard .pb u{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.pcard .ps{font-size:14px}.pcard a{font-size:12px}
+.laws{display:flex;flex-direction:column;gap:12px;margin:10px 0}
+.law{border:1px solid var(--rule);border-radius:14px;padding:14px 16px;background:var(--card)}
+.law h4{font-size:19px;margin:4px 0 2px}.law .lk{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--slate)}
+.law .ld{font-size:13px;color:var(--mute);display:flex;flex-wrap:wrap;gap:4px 12px;margin:2px 0 6px}.law .ld b{color:var(--ink)}
+.law p{margin:6px 0;font-size:15px}.law details{border:0;padding:0;margin-top:6px;font-size:14px}.law summary{cursor:pointer;font:700 14px/1.4 system-ui,sans-serif;color:var(--slate);margin:0;padding:4px 0}.law details p{font-size:14px}
+.law .src{font-size:12px;margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 12px}
+.live{font-size:12px;font-weight:700;padding:2px 8px;border-radius:6px}.live.on{background:var(--okb);color:var(--ok)}.live.soon{background:var(--warnb);color:var(--warn)}
 </style>
 <style>
 .usmap{background:var(--card);color:var(--ink);border-radius:18px;padding:14px;box-shadow:0 10px 30px #0005}
@@ -559,6 +572,11 @@ textarea{width:100%;min-height:140px;font:13px/1.4 ui-monospace,monospace;border
     <div id="balance"></div>
     <h2>What's counted so far</h2>
     <div id="bills"></div>
+    <h2>State problems and new laws</h2>
+    <p>Each state page compares the state with the national average on ten official measures, always the same ten, so no state's list is hand-picked. The three where the state does worst, measured in standard deviations from the U.S. figure, are shown. A measure only counts as a problem if it's at least 10% worse than the nation (1 year for life expectancy, 3 points for reading); smaller gaps are labeled "close to average", and measures where the state beats the nation aren't shown.</p>
+    <ul><li><b>Poverty</b>: % of people below the poverty line (2024). <a href="https://www.epi.org/?p=310646">EPI, &quot;New state income and poverty data show a strong economy in 2024&quot; (EPI analysis of U.S. Census Bureau 2024 American Community Survey 1-year estimates)</a></li><li><b>Health insurance</b>: % of people without health insurance (2024). <a href="https://www.census.gov/library/publications/2025/acs/acsbr-024.html">Health Insurance Coverage by State: 2023 and 2024 (ACSBR-024), U.S. Census Bureau, American Community Survey 1-year, Appendix Table 2</a></li><li><b>Rent costs</b>: % of renter households paying over 30% of income on rent (2024). <a href="https://www.shadac.org/news/housing-affordability-united-states-unaffordable-rent-2024">SHADAC, &quot;Housing Affordability in the United States: Exploring Unaffordable Rent in 2024 Using State Health Compare&quot; (SHADAC analysis of U.S. Census Bureau American Community Survey)</a></li><li><b>Drug overdoses</b>: overdose deaths per 100,000 people (2023). <a href="https://cdc.gov/nchs/data/hestat/drug-overdose/drug-overdose-2022-2023.htm">NCHS Health E-Stat 101: Changes in Drug Overdose Mortality and Selected Drug Type by State, United States, 2022 to 2023</a></li><li><b>Life expectancy</b>: years, life expectancy at birth (2022). <a href="https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-12.pdf">NCHS National Vital Statistics Reports Vol 74 No 12: U.S. State Life Tables, 2022</a></li><li><b>Infant deaths</b>: infant deaths per 1,000 births (2024). <a href="https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-03.pdf">NCHS NVSR Vol 75 No 3: Infant Mortality in the United States, 2024: Data From the Period Linked Birth/Infant Death File (Table 5)</a></li><li><b>Jobs</b>: % unemployed (November 2026 (preliminary)). <a href="https://www.bls.gov/web/laus/laumstrk.htm">BLS LAUS &quot;Unemployment Rates for States, Seasonally Adjusted&quot; (US value from BLS Employment Situation, November 2026)</a></li><li><b>Violent crime</b>: violent crimes per 100,000 people (2024). <a href="https://en.wikipedia.org/wiki/List_of_U.S._states_and_territories_by_violent_crime_rate">Wikipedia &quot;List of U.S. states and territories by violent crime rate&quot; (compiled from FBI Uniform Crime Reporting, Crime Data Explorer)</a></li><li><b>Homelessness</b>: people homeless per 10,000 residents (2025 (HUD 2025 AHAR point-in-time count)). <a href="https://www.americashealthrankings.org/explore/measures/homeless">America's Health Rankings &quot;Homelessness&quot; (United Health Foundation), citing HUD Annual Homelessness Assessment Reports to Congress 2025</a></li><li><b>Reading</b>: % of 4th graders reading at grade level (NAEP Proficient) (2024). <a href="https://fldoe.org/file/7667/2024NAEPGrade4Reading.pdf">NAEP 2024 Grade 4 Reading &quot;State Achievement Level Comparisons&quot; (Nation's Report Card data, as published by Florida Dept. of Education); US = National Public</a></li></ul>
+    <p>The violent crime figures are FBI 2024 data as compiled on Wikipedia, because the FBI doesn't publish an easy state table. Other compilers differ for a few states, especially Alaska and New Mexico. These measures leave out things that matter but aren't measured the same way everywhere, like the cost of child care, traffic or local politics.</p>
+    <p>New state laws are 3 to 5 of the most consequential bills from each legislature's 2026 session. They cover the budget and taxes, health care, schools, public safety, housing, energy and technology, whichever each legislature actually took up. Each law's bill number, dates and summary come from the legislature, the governor's office or news reports, with links. If a date couldn't be confirmed, it's left blank rather than guessed. Texas, Montana, Nevada and North Dakota hold regular sessions only in odd-numbered years, so their lists use 2025 laws that took effect in 2026 or 2027.</p>
     <h2>Limits you should know</h2>
     <ul>
       <li><strong>Two layers of votes.</strong> <span id="nb"></span> Every profile also lists every roll call of the 119th Congress, and the party-loyalty and attendance numbers on each card are calculated from all of them. Featured votes are double-checked: each member's vote matches the official record from Voteview.</li>
@@ -717,6 +735,27 @@ function loyHtml(m,full){const lab=partyNow(m)=='I'?'Democrats (their caucus)':P
   if(F)return `<div class="loy"><div class="loyb" role="img" aria-label="${F.pct}% with party"><i style="width:${F.pct}%"></i></div><span><strong>Sides with ${esc(lab)} ${F.pct}%</strong> · misses ${F.mp}% of votes</span>${full?`<span class="small mute">Across all ${F.tot.toLocaleString()} roll calls: ${F.t-F.w} votes against most of their party, ${F.miss} missed.</span>`:''}</div>`;
   const L=loyalty(m);if(!L)return '';
   return `<div class="loy"><div class="loyb" role="img" aria-label="${L.pct}% with party"><i style="width:${L.pct}%"></i></div><span><strong>Voted with most ${esc(lab)} ${L.w} of ${L.t} times</strong>${L.br.length?` · broke ranks ${L.br.length}×`:' · never broke ranks'}</span>${full&&L.br.length?`<span class="small mute">Broke ranks on: ${L.br.map(b=>esc(b.name)).join(', ')}</span>`:''}</div>`}
+let SINFO=null;fetch('states_info.json').then(r=>r.json()).then(d=>{SINFO=d;if(!$('v-reps').hidden&&S.st)renderReps()}).catch(()=>{});
+const fdate=d=>{if(!d||!/^\d{4}-\d\d-\d\d$/.test(d))return '';const [y,m,dd]=d.split('-');return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+(+dd)+', '+y};
+const HOWL={signed:'Signed',veto_override:'Passed over the governor\'s veto',without_signature:'Became law without the governor\'s signature'};
+function pCard(p,st){const m=SINFO.metrics[p.k],pct=/%/.test(m.unit)||['poverty','uninsured','rent_burden','unemployment','reading'].includes(p.k);
+  const f=v=>p.k=='violent_crime'?Math.round(v).toLocaleString():(p.k=='reading'?Math.round(v):(+v).toFixed(1))+(pct?'%':'');
+  let cmp;if(p.k=='life_exp')cmp=`${(p.us-p.v).toFixed(1)} years shorter than the U.S. average (${f(p.us)})`;else if(p.k=='reading')cmp=`${Math.round(p.us-p.v)} points below the U.S. average (${f(p.us)})`;else{const r=p.v/p.us;cmp=r>=1.5?`${r.toFixed(1)}× the U.S. average (${f(p.us)})`:`${Math.round((r-1)*100)}% above the U.S. average (${f(p.us)})`}
+  const mx=Math.max(p.v,p.us)*1.25,w=Math.min(100,p.v/mx*100),u=p.us/mx*100;
+  return `<div class="pcard"><span class="pk">${esc(m.label)}${p.s=='near'?' · close to average':''}</span><span class="pv">${esc(f(p.v))} <small>${esc(m.unit.replace(/^% of /,'of ').replace(/^years, /,'years, '))}</small></span>${m.hw?`<div class="pb" role="img" aria-label="${esc(ST[st]+' '+f(p.v)+', U.S. '+f(p.us))}"><i style="width:${w}%"></i><u style="left:${u}%" title="U.S. average"></u></div>`:''}<span class="ps">${esc(cmp)}</span><a href="${esc(m.u)}">${esc((t=>t.length>70?t.slice(0,68)+'…':t)(m.t.replace(/"/g,'')))} · ${esc(m.year)} ↗</a></div>`}
+function lawCard(l){const t=today(),eff=l.effective,live=eff&&eff<=t;
+  return `<article class="law"><span class="lk">${esc(l.topic||'')}</span><h4>${esc(l.title)}</h4><div class="ld"><span><b>${esc(l.bill||'')}</b></span><span>${l.signed?esc(HOWL[l.how]||'Signed')+' '+esc(fdate(l.signed)):(l.how=='signed'?'Enacted':esc(HOWL[l.how]||'Enacted'))}</span>${eff?`<span class="live ${live?'on':'soon'}">${live?'In effect since':'Takes effect'} ${esc(fdate(eff))}</span>`:''}</div>
+  ${l.effective_note?`<p class="small mute" style="margin:0">${esc(l.effective_note)}</p>`:''}<p>${esc(l.what)}</p>
+  <details><summary>Why it passed, and the objections</summary><p><strong>Supporters:</strong> ${esc(l.why)}</p>${l.concerns?`<p><strong>Critics:</strong> ${esc(l.concerns)}</p>`:''}</details>
+  <div class="src">${(l.sources||[]).slice(0,3).map(x=>`<a href="${esc(x.u)}">${esc(x.t.length>60?x.t.slice(0,58)+'…':x.t)} ↗</a>`).join('')}</div></article>`}
+function stateHtml(st){if(!SINFO||!SINFO.states[st])return '';const d=SINFO.states[st],n=ST[st];
+  let h=`<div class="sec-h" style="margin-top:30px"><h2>What's happening in ${esc(n)}</h2><span class="small mute">Updated ${esc(fdate(SINFO.updated))}</span></div><div class="sinfo">`;
+  const w=d.problems.filter(p=>p.s=='worse');
+  h+=`<h3>Where ${esc(n)} has the most ground to make up</h3><p class="small mute" style="max-width:72ch">Out of ten official measures, these are where ${esc(n)} compares worst with the national average. They come from government data, not opinion. <a href="#method">How these are picked</a>.</p>`;
+  h+=d.problems.length?`<div class="pgrid">${d.problems.map(p=>pCard(p,st)).join('')}</div>${w.length<3?`<p class="small mute">On the other measures, ${esc(n)} is ${w.length?'at or better than':'close to or better than'} the national average.</p>`:''}`:`<p class="note">${esc(n)} is at or better than the national average on all ten measures.</p>`;
+  const L=d.laws||[];
+  h+=`<h3 style="margin-top:22px">New state laws</h3><p class="small mute" style="max-width:72ch">${d.session=='2026'?`Some of the biggest laws from ${esc(n)}'s 2026 legislative session.`:`${esc(n)}'s legislature didn't hold a regular session in 2026, so these are big laws passed in 2025 (and any 2026 special sessions) that took effect recently.`} A selection, not every law. Tap a law for why it passed and what critics said.</p><div class="laws">${L.map(lawCard).join('')}</div>`;
+  return h+'</div>'}
 let LOC=null;fetch('local.json').then(r=>r.json()).then(d=>{LOC=d;if(!$('v-reps').hidden&&S.st)renderReps()}).catch(()=>{});
 const mon=d=>{if(!d||!/^\d{4}-\d\d/.test(d))return d||'';const [y,m]=d.split('-');return ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]+' '+y};
 const usaGov=st=>'https://www.usa.gov/states/'+(ST[st]||'').toLowerCase().replace(/[^a-z]+/g,'-');
@@ -764,6 +803,7 @@ function renderReps(){
   h+=sens.length?`<h3 style="margin-top:18px">Your senators</h3><div class="grid">${sens.map(card).join('')}</div>`:`<p class="note">${esc(ST[S.st])} has no U.S. senators.</p>`;
   h+=`<h3>${mine.length>1?'House members':'Your House member'}</h3><div class="grid">${mine.map(card).join('')}</div>`;
   h+=`<h3>President</h3><div class="grid">${card(EXEC[0])}</div>`;
+  h+=stateHtml(S.st);
   h+=localHtml(S.st);
   $('reps-out').innerHTML=h;
 }
